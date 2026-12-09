@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V3 vs Matt clashes</title>
+<meta name="claude:search" content="A decision workbook with fifteen places where two ways of working disagree. Each card explains the disagreement in very simple words with a small story, shows both sides, offers options with pros and cons and a recommendation. The reader ticks one option per card, adds a note, and copies all answers at once. Looks like a ruled planning-office form on stone paper with brick red marks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm decision form for a beginner, warm and very plain
+   IDEA a planning office's ruled decision sheet: fifteen numbered items, a box to tick on each
+   PICTURE the tally board: fifteen squares that fill in as each clash is answered, with the pick drawn in
+   COLOUR stone ground, black ink, white panels, brick red for my pick and what is still open, green-black for answered
+   TYPE Schibsted Grotesk throughout, heavy for titles
+   LAYOUT title and tally board on top, then one card per clash in a single readable column; sticky copy bar at the foot */
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#141210,#efebe5);--soft:light-dark(#57524c,#b3ada5);--panel:light-dark(#ffffff,#221f1c);--line:light-dark(#cfc9c1,#3a3530);--brick:light-dark(#c8371e,#ff7a5e);--brickbg:light-dark(#fbe9e4,#3a1f19);--done:light-dark(#1f3d33,#9fd8c0);--donebg:light-dark(#e3efe9,#1b2e27)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;padding-bottom:96px}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance;font-weight:800}
+h2{font-size:clamp(22px,3vw,28px);line-height:1.15;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h3{font-size:17px;margin:0 0 6px}
+p{margin:0 0 12px}
+.lead{max-width:62ch;color:var(--soft)}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:12px;margin:20px 0 0;padding:0;list-style:none}
+.how li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:15px}
+.how b{display:block;font-size:16px}
+.board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:24px}
+.tile{display:flex;flex-direction:column;justify-content:space-between;min-height:86px;padding:10px;border-radius:10px;border:1.5px dashed var(--brick);background:var(--brickbg);color:var(--ink);text-decoration:none;font-size:14px;line-height:1.25}
+.tile:focus-visible,button:focus-visible,label:focus-within{outline:3px solid var(--brick);outline-offset:2px}
+.tile .n{font-weight:800;font-size:20px}
+.tile .a{font-weight:700;color:var(--brick)}
+.tile.on{border:1.5px solid var(--done);background:var(--donebg)}
+.tile.on .a{color:var(--done)}
+.count{margin-top:12px;font-weight:600}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,32px);margin:0 auto 22px;max-width:980px}
+.head{display:flex;gap:14px;align-items:baseline;margin-bottom:14px}
+.num{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--panel);font-weight:800;font-size:18px}
+.story{background:var(--bg);border-radius:10px;padding:14px 16px;margin:0 0 16px}
+.story h3{color:var(--brick)}
+.sides{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-bottom:16px}
+.side{border-top:3px solid var(--ink);padding-top:8px;font-size:16px}
+.side.m{border-top-color:var(--soft)}
+.side .src{display:block;font-style:normal;color:var(--soft);margin-top:6px;font-size:15px}
+.why{border-left:3px solid var(--line);padding-left:12px;margin-bottom:16px;font-size:16px}
+.opts{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:14px;border:1.5px solid var(--line);border-radius:10px;cursor:pointer;min-height:44px}
+.opt:has(input:checked){border-color:var(--done);background:var(--donebg)}
+.opt input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--done)}
+.opt .t{font-weight:700}
+.opt .rec{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:99px;background:var(--brick);color:#fff;font-size:13px;font-weight:700;vertical-align:2px}
+.pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:6px;font-size:15px;color:var(--soft)}
+.pc b{color:var(--ink);font-weight:600}
+.pick{margin-top:16px;padding:14px 16px;border-radius:10px;background:var(--brickbg);font-size:16px}
+.pick b{color:var(--brick)}
+.note{display:block;margin-top:14px;font-size:15px;font-weight:600}
+textarea{display:block;width:100%;margin-top:6px;font-family:inherit;font-size:16px;line-height:1.5;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:10px;min-height:64px;resize:vertical}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--panel);padding:12px max(5vw,16px);display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;z-index:5}
+.bar button{min-height:44px;padding:0 18px;border-radius:10px;border:0;font-family:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.bar .go{background:var(--brick);color:#fff}
+.bar .ghost{background:transparent;color:var(--panel);border:1.5px solid currentColor}
+.bar .btns{display:flex;gap:8px;flex-wrap:wrap}
+#out{display:none;max-width:980px;margin:0 auto 22px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+#out pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 ui-monospace,monospace;margin:8px 0 0}
+.foot{color:var(--soft);font-size:14px;max-width:980px;margin:0 auto}
+@media(max-width:600px){.board{grid-template-columns:repeat(3,minmax(0,1fr))}.sides,.pc{grid-template-columns:minmax(0,1fr)}.tile{min-height:72px}}
+@media(prefers-reduced-motion:no-preference){.tile{transition:background .25s,border-color .25s}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <h1>15 places where V3 and Matt disagree</h1>
+  <p class="lead">Your V3 way of working and Matt Pocock's skills mostly agree. In 15 places they don't. For now the combined workflow follows V3 in every one. Each card below explains one disagreement with a small story, then gives you options and my pick. Tick one option on each card. Add a note if you want to. Then press <b>Copy my answers</b> and paste them into the chat.</p>
+  <ul class="how">
+   <li><b>V3</b>Your own method (the workflow doc in Claude Docs).</li>
+   <li><b>Matt</b>Matt Pocock's 40 skills: small instruction sheets for Claude.</li>
+   <li><b>Nothing changes yet</b>Your answers become a rule change. That waits for the end of the phase and your OK.</li>
+  </ul>
+  <nav class="board" id="board" aria-label="All 15 clashes"></nav>
+  <p class="count" id="count"></p>
+ </div>
+</header>
+<main class="band" id="cards" style="padding-top:0"></main>
+<section id="out" aria-live="polite"><b>Your answers (copied).</b> If copying did not work, select this text and copy it yourself.<pre id="outText"></pre></section>
+<p class="foot band" style="padding-top:0">Where each clash is written: search the section files in docs/combined-workflow on branch claude/install-pocock-skills-df43x8 for "Clash:". Made 9 Dec 2026. Your ticks are saved in this browser only, so you can stop and come back.</p>
+<div class="bar"><span id="barCount"></span><div class="btns"><button class="ghost" id="useRec" type="button">Tick all my picks</button><button class="ghost" id="clear" type="button">Clear</button><button class="go" id="copy" type="button">Copy my answers</button></div></div>
+
+<script>
+{
+const C=[
+{t:"Who fixes a task when a helper gets stuck",short:"Stuck helper",
+story:"A child is doing a puzzle and gets stuck twice. In V3 the teacher sits down and finishes the puzzle herself. In Matt's way the teacher never touches the puzzle. She gives it to an older child to finish, and she keeps watching the whole class.",
+v3:"After two failed tries by the builder (Sonnet), the manager (Opus) takes over the work itself. If that fails, Opus at high effort, then Fable.",
+matt:"\"Delegate all hands-on work, including debugging, to subagents.\" The manager never does the work itself.",src:"S01 · /implement-spec",
+why:"The manager's chat is supposed to stay small and clean, because your rules clear it at every part boundary. When the manager does the fixing itself, its chat fills with code, and it plans less well after that. A side note: V3 says \"after two fails\", but CLAUDE.md says three. Whatever you pick, I will use your CLAUDE.md number (three).",
+o:[{k:"A",t:"V3: the manager takes over and fixes it",p:"Fast. Opus already knows the task.",c:"Fills the manager's chat with code, so later planning is worse."},
+{k:"B",t:"Matt: the manager never fixes, always hands off",p:"The manager stays clean and keeps the big picture.",c:"Matt's skill gives no rule for a stronger model, so the same weak helper might try again."},
+{k:"C",t:"Mix: keep V3's ladder, but each step runs in a fresh helper window (Opus helper, then Opus high, then Fable)",p:"Keeps your ladder and keeps the manager clean.",c:"Each new window must read the task again, which costs some tokens."}],
+r:"C",ag:"A fresh window loses what the stuck helper learned, unless its handoff note is good."},
+
+{t:"When the hard questions (grilling) happen",short:"Grill timing",
+story:"Before you build a sandcastle, a friend asks you tricky questions: \"Where does the water go? What if the tide comes?\" Do you want those questions before you draw the plan, or after the plan is drawn and checked?",
+v3:"Grilling runs after Validation, on the finished specs. If it finds problems, loop back.",
+matt:"\"/grill-with-docs sharpens the idea\" first, before writing the spec (/to-spec).",src:"S02 · /ask-matt",
+why:"Early questions catch a wrong idea before any writing. Late questions catch holes in a finished plan. V3 already has an early step that does the same job as Matt's early grill: \"what I heard\" and the main questionnaire with options.",
+o:[{k:"A",t:"V3: grill after the spec is finished",p:"Your \"what I heard\" and the questionnaire already sharpen the idea early, so nothing is missed.",c:"A big hole found late means rewriting a finished spec."},
+{k:"B",t:"Matt: grill before the spec",p:"Wrong ideas die early and cheaply.",c:"It doubles your questionnaire step, so you get more questions."},
+{k:"C",t:"Both: a short grill before, the full grill after",p:"Catches both kinds of problem.",c:"The most questions for you, every feature."}],
+r:"A",ag:"A late grill can still force a rewrite of a confirmed spec."},
+
+{t:"How many questions at once, in chat",short:"Questions in chat",
+story:"At a café counter, the waiter takes your order one thing at a time. On a written order form, you tick many boxes at once. V3 says: in chat, act like the waiter. In a page or a doc, use the form, like this page.",
+v3:"In chat, ask one question at a time. In a page or a doc, ask several together.",
+matt:"/grilling: \"Ask the whole frontier in one round\". That means every open question at the same time.",src:"S03 · /grilling",
+why:"Many questions in one chat message are hard for a beginner to answer well, and some get skipped. One at a time is slower but clearer.",
+o:[{k:"A",t:"V3: one at a time in chat, many at once in a page or doc",p:"Easy to answer, and you already approved it on 9 Dec.",c:"Slower in chat: many short back-and-forths."},
+{k:"B",t:"Matt: a full round in chat too",p:"Faster; you see all the questions at once.",c:"A long message, and questions get missed."},
+{k:"C",t:"Small batches: up to 3 short questions per chat message",p:"Faster than one, easier than a full round.",c:"Breaks the rule you set on 9 Dec, so it is a rule change."}],
+r:"A",ag:"With many small questions, chat takes longer."},
+
+{t:"Which choices get written down as decisions",short:"What to log",
+story:"You keep a diary of choices. Do you write down every crayon colour you picked, and why? Or only big choices, like which school to go to?",
+v3:"Many small colour picks are logged as decisions, each one with its reason.",
+matt:"/domain-modeling: \"Only offer to create an ADR when all three are true\": it is hard to undo, it would surprise someone, and it was a real trade-off. (An ADR is a written decision record.)",src:"S04 · /domain-modeling",
+why:"Logging everything keeps every reason, but the log gets long, and helpers read slower and miss the big things. Logging only big things keeps it short, but you lose why a small colour was picked.",
+o:[{k:"A",t:"V3: log every pick with its reason",p:"Nothing is forgotten.",c:"A long log that helpers spend tokens reading."},
+{k:"B",t:"Matt: log only the big, hard-to-undo choices",p:"A short, sharp log.",c:"Small reasons are lost, and the same colour talk can happen again."},
+{k:"C",t:"Two levels: small picks are one line in a table; big ones get a full decision record",p:"Keeps every reason and keeps the big ones easy to find.",c:"Someone has to judge small or big each time."}],
+r:"C",ag:"A wrong \"small\" label could hide a choice that mattered."},
+
+{t:"What happens to a replaced decision",short:"Old decisions",
+story:"Your class changes a rule: \"no running\" becomes \"walk in the hall\". Do you cross the old rule out but keep it in the book, or tear the page out?",
+v3:"Replaced items go into History. Never deleted.",
+matt:"/domain-modeling: \"delete the old ADR\".",src:"S04 · /domain-modeling",
+why:"Keeping old decisions shows why things changed, and your rules say never to drop anything. But a helper might read an old decision and follow it by mistake.",
+o:[{k:"A",t:"V3: keep it in History",p:"The full story is always there.",c:"A helper may read old rules by mistake."},
+{k:"B",t:"Matt: delete it (git still keeps a copy)",p:"Only current rules are visible.",c:"The reason is hidden in git, where you would never look."},
+{k:"C",t:"V3, plus a clear \"Replaced by …\" label on each old item, and helpers are told to skip History",p:"Keeps everything and stops mistakes.",c:"A bit more work each time something changes."}],
+r:"C",ag:"Files keep growing over the years."},
+
+{t:"How polished a first sketch must be",short:"Sketch polish",
+story:"You want to show a friend an idea for a treehouse. Do you scribble a quick doodle in pencil, or draw a neat, coloured picture with a ruler?",
+v3:"One shared kit for every picture (header, rail, range bar) and one source for sample numbers. Never hand-typed numbers.",
+matt:"/prototype: \"Skip the polish.\" A prototype is quick and rough.",src:"S05 · /prototype",
+why:"You judge looks very carefully, and a rough sketch can feel wrong even when the idea is right. But polishing a sketch Claude only uses to test an idea wastes time.",
+o:[{k:"A",t:"V3: every picture is polished",p:"You always see something close to real.",c:"Slow; even throwaway tests take long."},
+{k:"B",t:"Matt: all sketches rough",p:"Fast ideas.",c:"You might reject a good idea because it looks rough."},
+{k:"C",t:"Rough only for Claude's own test sketches; polished, with the shared kit, for anything you see",p:"Fast where nobody looks, careful where you look.",c:"Two kinds of picture to keep apart."}],
+r:"C",ag:"A rough test sketch might steer Claude toward a look you would not like."},
+
+{t:"What happens to the losing designs",short:"Old looks",
+story:"You get a new toy. Do you keep the old toy on the shelf, or give it away? You once said: \"Don't delete the old stuff. If there is something new, just add a theme out of it.\"",
+v3:"Never delete a look. The old look stays as a theme or as the view \"Classic\".",
+matt:"Prototype UI: the user \"picks one (or steals bits from each), then throws the rest away\".",src:"S05 · prototype/UI.md",
+why:"There are two different things here. A look that was built and used in the app is one thing. A sketch that lost a comparison was never built. Your rule clearly protects the first one. The question is about the second.",
+o:[{k:"A",t:"V3 for everything: every losing sketch is built as a theme too",p:"Nothing is ever lost.",c:"A lot of building for looks nobody chose."},
+{k:"B",t:"Matt: throw losing sketches away",p:"Less work.",c:"Goes against your \"don't delete\" words."},
+{k:"C",t:"Built looks stay as themes, as V3 says; losing sketches are kept as saved pictures, not built",p:"Nothing is deleted, and nothing extra is built.",c:"A saved picture is not something you can switch to in the app."}],
+r:"C",ag:"You might later want a losing sketch as a real theme, and then it must be built."},
+
+{t:"Where the \"what's next\" note is kept between chats",short:"Handoff place",
+story:"You leave a note for tomorrow's babysitter. Do you put it in the family notebook, or on a sticky note that the cleaner throws away every night?",
+v3:"Handoffs live in Claude Docs, one doc each.",
+matt:"/handoff: \"Save to the temporary directory of the user's OS\" (a temp folder).",src:"S06 · /handoff",
+why:"These cloud chats run on a computer that is wiped when the chat ends. So a temp folder is the sticky note that gets thrown away. In practice, today's handoff was saved as a file in the project (the repo), and you used it.",
+o:[{k:"A",t:"V3: Claude Docs",p:"Easy to read on your phone, and you can comment on it.",c:"CLAUDE.md says no Claude artifacts for your reading; and a new chat must use a tool to read it."},
+{k:"B",t:"Matt: temp folder",p:"Simple.",c:"Lost when the cloud computer is wiped. Not safe here."},
+{k:"C",t:"A file in the project (repo), pushed, like today's handoff",p:"Never lost; the next chat finds it; the site shows it.",c:"Differs from what V3 says."}],
+r:"C",ag:"Reading it on your phone means opening the site or GitHub, not a doc."},
+
+{t:"Write all the tests first, or one at a time",short:"Test order",
+story:"Learning spelling: does the teacher write the whole 20-word test first, then you learn all 20 words? Or do you learn one word, test it, then the next word?",
+v3:"Opus writes the tests before the build.",
+matt:"/tdd: \"Horizontal slicing: writing all tests first, then all implementation\" is a mistake. Write one test, make it pass, then the next.",src:"S11 · /tdd",
+why:"One test at a time shows a mistake in minutes, not at the end. But V3's big idea is good too: someone else writes the exam, so the builder cannot mark its own homework.",
+o:[{k:"A",t:"V3: Opus writes all tests first",p:"The builder never marks its own exam.",c:"Mistakes show up late, all at once."},
+{k:"B",t:"Matt: the builder does one test, then code, again and again",p:"Fast feedback.",c:"The builder writes its own exam."},
+{k:"C",t:"Both: Opus writes the scenario tests first (the final exam); inside, the builder works one small test and its code at a time",p:"Keeps the separate exam and adds fast feedback.",c:"More tests to keep."}],
+r:"C",ag:"Builders mixing two styles might be confused at first."},
+
+{t:"Who writes the tests",short:"Test writer",
+story:"Who writes the quiz: the teacher, or the student while learning? V3 says the teacher. Matt says the student writes little quizzes as they go.",
+v3:"Opus writes the tests; Sonnet builds.",
+matt:"/implement-spec: the builder \"calls the Skill tool with tdd to build the ticket\", so it writes its own tests.",src:"S11 · /implement-spec",
+why:"This is the other half of card 9. If you pick C on card 9, pick C here too.",
+o:[{k:"A",t:"V3: only Opus writes tests",p:"Clean separation.",c:"The builder gets less fast feedback."},
+{k:"B",t:"Matt: the builder writes all its tests",p:"Simple, fast.",c:"Nobody checks the builder's exam."},
+{k:"C",t:"Both: Opus writes the final exam; the builder may add its own small tests, but never changes Opus's",p:"Same as C on card 9.",c:"Needs a rule: the builder cannot edit Opus's tests."}],
+r:"C",ag:"Builders' own small tests add more code to keep up."},
+
+{t:"How often all the checks run",short:"Check timing",
+story:"You tidy your room. Do you check the whole house every time you move one toy, or check the whole house once when you are done?",
+v3:"The full set of checks runs every time work is saved, in parallel, in minutes.",
+matt:"/implement: \"the full test suite once at the end\".",src:"S11 · /implement",
+why:"Checking everything at every save catches old things breaking early, but it costs time and computer use. CLAUDE.md already says: the task's tests while building, and chromium 20 of 20 before each merge.",
+o:[{k:"A",t:"V3: full checks on every save",p:"Breakage found within minutes.",c:"Slow and costly with hundreds of tests."},
+{k:"B",t:"Matt: full checks once at the end",p:"Fast while building.",c:"A break is found late, after more work is built on it."},
+{k:"C",t:"The task's own tests on every save; the full set before each merge (what CLAUDE.md already does)",p:"Fast and safe, and nothing new to set up.",c:"An old break is found at merge, not at the save."}],
+r:"C",ag:"A break may cost one extra fix round at merge time."},
+
+{t:"How Claude talks to you",short:"Words to you",
+story:"A kind teacher explains with easy words and stories. An aircraft manual uses short, strict sentences so nobody can misread them. Which one should talk to you?",
+v3:"Replies to you are beginner-friendly. Strict Simplified Technical English (STE) is for files Claude reads.",
+matt:"/wait-what: \"talk in ASD-STE100 Simplified Technical English\".",src:"S25 · /wait-what",
+why:"Your rules say: plain words, what it is, what it does, why it matters. STE is very exact, but it can feel cold and it leaves out the \"why\" stories.",
+o:[{k:"A",t:"V3: beginner-friendly words to you; STE for Claude's files",p:"Easy to read, and files stay exact.",c:"Friendly words are sometimes less exact."},
+{k:"B",t:"Matt: STE to you too",p:"Very exact replies.",c:"Hard for a beginner; fewer explanations."},
+{k:"C",t:"Beginner words, but STE's short-sentence habit (one idea per sentence)",p:"Easy and clear.",c:"Small change in how replies read."}],
+r:"A",ag:"Friendly replies can get long; short-sentence STE is the guard against that."},
+
+{t:"Whether Claude may send (push) work to GitHub",short:"Push guard",
+story:"Sending finished homework to school. Is Claude allowed to send it after every step, or is the door locked so only you can send it?",
+v3:"Our CLAUDE.md: \"small commits pushed after each step\".",
+matt:"/git-guardrails-claude-code blocks \"git push (all variants including --force)\".",src:"S27 · /git-guardrails-claude-code",
+why:"Pushing after each step is what saves work when a cloud chat ends. Blocking all pushes would lose work. But a dangerous push (force-push, or a push to main) can break the project.",
+o:[{k:"A",t:"Our rule: no guard, push freely",p:"Nothing to set up.",c:"A mistaken force-push or a push to main is possible."},
+{k:"B",t:"Matt: block all pushes",p:"The safest for the project.",c:"Work is lost when a cloud chat ends. Breaks continuity."},
+{k:"C",t:"Partial guard: allow pushes to Claude's own branch; block force-push and pushes to main",p:"Keeps saving work and blocks the dangerous pushes.",c:"One hook (a small script) to set up and keep working."}],
+r:"C",ag:"A hook is a settings change, so it waits for a phase end and your OK."},
+
+{t:"Where lessons and decisions are saved",short:"Lessons place",
+story:"When the class learns something, do you write it in the class rule book, or in a separate scrapbook?",
+v3:"Decisions go \"straight into their real home: the workflow doc\".",
+matt:"/chief-of-staff: \"remember what each one taught you in a wiki the next session can read\".",src:"S32 · /chief-of-staff",
+why:"A second place means two places to keep the same. We already have DECISIONS.md, STATE.md and the retro files, which do the wiki's job.",
+o:[{k:"A",t:"V3: one real home for each thing",p:"One place to look; nothing gets out of step.",c:"Small \"how a helper got stuck\" lessons may have no natural home."},
+{k:"B",t:"Matt: add a lessons wiki",p:"Every lesson in one place for the next chat.",c:"A second place that can disagree with the first."},
+{k:"C",t:"V3, plus a short \"Lessons\" list inside the existing retro file",p:"Lessons have a home without a new place.",c:"The retro file grows."}],
+r:"A",ag:"A lesson that is not a decision might get lost."},
+
+{t:"Questions in the \"loop me in\" skill",short:"Loop-me questions",
+story:"The same café story as card 3. Matt's \"loop me in\" skill asks a whole round of questions at once. V3 says, in chat, one at a time.",
+v3:"In chat, ask one question at a time.",
+matt:"/loop-me: \"a round of questions at a time\".",src:"S33 · /loop-me",
+why:"This is the same choice as card 3, in a different skill. Pick the same letter as card 3 unless you want loop-me to be different.",
+o:[{k:"A",t:"V3: one at a time in chat",p:"Same as card 3.",c:"Slower."},
+{k:"B",t:"Matt: a full round",p:"Faster.",c:"Easy to miss questions."},
+{k:"C",t:"Small batches: up to 3 per message",p:"Middle way.",c:"A rule change from 9 Dec."}],
+r:"A",ag:"With many small questions, chat takes longer."}
+];
+const KEY="clash-answers-v1";
+let S={};
+try{S=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){S={}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const cards=document.getElementById("cards");
+cards.innerHTML=C.map((c,i)=>{const n=i+1;return `<article class="card" id="clash-${n}">
+<div class="head"><span class="num">${n}</span><h2>${esc(c.t)}</h2></div>
+<div class="story"><h3>The simple story</h3><p style="margin:0">${esc(c.story)}</p></div>
+<div class="sides"><div class="side"><h3>V3 says</h3>${esc(c.v3)}</div><div class="side m"><h3>Matt says</h3>${esc(c.matt)}<span class="src">Where: ${esc(c.src)}</span></div></div>
+<div class="why"><h3>Why it matters</h3>${esc(c.why)}</div>
+<fieldset class="opts" style="border:0;padding:0;margin:0"><legend class="sr" style="font-weight:700;margin-bottom:8px">Your choice</legend>
+${c.o.map(o=>`<label class="opt"><input type="radio" name="c${n}" id="c${n}${o.k}" value="${o.k}"><span><span class="t">${o.k}. ${esc(o.t)}</span>${o.k===c.r?'<span class="rec">My pick</span>':''}<span class="pc"><span><b>Good:</b> ${esc(o.p)}</span><span><b>Bad:</b> ${esc(o.c)}</span></span></span></label>`).join("")}
+</fieldset>
+<div class="pick"><b>My pick: ${c.r}.</b> The case against it: ${esc(c.ag)}</div>
+<label class="note" for="n${n}">Your note (optional)<textarea id="n${n}" placeholder="Anything to add, or why you chose differently"></textarea></label>
+</article>`}).join("");
+const board=document.getElementById("board");
+const paint=()=>{let done=0;board.innerHTML=C.map((c,i)=>{const n=i+1,a=S["c"+n];if(a)done++;return `<a class="tile${a?" on":""}" href="#clash-${n}"><span class="n">${n}</span><span>${esc(c.short)}</span><span class="a">${a?"Chose "+a:"Open"}</span></a>`}).join("");
+const txt=`${done} of ${C.length} answered`;document.getElementById("count").textContent=txt;document.getElementById("barCount").textContent=txt};
+C.forEach((c,i)=>{const n=i+1;const a=S["c"+n];if(a){const el=document.getElementById("c"+n+a);if(el)el.checked=true}const t=document.getElementById("n"+n);t.value=S["n"+n]||"";t.addEventListener("input",()=>{S["n"+n]=t.value;save()})});
+cards.addEventListener("change",e=>{if(e.target.type==="radio"){S[e.target.name]=e.target.value;save();paint()}});
+document.getElementById("useRec").addEventListener("click",()=>{C.forEach((c,i)=>{const n=i+1;if(!S["c"+n]){S["c"+n]=c.r;document.getElementById("c"+n+c.r).checked=true}});save();paint()});
+const clearDlg=document.getElementById("clear");
+let armed=false;
+clearDlg.addEventListener("click",()=>{if(!armed){armed=true;clearDlg.textContent="Click again to clear all";setTimeout(()=>{armed=false;clearDlg.textContent="Clear"},4000);return}
+S={};save();document.querySelectorAll("input[type=radio]").forEach(r=>r.checked=false);document.querySelectorAll("textarea").forEach(t=>t.value="");armed=false;clearDlg.textContent="Clear";paint()});
+document.getElementById("copy").addEventListener("click",async()=>{
+const lines=["My answers to the 15 clashes (V3 vs Matt):"];
+C.forEach((c,i)=>{const n=i+1,a=S["c"+n],note=(S["n"+n]||"").trim();lines.push(`${n}. ${c.short}: ${a?a+(a===c.r?" (your pick)":" (not your pick)"):"not answered"}${note?" | note: "+note:""}`)});
+const text=lines.join("\n");const out=document.getElementById("out");document.getElementById("outText").textContent=text;out.style.display="block";
+try{await navigator.clipboard.writeText(text)}catch(e){out.firstElementChild.textContent="Copying was blocked."}
+out.scrollIntoView({behavior:"smooth",block:"center"})});
+paint();
+}
+</script>
+</body>
+</html>

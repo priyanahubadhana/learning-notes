@@ -1,0 +1,39 @@
+# T6: blocks 15-0001..15-0520
+15-0001..15-0004	S12	Rulebook purpose: standard any AI checks screens against
+15-0005..15-0014	S12	North star and feeling: design standard
+15-0015..15-0035	S05	Reference look and borrowed brands: ideas for exploring UI
+15-0036..15-0096	S12	Core principles 1-8: standards screens are checked against
+15-0097..15-0101	S11	Reliable: reproduce fault, test tricky cases
+15-0102..15-0107	S04	Plain words, same names everywhere: shared vocabulary
+15-0108..15-0162	S12	Customisation, frame, close rules, never lose a feature
+15-0163..15-0172	S12	Sketchbook rules: look standards for review
+15-0173..15-0205	S05	Picks and art references: how the look was explored
+15-0206..15-0238	S12	Not AI-made, quality bar, real content standards
+15-0239..15-0278	S05	Inspiration, artists and app lessons: look exploration
+15-0279..15-0295	S12	Theme definition and tokens: standard values
+15-0296..15-0307	S04	Palette picks with reasons: decision records
+15-0308..15-0333	S12	Final palette, fonts: token standards
+15-0334..15-0335	S04	Font decision with reason
+15-0336	S12	Quick fonts standard
+15-0337..15-0338	S04	Quick fonts decision
+15-0339..15-0348	S12	Fonts and icon standards
+15-0349..15-0352	S04	Icon decisions with reasons
+15-0353..15-0358	S12	Spacing, radius, layers standards
+15-0359..15-0360	S04	Radius decision with reason
+15-0361..15-0367	S12	Motion standards
+15-0368..15-0369	S04	Motion scale decision
+15-0370..15-0385	S12	Component looks and density standards
+15-0386..15-0387	S04	Compact density decision
+15-0388..15-0407	S12	Theme tokens, frame, side rail, top bar standards
+15-0408..15-0409	S04	Top bar decision with reason
+15-0410..15-0414	S12	Side bar and panel standards
+15-0415..15-0416	S04	Side list width decision
+15-0417..15-0422	S12	Side bar look standards
+15-0423..15-0429	S05	Side bar variants compared to explore UI
+15-0430..15-0445	S12	Final side bar, scrolling, bar names standards
+15-0446..15-0449	S04	Bar names decision with reason
+15-0450..15-0467	S12	Tool bar standards
+15-0468..15-0469	S04	Tool bar height decision
+15-0470..15-0501	S12	Tool bar editing and folding standards
+15-0502..15-0503	S04	Circle corner decision with reason
+15-0504..15-0520	S12	Floating bar rules and Action bar standards

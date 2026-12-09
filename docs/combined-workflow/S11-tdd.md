@@ -6,8 +6,27 @@
 
 ## How our workflow fits here
 
-_No note yet._
+Fit: The V2 record says to repeat each fault on purpose, fix the root cause, then test again. Always test fast taps, pen versus finger, offline and reload.
+Plain: Make a bug happen again first, fix it, then prove it with a test.
 
-## Our workflow, word for word (V3) · 0 blocks
+<sub>Placed by ticket T6.</sub>
 
-_No V3 block has this as its main place._
+## Our workflow, word for word (V3) · 5 blocks
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 1. Principles › The core principles</sub>
+
+<!-- 15-0097 -->
+**9. Reliable, never stuck.**
+
+<!-- 15-0098 -->
+- A fault is made to happen again on purpose, fixed at its root, and tested again.
+
+<!-- 15-0099 -->
+- Tricky cases are always tested: fast taps, pen versus finger, offline, reload.
+
+<!-- 15-0100 -->
+- Nothing waits without a message and a way out (like Cancel or Back).
+
+<!-- 15-0101 -->
+- Mistake-proof design: the wrong action is made impossible (poka-yoke), for example a Save button that cannot be pressed twice.

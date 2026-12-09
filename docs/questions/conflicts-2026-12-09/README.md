@@ -106,3 +106,7 @@ Most are one-line notes in a skill (for example /deslop must keep our "clear, co
 | [7-our-own-rules.md](7-our-own-rules.md) | Clashes inside our own rules; checks of the 23 Clash lines | 31 (12 / 12 / 7) |
 
 Each finding gives: the skill's words and ours (file and line), why it matters, options with one "let Claude judge" option, a pick and the case against.
+
+## Owner's answers
+
+- **R1 (9 Dec):** no book wins by default. Every conflicting point is settled one by one on its merits, and the result is merged into one single rule book with the best of all three (CLAUDE.md, the 26 Nov answers, V3) and the skills. After that, skills point to that one book instead of copying it.

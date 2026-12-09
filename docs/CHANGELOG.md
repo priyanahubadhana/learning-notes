@@ -2,6 +2,12 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 9 Dec 2026: combined workflow, S05 and S12 split into parts (owner's B+C)
+
+- **What:** the two long sections are split by topic: S05 (about 20,000 words) into 11 parts (principles and inspiration, look and frame, screen pictures, galaxy graph and illustrations, versions and how we work, diagrams; current V3 first, then the V2-record copies), S12 (about 16,000 words) into 7 parts by its own headings. `S05-prototype.md` and `S12-mp-code-review.md` stay as first pages: fit note, then a clickable contents table with a one-line summary per part. Parts live in `S05-prototype/` and `S12-mp-code-review/`, each with back, contents and next links; the largest is about 3,100 words. Every link to a block now points at the part holding it (README and 7 sections updated by the build). The split is a rule file (`tools/parts.tsv`) read by `assemble.py`, so a rebuild keeps it. `check.py` now also checks every anchor appears exactly once in all files and every block link lands; it PASSes, and it was shown to fail on a duplicated block, a changed V3 word and a stale link.
+- **Why:** the owner picked B+C: the long sections were too long to read.
+- **Files:** docs/combined-workflow/ (S05, S12, their new folders, README, S01, S07, S18, S19, S21, S34), docs/tools/matt-pocock-skills/merge/tools/ (assemble.py, check.py, parts.tsv), merge/SPEC.md, docs/DECISIONS.md, docs/CHANGELOG.md.
+
 ### 9 Dec 2026: combined workflow, V3 inside Matt Pocock's skill map (own branch, not merged)
 
 - **What:** `docs/combined-workflow/` holds every word of the owner's "My Claude development workflow Version 3" (all 16 tabs, 3,445 blocks), each block placed in the Matt skill where it fits (36 sections for his 40 skills, plus S99 "our own"); every section has a fit note (STE line + plain line) and the clash lines. Built with Matt's own flow: spec, tickets, 9 parallel helpers, two-axis review, fix round, focused audit. Helpers chose places by block id; a script copied the text, so nothing was retyped. `tools/check.py` passes. V3 was only read (version 1796811781-3ae6 unchanged).

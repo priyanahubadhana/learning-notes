@@ -12,14 +12,14 @@ In plain words: Matt's skills are the rooms of a house; our V3 rules are the fur
 | [S02](S02-grill-with-docs.md) | /grill-with-docs | Grilling with a paper trail (glossary, decision records) | 12 |
 | [S03](S03-grilling.md) | /grilling, /grill-me | The interview itself: one question at a time until settled | 22 |
 | [S04](S04-domain-modeling.md) | /domain-modeling | Shared words (glossary) and decision records (ADRs) | 343 |
-| [S05](S05-prototype.md) | /prototype | Throwaway prototypes: logic, and UI variations to look at | 1172 |
+| [S05](S05-prototype.md) | /prototype | Throwaway prototypes: logic, and UI variations to look at (in 11 parts) | 1172 |
 | [S06](S06-handoff.md) | /handoff, /claude-handoff | Handoffs between chats, folders and people | 72 |
 | [S07](S07-to-spec.md) | /to-spec | Turning decisions into a spec | 490 |
 | [S08](S08-to-tickets.md) | /to-tickets | Cutting a spec into tracer-bullet tickets with blocking edges | 11 |
 | [S09](S09-implement.md) | /implement | Building one ticket | 20 |
 | [S10](S10-implement-spec.md) | /implement-spec | Building a whole spec with parallel helpers on one branch | 4 |
 | [S11](S11-tdd.md) | /tdd | Tests first, red then green, at agreed seams | 15 |
-| [S12](S12-mp-code-review.md) | /mp-code-review | Two-axis review: standards and spec | 737 |
+| [S12](S12-mp-code-review.md) | /mp-code-review | Two-axis review: standards and spec (in 7 parts) | 737 |
 | [S13](S13-pr.md) | /pr | The shape of a pull request: evidence, one-way or two-way door | 3 |
 | [S14](S14-retro.md) | /retro | Improving the environment after a session | 15 |
 | [S15](S15-triage.md) | /triage | Incoming bugs and requests | 11 |

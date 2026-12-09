@@ -21,11 +21,22 @@ secs = [l.split("\t") for l in open("tools/sections.tsv", encoding="utf-8").read
 valid = {s[0] for s in secs}
 bad = sorted({s for s in place.values() if s not in valid})
 if bad: fail.append(f"unknown sections: {bad}")
+parts = {}
+for line in open("tools/parts.tsv", encoding="utf-8"):
+    if line.strip() and not line.startswith("#"):
+        r = line.rstrip("\n").split("\t"); parts.setdefault(r[0], []).append(r[1])
 text = {}
 for sid, names, title in secs:
     f = os.path.join(OUT, f"{sid}-{'our-own' if names.split(',')[0] == '(none)' else names.split(',')[0]}.md")
     if not os.path.exists(f): fail.append(f"missing file {f}"); continue
     t = open(f, encoding="utf-8").read(); text[sid] = t + "\n"
+    if sid in parts:
+        stem = f[:-3]; have = sorted(os.path.basename(x)[:-3] for x in glob.glob(os.path.join(stem, "*.md")))
+        if have != sorted(parts[sid]): fail.append(f"{sid}: part files {have} differ from parts.tsv {parts[sid]}")
+        for slug in parts[sid]:
+            pf = os.path.join(stem, slug + ".md")
+            if f"]({os.path.basename(stem)}/{slug}.md)" not in t: fail.append(f"{sid}: first page has no link to part {slug}")
+            if os.path.exists(pf): text[sid] += open(pf, encoding="utf-8").read() + "\n"
     fit = t.split("## How our workflow fits here", 1)[1].split("\n## Our workflow", 1)[0]
     if "_No note yet._" in fit or "**Fit:**" not in fit or "**Plain:**" not in fit: fail.append(f"{sid}: fit note missing or without Fit/Plain lines")
     for n in names.split(","):
@@ -39,11 +50,21 @@ for b in blocks:
     s = place.get(b["id"])
     if s and s in text and f'<a id="b{b["id"]}"></a>\n\n{norm(b)}\n\n'  not in text[s]:
         fail.append(f"text of {b['id']} not found word for word in {s}")
+# Exactly once: every block's anchor appears once in the whole output, and every link to a block lands on its anchor.
+allmd = glob.glob(os.path.join(OUT, "**", "*.md"), recursive=True); anchors = {}
+for f in allmd:
+    for a in re.findall(r'<a id="b(\d\d-\d{4})"></a>', open(f, encoding="utf-8").read()): anchors.setdefault(a, []).append(f)
+fail += [f"block {a} appears {len(fs)} times" for a, fs in anchors.items() if len(fs) != 1]
+fail += [f"block {b['id']} has no anchor in the output" for b in blocks if b["id"] not in anchors]
+for f in allmd:
+    for tgt, a in re.findall(r"\]\(([^)#\s]*\.md)#b(\d\d-\d{4})\)", open(f, encoding="utf-8").read()):
+        dest = os.path.normpath(os.path.join(os.path.dirname(f), tgt))
+        if anchors.get(a, [None])[0] != dest: fail.append(f"{os.path.relpath(f, OUT)}: link {tgt}#b{a} does not land on its block")
 s99 = [i for i, s in place.items() if s == "S99"]
 
 skills = {os.path.basename(os.path.dirname(f)) for f in glob.glob(os.path.join(ROOT, ".claude/skills/*/SKILL.md"))} - {d for d in os.listdir(os.path.join(ROOT, ".claude/skills")) if d.startswith("speckit")}
 named = {n for s in secs for n in s[1].split(",")} - {"(none)"}
 if skills != named: fail.append(f"skills not mapped: {sorted(skills - named)}; extra: {sorted(named - skills)}")
-print(f"blocks {len(blocks)}, placed {len(place)}, sections {len(secs)}, skills {len(named)}")
+print(f"blocks {len(blocks)}, placed {len(place)}, sections {len(secs)}, skills {len(named)}, files {len(allmd)}, anchors {len(anchors)}")
 print("PASS" if not fail else "FAIL\n" + "\n".join(fail[:40]) + (f"\n... {len(fail)} problems" if len(fail) > 40 else ""))
 sys.exit(1 if fail else 0)

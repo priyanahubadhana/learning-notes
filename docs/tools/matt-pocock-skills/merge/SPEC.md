@@ -19,10 +19,11 @@ In plain words: Matt's skill pack is the house; every room is one of his skills.
 6. **S99 only with a reason.** A block goes to S99 ("Our own") only when no Matt skill is a fair home; the assign line says why.
 7. **Notes follow V3's writing rules.** Two layers: a precise STE line for Claude, then a plain line for a beginner. Short sentences, one word for one thing.
 8. **Record copies follow their twin (added in the fix round).** The V2 rulebook (tab 15) repeats much of the current design tabs. A rulebook block whose exact text (25 characters or more, not a heading) repeats a block of a current tab goes to the same section as that twin. The current tab is the authority. `assemble.py` applies this after the tickets and after `assign/zz-review-fixes.tsv`, whose `!` lines override earlier placements.
+9. **Long sections in parts (added 9 Dec, owner picked B+C).** A section listed in `tools/parts.tsv` (S05, S12) keeps its first page (fit note and a contents table with a one-line summary per part); its V3 blocks go into `<section>/<NN-topic>.md`, one file per topic, in V3 order. Each block matches exactly one row, or `assemble.py` reports an error. Links to a block point at the part that holds it.
 
 ## Done when (proof)
 
-- `python3 -I tools/check.py` passes: checksums match, every block placed once, every block's exact text is in the output, every section has a fit note, every S99 group has a reason.
+- `python3 -I tools/check.py` passes: checksums match, every block placed once, every block's exact text is in the output, every block's anchor appears exactly once across all files, every link to a block lands on it, every section has a fit note, every S99 group has a reason.
 - The live V3 doc still has version `1796811781-3ae6`.
 - A fresh reviewer that did no placing checks both axes (Matt's /mp-code-review): **Standards** (rules 4–7) and **Spec** (placements are sensible). Its findings are fixed once.
 

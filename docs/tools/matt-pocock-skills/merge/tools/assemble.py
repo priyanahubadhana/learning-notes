@@ -41,6 +41,18 @@ for b in blocks:
     if b["id"][:2] == "15" and b["text"] in twins and b["id"] in place and twins[b["text"]] in place:
         t = place[twins[b["text"]]]
         if place[b["id"]] != t: place[b["id"]] = t; why[b["id"]] = f"follows its twin {twins[b['text']]}"; aligned += 1
+# Long sections are split into parts (tools/parts.tsv); the first page keeps the section's file name.
+parts = {}
+for line in open("tools/parts.tsv", encoding="utf-8"):
+    if not line.strip() or line.startswith("#"): continue
+    sid, slug, pre, rx, ptitle, summ = line.rstrip("\n").split("\t")
+    parts.setdefault(sid, []).append(dict(slug=slug, pre=pre.split(","), rx=re.compile(rx), title=ptitle, summary=summ))
+part_of = {}
+for i, s in place.items():
+    if s not in parts: continue
+    hit = [q["slug"] for q in parts[s] if i[:2] in q["pre"] and q["rx"].search(byid[i]["path"])]
+    if len(hit) != 1: errors.append(f"part rule: {i} ({byid[i]['path']}) matches {hit or 'no part'} of {s}")
+    if hit: part_of[i] = hit[0]
 notes = {}
 for f in sorted(glob.glob("notes/*.md")):
     t = os.path.basename(f)[:-3]; cur = None
@@ -53,8 +65,7 @@ def link_ids(line):
     def rep(m):
         i = m.group(1); s2 = place.get(i)
         if not s2: return m.group(0)
-        nm = [x for x in sections if x[0] == s2][0]
-        return f"[{i}]({fname(*nm)}#b{i})"
+        return f"[{i}]({target(i)}#b{i})"
     return re.sub(r"`?\b(\d\d-\d{4})\b`?", rep, line)
 def fmt_note(txt):
     out = []
@@ -68,6 +79,19 @@ def render(b):
     if b["kind"] == "heading": return "#### " + b["text"].lstrip("#").strip()
     return b["text"]
 fname = lambda sid, names, title: f"{sid}-{'our-own' if names[0] == '(none)' else names[0]}.md"
+def target(i):
+    nm = [x for x in sections if x[0] == place[i]][0]; f = fname(*nm)
+    return f"{f[:-3]}/{part_of[i]}.md" if i in part_of else f
+def body_lines(ids, sid):
+    L, last = [], None
+    for i in ids:
+        b = byid[i]; tab = TABS[i[:2]]; pth = b["path"].split(" › ") if b["path"] else []
+        if pth and tab.split(" › ")[-1].startswith(pth[0].split(" (")[0]): pth = pth[1:]
+        src = " › ".join([tab] + pth)
+        if src != last:
+            L += ["", f"<sub>From V3: {src}</sub>", ""]; last = src
+        L += [f'<a id="b{i}"></a>', "", render(b), ""]
+    return L
 index = []
 for sid, names, title in sections:
     mine = sorted([i for i, s in place.items() if s == sid], key=order.get)
@@ -88,15 +112,25 @@ for sid, names, title in sections:
     L.append("\n\n".join(body) if body else "_No note yet._")
     L += ["", f"## Our workflow, word for word (V3) · {len(mine)} block{'s' if len(mine) != 1 else ''}", ""]
     if not mine: L.append("_No V3 block has this as its main place._")
-    last = None
-    for i in mine:
-        b = byid[i]; tab = TABS[i[:2]]; pth = b["path"].split(" › ") if b["path"] else []
-        if pth and tab.split(" › ")[-1].startswith(pth[0].split(" (")[0]): pth = pth[1:]
-        src = " › ".join([tab] + pth)
-        if src != last:
-            L += ["", f"<sub>From V3: {src}</sub>", ""]; last = src
-        if sid == "S99" and why.get(i): pass
-        L += [f'<a id="b{i}"></a>', "", render(b), ""]
+    if sid in parts:
+        stem = fname(sid, names, title)[:-3]; os.makedirs(os.path.join(OUT, stem), exist_ok=True)
+        for old in glob.glob(os.path.join(OUT, stem, "*.md")): os.remove(old)
+        ps = parts[sid]; nwords = 0
+        L += [f"This section is long, so its V3 text is split into {len(ps)} parts by topic. Every block keeps its anchor (`#bNN-NNNN`); a link to a block goes to the part that holds it.", "",
+              "| Part | What it holds | V3 blocks |", "| --- | --- | --- |"]
+        for k, q in enumerate(ps):
+            ids = [i for i in mine if part_of.get(i) == q["slug"]]
+            L.append(f"| [{k+1}. {q['title']}]({stem}/{q['slug']}.md) | {q['summary']} | {len(ids)} |")
+            P = [f"# {sid} · part {k+1} of {len(ps)} · {q['title']}", "",
+                 f"Part of [{sid} · {title}](../{stem}.md) (contents, and how our workflow fits Matt's /{names[0]}). {q['summary']}", "",
+                 f"## Our workflow, word for word (V3) · {len(ids)} block{'s' if len(ids) != 1 else ''}"]
+            P += body_lines(ids, sid)
+            nav = [f"[← {k}. {ps[k-1]['title']}]({ps[k-1]['slug']}.md)" if k else None, f"[Contents](../{stem}.md)",
+                   f"[{k+2}. {ps[k+1]['title']}]({ps[k+1]['slug']}.md) →" if k + 1 < len(ps) else None]
+            P += ["", "---", "", " · ".join(x for x in nav if x)]
+            open(os.path.join(OUT, stem, q["slug"] + ".md"), "w", encoding="utf-8").write("\n".join(P).rstrip() + "\n")
+    else:
+        L += body_lines(mine, sid)
     if sid == "S99":
         rs = sorted({why[i] for i in mine if why.get(i)})
         if rs: L += ["", "## Why these have no Matt home", ""] + [f"- {r}" for r in rs]
@@ -108,7 +142,8 @@ R = ["# My Claude development workflow, combined with Matt Pocock's skills", "",
      "In plain words: Matt's skills are the rooms of a house; our V3 rules are the furniture, each carried into the room where it is used.", "",
      "| Section | Matt skill(s) | What it is | V3 blocks |", "| --- | --- | --- | --- |"]
 for sid, names, title, k in index:
-    R.append(f"| [{sid}]({fname(sid, names, title)}) | {', '.join('/'+n for n in names if n != '(none)') or '—'} | {title} | {k} |")
+    sp = f" (in {len(parts[sid])} parts)" if sid in parts else ""
+    R.append(f"| [{sid}]({fname(sid, names, title)}) | {', '.join('/'+n for n in names if n != '(none)') or '—'} | {title}{sp} | {k} |")
 open(os.path.join(OUT, "README.md"), "w", encoding="utf-8").write("\n".join(R) + "\n")
 json.dump({"place": place, "errors": errors}, open("build/placement.json", "w"), indent=0)
 print(f"placed {len(place)}/{len(blocks)}; errors {len(errors)}; record blocks moved to follow their twin: {aligned}")

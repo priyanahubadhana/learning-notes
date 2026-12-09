@@ -19,7 +19,7 @@
 
 - **Fit:** Write what each screen must do (bars, menus, sheets, database, boards, settings, owner wishes) as testable behaviour lines inside the spec.
 - **Plain:** The "what it should do" list for each screen, written so a test can check each line.
-- **Also:** [10-0286](S11-tdd.md#b10-0286) (test order) is in S11; most of [10-0190](S12-mp-code-review.md#b10-0190)..[10-0280](S12-mp-code-review.md#b10-0280) (shared rules) is in S12.
+- **Also:** [10-0286](S11-tdd.md#b10-0286) (test order) is in S11; most of [10-0190](S12-mp-code-review/04-screens-and-review-checklist.md#b10-0190)..[10-0280](S12-mp-code-review/04-screens-and-review-checklist.md#b10-0280) (shared rules) is in S12.
 
 <sub>Note from ticket T4.</sub>
 

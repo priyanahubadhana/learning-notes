@@ -10,7 +10,7 @@
 - **Plain:** This is the road map; the other rooms are stops on it.
 - **Fit:** [01-0086](S01-ask-matt.md#b01-0086) and /ask-matt set the same limit, the ~150k-token "smart zone". At that limit V3 starts a fresh chat; at a phase boundary the /ask-matt default is /compact.
 - **Plain:** Both say a chat gets tired near 150,000 tokens; we open a new chat, Matt usually squeezes the old one.
-- **Also:** [01-0058](S12-mp-code-review.md#b01-0058) (S12), [16-0006](S06-handoff.md#b16-0006) (S06).
+- **Also:** [01-0058](S12-mp-code-review/01-review-steps.md#b01-0058) (S12), [16-0006](S06-handoff.md#b16-0006) (S06).
 
 <sub>Note from ticket T1.</sub>
 

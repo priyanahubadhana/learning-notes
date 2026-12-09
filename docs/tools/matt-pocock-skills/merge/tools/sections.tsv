@@ -1,0 +1,37 @@
+S01	ask-matt	The map: flows, the main flow, on-ramps, phase boundaries
+S02	grill-with-docs	Grilling with a paper trail (glossary, decision records)
+S03	grilling,grill-me	The interview itself: one question at a time until settled
+S04	domain-modeling	Shared words (glossary) and decision records (ADRs)
+S05	prototype	Throwaway prototypes: logic, and UI variations to look at
+S06	handoff,claude-handoff	Handoffs between chats, folders and people
+S07	to-spec	Turning decisions into a spec
+S08	to-tickets	Cutting a spec into tracer-bullet tickets with blocking edges
+S09	implement	Building one ticket
+S10	implement-spec	Building a whole spec with parallel helpers on one branch
+S11	tdd	Tests first, red then green, at agreed seams
+S12	mp-code-review	Two-axis review: standards and spec
+S13	pr	The shape of a pull request: evidence, one-way or two-way door
+S14	retro	Improving the environment after a session
+S15	triage	Incoming bugs and requests
+S16	diagnosing-bugs	Hard bugs: a feedback loop that goes red first
+S17	wayfinder	Huge foggy efforts: a map of decision tickets
+S18	improve-codebase-architecture	Survey for deepening opportunities
+S19	codebase-design	Deep modules, seams, interfaces
+S20	research	Research from high-trust primary sources, cited
+S21	wizard	Step-by-step wizards for things only a human can do
+S22	setup-matt-pocock-skills	One-time setup per repo
+S23	teach	Teaching over several sessions
+S24	to-questionnaire	A questionnaire for the one person who can decide
+S25	wait-what	Re-explaining a message that did not land
+S26	writing-for-agents	Writing skills, CLAUDE.md and docs for agents
+S27	git-guardrails-claude-code	Hooks that block dangerous git commands
+S28	setup-pre-commit	Pre-commit checks
+S29	setup-ts-deep-modules	Enforcing module boundaries
+S30	migrate-to-shoehorn	Test data without type casts
+S31	scaffold-exercises	Exercise scaffolds
+S32	chief-of-staff	Delegating and remembering across work
+S33	loop-me	Recurring loops
+S34	perfect-docs	The target shape of a documentation site
+S35	software-factory	Running agents as a software factory
+S36	writing-beats,writing-fragments,writing-shape	Writing prose: beats, fragments, shape
+S99	(none)	Our own: V3 material no Matt skill covers (reason required per block group)

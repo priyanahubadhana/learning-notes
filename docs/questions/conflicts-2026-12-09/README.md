@@ -110,3 +110,43 @@ Each finding gives: the skill's words and ours (file and line), why it matters, 
 ## Owner's answers
 
 - **R1 (9 Dec):** no book wins by default. Every conflicting point is settled one by one on its merits, and the result is merged into one single rule book with the best of all three (CLAUDE.md, the 26 Nov answers, V3) and the skills. After that, skills point to that one book instead of copying it.
+
+## After the research (9 Dec): best answer for each decision
+
+Research: [research-a-skills-agents.md](research-a-skills-agents.md) (R2, R3, D8 to D12, D20 to D24, Part 3) and [research-b-method.md](research-b-method.md) (R1, D1 to D7, D13 to D19), each with Anthropic quotes and links. Merge check: [merge-check.md](merge-check.md).
+
+**Already answered by the owner on 9 Dec** (the 15 V3-vs-Matt clash answers on branch `claude/pocock-handoff-questions-s578bn`, `docs/questions/clash-answers-2026-12-09.md`). These are not asked again. Where the research disagrees, the new reason is given once and the owner's answer stands unless the owner changes it.
+
+| Decision | Owner's 9 Dec answer | Research | Status |
+|---|---|---|---|
+| D1 questions | One at a time in chat (clash 3, 15) | Same; use the multiple-choice box with the pick first | Answered |
+| D2 tries before escalating | C, ladder without Fable (clash 1) | One ladder in one place; a try needs new evidence | Answered; the number (3/2/1) still to be written in the one book |
+| D3 Fable | No Fable on the ladder (clash 1) | Research found Fable may bill to usage credits on some plans: a further reason for the owner's answer | Answered |
+| D4 test writer | C (clash 9, 10) | Same, plus a hook so the builder cannot edit Opus's tests | Answered; the hook is new, needs a yes |
+| D13 handoff | One repo file, rewritten in place, pushed (clash 8) | Same | Answered |
+| D14 decisions | Big decisions recorded, plus a history log; a lessons wiki (clash 4, 5, 14) | Research prefers one home (DECISIONS.md) to avoid drift | Answered; research disagrees on the wiki (reason: two places that can disagree) |
+| D17 test runs | Full suite once at the end (clash 11) | Fast tests on each push, full set at merge and nightly in GitHub Actions (free for public repos, to confirm) | Answered; research adds CI as an option |
+| D22 push guard | Lock main now; project hook plus a test at the phase end (clash 13) | Same, plus three more blocks (git restore ., git stash drop/clear) | Answered; the extra blocks need a yes |
+| D24 words | STE everywhere plus a beginner reply to the owner (clash 12) | /unslop and /technical-writing only on request; never reword the owner's words | Partly answered |
+
+**Still open, with the researched best answer:**
+
+| Decision | Researched best answer |
+|---|---|
+| R2 hard rules | The six walls, plus a seventh: never get around a guard. Each wall is backed by a hook or a deny rule where possible. |
+| R3 auto-loading | Advice skills load by themselves; work skills only by name; a short "work skills menu" in the one book so Claude can suggest them. |
+| D5, D6, D7 Spec Kit | Keep only /speckit-specify and /speckit-clarify, by name only; stop /speckit-tasks; quality checks on the top layer only; its scripts need PowerShell, which the cloud lacks. |
+| D8 reviewers | One reviewer agent per part; Matt's smell list as at most five optional notes; /thermos at release. |
+| D9 seams | The seam list lives once in rules/architecture.md; the four skills point to it. |
+| D10 old tests | Move each old check to the new interface; retire a test file only through the existing test-guard-reason channel. |
+| D11 /implement-spec | Off; borrow only its "next ready task" ordering. |
+| D12 /prototype | By name only; one page in docs/prototypes/, never src/; matches clash 6 (rough sketches). |
+| D15 artifacts | Artifacts for mock-ups and questions; the site for reading; decisions copied to the repo the same day. |
+| D16 design system | One line now (new screens follow V3); full rewrite of rules/ at the phase end. |
+| D18 30K-token gate | No gate on planned tasks; ask for unplanned large jobs or past 80% of the week. |
+| D19 needs the owner | One list of seven items in the one book, plus a list of routine steps that need no approval. |
+| D20 /to-spec, /triage | A local line each: /to-spec writes a Draft spec in docs/features; /triage changes the scenario first. |
+| D21 /chief-of-staff | Lessons wait for the phase end; Claude may fix only a broken existing check at once. |
+| D23 thermo agents | Add effort medium (the docs confirm it works), read-only tools, and the right base branch. |
+| Part 3 verify | Name it `verify` (Anthropic's docs: a project skill named verify replaces the built-in one, as plan 1M-05 wants). |
+| Part 3 /explain | Add pstack's teach as /explain, by name only. |

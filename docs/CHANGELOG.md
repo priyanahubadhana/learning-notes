@@ -2,6 +2,9 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 9 Dec 2026: conflicts audit, research and merge check
+What: Anthropic-guided research for each decision, a file-by-file merge check, the sheet updated with the owner's earlier 9 Dec answers, and a handoff. Why: the owner asked for the best solution per question and suspected unmerged files. Files: docs/questions/conflicts-2026-12-09/ (README, research-a, research-b, merge-check), docs/questions/HANDOFF-conflicts-audit.md.
+
 ### 9 Dec 2026: conflicts audit of the skills merge (read only)
 What: a full audit of every conflict between our rules, Matt Pocock's 40 skills, the 42 pstack skills and the 9 Spec Kit skills; 229 findings (33 high) grouped into 3 root and 24 big decisions for the owner. Why: the owner asked to find every conflict and decide each one before the merge. Files: docs/questions/conflicts-2026-12-09/ (README plus 7 detail files). Nothing else changed.
 

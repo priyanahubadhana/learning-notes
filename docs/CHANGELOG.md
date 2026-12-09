@@ -2,6 +2,12 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 9 Dec 2026: research on cards 8 and 13 (handoff place, push guard)
+
+- **What:** a research report with the pros and cons of options A, B and C for both cards, real incidents and a recommendation; the notes behind it. Found: the repo is public and `main` has no branch protection.
+- **Why:** the owner asked for deep research before answering the data-loss question.
+- **Files:** docs/research/reports/Handoff place and push guard.md, docs/research/research_notes/Handoff place and push guard/, docs/CHANGELOG.md.
+
 ### 9 Dec 2026: owner's answers to the 15 clashes recorded
 
 - **What:** the answers, the owner's notes and the case against each are saved; cards 8 and 13 are on hold for a data-loss question.

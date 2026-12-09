@@ -15,6 +15,12 @@ Also: 16-0019 (several questions in a doc may fit S24).
 
 <sub>Placed by ticket T1.</sub>
 
+Fit: Free talk, then a five-line "What I heard", then forms; every pick carries its case against. Run this before any questionnaire.
+Plain: Talk first like friends at a table; write forms later.
+Also: `04-0061`, `04-0063` (S24); `13-0066` (S24).
+
+<sub>Placed by ticket T2.</sub>
+
 ## Our workflow, word for word (V3) · 21 blocks
 
 

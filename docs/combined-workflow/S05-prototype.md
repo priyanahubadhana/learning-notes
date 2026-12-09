@@ -6,6 +6,13 @@
 
 ## How our workflow fits here
 
+Fit: V3 design rules (calm, sentence case, own dialogs, same product new look) shape every UI variation; pictures are approved before build.
+Plain: Sketch the screen first; the owner says yes to the sketch, then we build.
+Clash: `13-0074` V3 says one shared kit, polished pages / Matt's /prototype says "Skip the polish." → the combined workflow follows V3 for owner-facing pictures; owner decides.
+Also: `12-0044` (S04), `13-0035` (S12).
+
+<sub>Placed by ticket T2.</sub>
+
 Fit: Explore a screen look as pictures first; the owner picks, then V3 records the approved picture, the choice and its reason.
 Plain: Like trying paint swatches on the wall before you paint the room.
 Clash: `10-0355` V3 says "No picture, no build: every new screen part is drawn and approved" / Matt's /prototype says "Build a throwaway prototype" (code, not pictures) → the combined workflow follows V3: draw and approve first, then code; owner decides.

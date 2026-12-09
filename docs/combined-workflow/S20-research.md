@@ -6,6 +6,11 @@
 
 ## How our workflow fits here
 
+Fit: Design research (tokens, taste elicitation, agent tools) is cited background; read it before design work, do not re-research.
+Plain: The library shelf we already read; look there first.
+
+<sub>Placed by ticket T2.</sub>
+
 Fit: Claude lists each source it read, how fully it read it, and what it left out. Every rule must trace to a source.
 Plain: Like a footnote list at the end of a book: where each rule came from.
 

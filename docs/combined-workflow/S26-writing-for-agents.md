@@ -11,6 +11,11 @@ Plain: the style guide for notes Claude reads.
 
 <sub>Placed by ticket T1.</sub>
 
+Fit: Briefs under 200 words with file pointers; reports and reviews have line caps; we fork every community skill before use; give limits only as risk needs.
+Plain: Short notes, pointing to the full file, like a sticky note on a folder.
+
+<sub>Placed by ticket T2.</sub>
+
 Fit: Claude picks a diagram by the reader's main need, draws it in the approved style, and writes the doc by V3's working rules.
 Plain: Choose the picture that makes the reader understand fastest, then draw it neatly in our house style.
 Also: 11-0166..0167 (outside diagram skill) is in S27; 11-0291..0303 is in S99.

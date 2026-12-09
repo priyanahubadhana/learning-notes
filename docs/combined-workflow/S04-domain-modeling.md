@@ -6,6 +6,12 @@
 
 ## How our workflow fits here
 
+Fit: Approved mock-ups, the clash log and "which rule wins" are our decision records; log each override with the reason against.
+Plain: A notebook of past rulings, so nobody argues the same case twice.
+Also: `13-0031`, `13-0032` hold the universal decisions of 9 Dec.
+
+<sub>Placed by ticket T2.</sub>
+
 Fit: Use the V3 bar names (Tool bar, Action bar, Selection bar, Hold menu, Mini circle bar) as the shared glossary; one name for one thing, everywhere.
 Plain: Like a shared dictionary: everyone calls the same part by the same word.
 Also: `10-0333`..`10-0336` list the names of what the products already have.

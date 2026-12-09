@@ -12,6 +12,12 @@ Clash: `01-0024`/`01-0047` V3 names /to-spec for tickets and Execute / Matt's /t
 
 <sub>Placed by ticket T1.</sub>
 
+Fit: Break each approved spec into small tickets, one behaviour each, one fresh chat each; /plan makes the final plan before tickets.
+Plain: Cut the cake into slices one person can finish alone.
+Also: `04-0065` is the /plan step.
+
+<sub>Placed by ticket T2.</sub>
+
 ## Our workflow, word for word (V3) · 13 blocks
 
 

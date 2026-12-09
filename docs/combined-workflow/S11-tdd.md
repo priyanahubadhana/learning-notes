@@ -13,6 +13,12 @@ Clash: `01-0056` V3 runs full checks on every save / Matt's /implement says "ful
 
 <sub>Placed by ticket T1.</sub>
 
+Fit: Opus writes tests first, Sonnet builds; proof means a real-person use; full checks run on every save; "Built" is set by a program.
+Plain: The builder never marks their own exam.
+Clash: `05-0007` V3 says Opus writes the tests, Sonnet builds / /implement-spec says implementer "calls the Skill tool with `tdd` to build the ticket" → the combined workflow follows V3; owner decides.
+
+<sub>Placed by ticket T2.</sub>
+
 Fit: Use the V3 test order (PC, then iPad, then iPhone) and its edge cases (fast taps, Pencil versus finger) as the cases for screen tests.
 Plain: The list of awkward ways a person might tap, so the tests try them.
 

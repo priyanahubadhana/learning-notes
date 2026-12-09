@@ -6,7 +6,11 @@
 
 ## How our workflow fits here
 
-_No note yet._
+Fit: Questionnaires give options with a recommended answer; picker pages and taste rounds (12 items, 8 minutes) feed it; Needs you lists pending asks.
+Plain: Ask with pictures and choices, not "do you like it?".
+Also: `04-0067` reminders.
+
+<sub>Placed by ticket T2.</sub>
 
 ## Our workflow, word for word (V3) · 28 blocks
 

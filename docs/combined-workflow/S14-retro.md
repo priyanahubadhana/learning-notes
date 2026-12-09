@@ -11,6 +11,11 @@ Plain: after a build, write down what to do better next time.
 
 <sub>Placed by ticket T1.</sub>
 
+Fit: After each finished task, add one task-log line (date, model, tokens, rounds, hours); /retro reads it.
+Plain: Ring up each sale on the till so the day's total is true.
+
+<sub>Placed by ticket T2.</sub>
+
 ## Our workflow, word for word (V3) · 22 blocks
 
 

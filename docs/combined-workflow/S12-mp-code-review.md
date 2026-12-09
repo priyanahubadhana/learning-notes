@@ -12,6 +12,12 @@ Also: 01-0023 (done when proven), 16-0037 (test steps for owner).
 
 <sub>Placed by ticket T1.</sub>
 
+Fit: The design checklist (tokens, 44 pt, Undo, contrast, i18n) is the Standards axis for any review of screens.
+Plain: A pilot's pre-flight list, run on every screen.
+Also: `04-0019` (S01) says the manager reviews once and checks design against the approved picture.
+
+<sub>Placed by ticket T2.</sub>
+
 Fit: A reviewer checks every screen against these shared rules: same close button, one toast style, fixed sizes and layers, Day, Night and phone-width check.
 Plain: A checklist an inspector walks through on every screen.
 Also: `10-0451` Day, Night and phone-width check; `10-0291` distinct icons.

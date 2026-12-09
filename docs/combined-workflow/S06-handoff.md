@@ -14,6 +14,12 @@ Plain: short postcards while work runs, a full letter at the end.
 
 <sub>Placed by ticket T1.</sub>
 
+Fit: "Nothing lost" is our handoff rule: six-part handoff at chat end, save decisions in batches, check limits first.
+Plain: Leave a note for the next shift before you go home.
+Clash: `04-0040` V3 says handoffs live in Claude Docs / Matt's /handoff says "Save to the temporary directory ... not the current workspace" → the combined workflow follows V3; owner decides.
+
+<sub>Placed by ticket T2.</sub>
+
 Fit: At each stop, Claude writes what is done, what is next, open questions and a start prompt. The next chat reads them.
 Plain: Like a note left on the fridge for whoever cooks next.
 Clash: `14-0114` V3 keeps the handoff inside the design doc / Matt's /handoff says "Save to the temporary directory of the user's OS" → the combined workflow follows V3; owner decides.

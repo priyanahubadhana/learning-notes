@@ -11,6 +11,11 @@ Plain: build one piece, save, repeat.
 
 <sub>Placed by ticket T1.</sub>
 
+Fit: Each task gets a short spec (goal, where, done when, do not touch, report); a builder builds; the manager reviews once against spec and picture.
+Plain: One worker, one job card, one checker.
+
+<sub>Placed by ticket T2.</sub>
+
 ## Our workflow, word for word (V3) · 18 blocks
 
 

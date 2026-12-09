@@ -13,6 +13,13 @@ Also: 01-0058 (S12), 16-0006 (S06).
 
 <sub>Placed by ticket T1.</sub>
 
+Fit: Our model roles, escalation ladder, hard rules and planning order run inside Matt's main flow; the 150K-token limit is his "smart zone".
+Plain: Matt draws the road map; our rules say who drives which stretch and when to swap drivers.
+Clash: `04-0022` V3 says the manager (Opus) takes over after two fails / /implement-spec says "Delegate all hands-on work, including debugging, to subagents" → the combined workflow follows V3; owner decides.
+Also: `04-0006` (S08), `04-0036` (S06), `04-0058` (S03), `04-0025` (S26).
+
+<sub>Placed by ticket T2.</sub>
+
 ## Our workflow, word for word (V3) · 62 blocks
 
 

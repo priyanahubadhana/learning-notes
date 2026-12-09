@@ -6,7 +6,11 @@
 
 ## How our workflow fits here
 
-_No note yet._
+Fit: Several worker agents run side by side, then one adviser reviews before work returns to the owner.
+Plain: Many hands build; one pair of eyes checks the whole.
+Also: `04-0019` (S01) holds the review-in-fresh-helper rule.
+
+<sub>Placed by ticket T2.</sub>
 
 ## Our workflow, word for word (V3) · 7 blocks
 

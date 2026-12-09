@@ -6,7 +6,11 @@
 
 ## How our workflow fits here
 
-_No note yet._
+Fit: V3 has no use for /setup-ts-deep-modules yet. It wires dependency-cruiser into a TypeScript repo. V3 is not tied to one language or tool set. Use it only after the owner picks TypeScript for a project and asks for module-boundary checks, and then add it as a spec with a test first.
+Plain: A fence tool for one kind of garden. We have not chosen that garden, so the tool stays in the shed.
+Also: 04-0006, 01-0090
+
+<sub>Placed by ticket T9.</sub>
 
 ## Our workflow, word for word (V3) · 0 blocks
 

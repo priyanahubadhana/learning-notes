@@ -6,7 +6,11 @@
 
 ## How our workflow fits here
 
-_No note yet._
+Fit: Use /codebase-design as the word list for module design, when a spec or review talks about seams and interfaces. V3 has no code design rules of its own. Use these words in specs and reviews so the AI and the owner mean the same thing.
+Plain: A shared dictionary for talking about how code pieces fit, like naming the parts of a car.
+Also: 04-0006, 01-0023
+
+<sub>Placed by ticket T9.</sub>
 
 ## Our workflow, word for word (V3) · 0 blocks
 

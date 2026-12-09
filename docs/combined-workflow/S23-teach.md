@@ -6,7 +6,11 @@
 
 ## How our workflow fits here
 
-_No note yet._
+Fit: Use /teach when the owner wants to learn a topic over several sessions, not for a normal build step. V3 explains in beginner words inside each chat and has no lesson workspace. Use /teach only on the owner's request. Keep the two-layer rule (a precise line for Claude, a first-grader line) in every lesson.
+Plain: Like a private tutor with a notebook who remembers last lesson. Our normal replies are quick one-off explanations.
+Also: 16-0014, 16-0015, 16-0011, 16-0024
+
+<sub>Placed by ticket T9.</sub>
 
 ## Our workflow, word for word (V3) · 0 blocks
 

@@ -6,7 +6,11 @@
 
 ## How our workflow fits here
 
-_No note yet._
+Fit: Use /wayfinder when a goal is too big for one chat and the way is not clear. In V3 this is the early Explore and Validation work on a large effort. V3 holds those decisions in specs and in one batch. Use /wayfinder only if an effort outgrows one spec, and keep its map as a list of decisions, not a build plan.
+Plain: Like drawing a map before a long trip, so you do not walk into the fog.
+Also: 01-0008, 01-0015, 04-0053, 04-0006, 04-0003
+
+<sub>Placed by ticket T9.</sub>
 
 ## Our workflow, word for word (V3) · 0 blocks
 

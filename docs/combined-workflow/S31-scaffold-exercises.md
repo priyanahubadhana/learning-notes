@@ -6,7 +6,11 @@
 
 ## How our workflow fits here
 
-_No note yet._
+Fit: V3 has no use for /scaffold-exercises. It builds course exercise folders and needs the ai-hero lint tool. V3 builds apps from specs, not courses. Use it only if the owner starts a course project.
+Plain: A tool for making school lessons. We are building apps, not a school.
+Also: none
+
+<sub>Placed by ticket T9.</sub>
 
 ## Our workflow, word for word (V3) · 0 blocks
 

@@ -6,10 +6,10 @@
 
 ## How our workflow fits here
 
-- **Fit:** Use /chief-of-staff in Execute when work runs through fresh helper chats. It matches V3 Who does what, helpers that report back, and the length caps (brief under 200 words, report 15 lines). Its dated wiki has no V3 home yet. V3 keeps decisions in the workflow doc and handoffs in Claude Docs. Use those homes, and add a wiki only on the owner's yes.
+- **Fit:** Use /chief-of-staff in Execute when work runs through fresh helper chats. V3 Who does what ([04-0012](S32-chief-of-staff.md#b04-0012)..[04-0020](S32-chief-of-staff.md#b04-0020)) and Helpers start mid-way ([04-0028](S32-chief-of-staff.md#b04-0028)..[04-0030](S32-chief-of-staff.md#b04-0030)) sit here: each job goes to the cheapest model that can do it, the manager reviews each task once, and a helper can start at any point. The /chief-of-staff dated wiki has no V3 home yet; V3 keeps decisions in the workflow doc and handoffs in Claude Docs. Add a wiki only on the owner's yes.
 - **Plain:** Like a manager who gives each job to a fresh helper and keeps one notebook so nothing is forgotten.
-- **Also:** [04-0012](S32-chief-of-staff.md#b04-0012), [04-0025](S26-writing-for-agents.md#b04-0025), [04-0006](S08-to-tickets.md#b04-0006), [04-0003](S01-ask-matt.md#b04-0003), [04-0036](S06-handoff.md#b04-0036), [04-0040](S06-handoff.md#b04-0040), [04-0021](S01-ask-matt.md#b04-0021)
-- **Clash:** [04-0036](S06-handoff.md#b04-0036) V3 says decisions go "straight into their real home: the workflow doc" / Matt's /chief-of-staff says "remember... in a wiki the next session can read" → the combined workflow follows V3; owner decides.
+- **Clash:** [04-0038](S06-handoff.md#b04-0038) V3 says decisions go "straight into their real home: the workflow doc" / Matt's /chief-of-staff says "remember what each one taught you in a wiki the next session can read" (chief-of-staff/SKILL.md) → the combined workflow follows V3; owner decides.
+- **Also:** [04-0025](S26-writing-for-agents.md#b04-0025) (S26), [04-0006](S08-to-tickets.md#b04-0006) (S08), [04-0003](S01-ask-matt.md#b04-0003), [04-0021](S01-ask-matt.md#b04-0021) (S01), [04-0036](S06-handoff.md#b04-0036), [04-0040](S06-handoff.md#b04-0040) (S06).
 
 <sub>Note from ticket T9.</sub>
 

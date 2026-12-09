@@ -6,9 +6,9 @@
 
 ## How our workflow fits here
 
-- **Fit:** Questionnaires give options with a recommended answer; picker pages and taste rounds (12 items, 8 minutes) feed it; Needs you lists pending asks.
+- **Fit:** /to-questionnaire fits when Claude needs the owner's decisions in a doc: most important question first, one idea each, an answer stub under each. V3 adds options and a recommended answer; picker pages and taste rounds (12 items, 8 minutes) feed it; Needs you lists pending asks.
 - **Plain:** Ask with pictures and choices, not "do you like it?".
-- **Also:** [04-0067](S03-grilling.md#b04-0067) reminders.
+- **Also:** [04-0067](S03-grilling.md#b04-0067) reminders (S03).
 
 <sub>Note from ticket T2.</sub>
 

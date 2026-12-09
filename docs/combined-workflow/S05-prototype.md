@@ -6,48 +6,22 @@
 
 ## How our workflow fits here
 
-- **Fit:** V3 design rules (calm, sentence case, own dialogs, same product new look) shape every UI variation; pictures are approved before build.
+- **Fit:** V3 design rules (calm, sentence case, own dialogs, same product new look) shape every UI variation. V3 draws each new screen part as a picture, and the owner approves it before any build ([10-0355](S05-prototype.md#b10-0355)); a /prototype UI variant comes after that picture, not in its place.
 - **Plain:** Sketch the screen first; the owner says yes to the sketch, then we build.
-- **Clash:** [13-0074](S05-prototype.md#b13-0074) V3 says one shared kit, polished pages / Matt's /prototype says "Skip the polish." → the combined workflow follows V3 for owner-facing pictures; owner decides.
+- **Clash:** [13-0074](S05-prototype.md#b13-0074) V3 says one shared kit for every picture / Matt's /prototype says "Skip the polish." (prototype/SKILL.md) → the combined workflow follows V3 for owner-facing pictures; owner decides.
 - **Also:** [12-0044](S04-domain-modeling.md#b12-0044) (S04), [13-0035](S12-mp-code-review.md#b13-0035) (S12).
 
 <sub>Note from ticket T2.</sub>
 
-- **Fit:** Use these blocks as input when a UI prototype explores looks. Give each variant the Sketchbook look, the "what to avoid" list and the liked references. Keep the variants structurally different.
+- **Fit:** Give each /prototype UI variant the Sketchbook look, the "what to avoid" list, the liked references and the reference pictures ([11-0197](S05-prototype.md#b11-0197)..[11-0290](S05-prototype.md#b11-0290)). Take ideas only, never copy art. Keep the variants structurally different.
 - **Plain:** A mood board you hand to the designer before they sketch three options.
-- **Clash:** [08-0149](S12-mp-code-review.md#b08-0149)..[08-0154](S12-mp-code-review.md#b08-0154) V3 says "Never delete a look": keep the old look as a theme or in History / Matt's /prototype says "throwaway code" and "throw the rest away" (UI.md) → the combined workflow follows V3; owner decides.
-- **Also:** [08-0223](S12-mp-code-review.md#b08-0223)..[08-0231](S12-mp-code-review.md#b08-0231) quality bar (S12); [09-0030](S12-mp-code-review.md#b09-0030) palette (S99).
+- **Clash:** [08-0149](S12-mp-code-review.md#b08-0149)..[08-0154](S12-mp-code-review.md#b08-0154) and [15-1375](S05-prototype.md#b15-1375) V3 never deletes a look: the old look stays as a theme or as the view "Classic" / Matt's prototype UI.md says the user "picks one (or steals bits from each), then throws the rest away" (prototype/UI.md); the winner goes into real code and the losing variants move to a throwaway branch → the combined workflow follows V3; owner decides.
+- **Also:** [08-0223](S12-mp-code-review.md#b08-0223)..[08-0231](S12-mp-code-review.md#b08-0231) quality bar (S12); [11-0001](S26-writing-for-agents.md#b11-0001)..[11-0055](S26-writing-for-agents.md#b11-0055) (diagram picking) and [11-0125](S26-writing-for-agents.md#b11-0125)..[11-0165](S26-writing-for-agents.md#b11-0165) (visual taste) sit in S26.
 
 <sub>Note from ticket T3.</sub>
 
-- **Fit:** Explore a screen look as pictures first; the owner picks, then V3 records the approved picture, the choice and its reason.
-- **Plain:** Like trying paint swatches on the wall before you paint the room.
-- **Clash:** [10-0355](S05-prototype.md#b10-0355) V3 says "No picture, no build: every new screen part is drawn and approved" / Matt's /prototype says "Build a throwaway prototype" (code, not pictures) → the combined workflow follows V3: draw and approve first, then code; owner decides.
-- **Clash:** [10-0103](S05-prototype.md#b10-0103) V3 keeps approved pictures as a lasting record / Matt's /prototype says "Throwaway from day one" and the winner moves to a throwaway branch → V3 keeps its picture record in the doc; owner decides.
-- **Also:** [10-0181](S05-prototype.md#b10-0181)..[10-0189](S05-prototype.md#b10-0189) learn from GoodNotes; never copy.
-
-<sub>Note from ticket T4.</sub>
-
-- **Fit:** When Claude explores how a screen or graph should look, it follows these approved looks and reference pictures. It does not copy them.
-- **Plain:** Like a mood board on the wall: you look at it, you do not trace it.
-- **Clash:** [11-0056](S05-prototype.md#b11-0056) V3 keeps approved looks as lasting rules / Matt's /prototype says "Throwaway from day one, and clearly marked as such" → the combined workflow follows V3; owner decides.
-- **Also:** [11-0001](S26-writing-for-agents.md#b11-0001)..0055 (diagram picking) and [11-0125](S26-writing-for-agents.md#b11-0125)..0165 (visual taste) sit in S26.
-
-<sub>Note from ticket T5.</sub>
-
-- **Fit:** The V2 record keeps the look references, borrowed brands and compared side bar options. Use them as input when you explore a UI variation. Take ideas only, never copy art.
-- **Plain:** These are the pictures and examples we looked at while finding the app's look.
-
-<sub>Note from ticket T6.</sub>
-
-- **Fit:** Use these V2 record rules when you explore a UI or visual. Show screens and reference pictures first; build after the owner approves a picture. The verdicts, loved screens, diagram types, mind map and galaxy looks are the V2 record of what was liked.
-- **Plain:** Before building a screen, draw it and look. These pages remember which pictures the owner loved or rejected.
-
-<sub>Note from ticket T7.</sub>
-
-- **Fit:** The V2 record holds the look explorations: galaxy, banners, journey path, taste pictures, reference galleries, diagram version tests and drawing tools. Make each look as a sample the owner approves first. Keep today's look as a "Classic" view.
-- **Plain:** The pictures and looks we tried before building a screen, and the tools for drawing them.
-- **Clash:** [15-1375](S05-prototype.md#b15-1375) V3 says today's look stays as the view "Classic", and new looks are added as views / Matt's /prototype says "The main branch keeps only the validated decision." → the combined workflow follows V3; owner decides.
+- **Fit:** The V2 record holds the look explorations and verdicts: galaxy, banners, journey path, taste pictures, loved screens, reference galleries, diagram version tests and drawing tools. Make each look as a sample the owner approves first.
+- **Plain:** The pictures and looks we tried before building a screen, and which ones the owner loved.
 
 <sub>Note from ticket T8.</sub>
 

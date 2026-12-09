@@ -33,7 +33,7 @@ In plain words: Matt's skills are the rooms of a house; our V3 rules are the fur
 | [S23](S23-teach.md) | /teach | Teaching over several sessions | 0 |
 | [S24](S24-to-questionnaire.md) | /to-questionnaire | A questionnaire for the one person who can decide | 27 |
 | [S25](S25-wait-what.md) | /wait-what | Re-explaining a message that did not land | 0 |
-| [S26](S26-writing-for-agents.md) | /writing-for-agents | Writing skills, CLAUDE.md and docs for agents | 329 |
+| [S26](S26-writing-for-agents.md) | /writing-for-agents | Writing skills, CLAUDE.md and docs for agents | 330 |
 | [S27](S27-git-guardrails-claude-code.md) | /git-guardrails-claude-code | Hooks that block dangerous git commands | 0 |
 | [S28](S28-setup-pre-commit.md) | /setup-pre-commit | Pre-commit checks | 1 |
 | [S29](S29-setup-ts-deep-modules.md) | /setup-ts-deep-modules | Enforcing module boundaries | 0 |
@@ -43,5 +43,5 @@ In plain words: Matt's skills are the rooms of a house; our V3 rules are the fur
 | [S33](S33-loop-me.md) | /loop-me | Recurring loops | 0 |
 | [S34](S34-perfect-docs.md) | /perfect-docs | The target shape of a documentation site | 0 |
 | [S35](S35-software-factory.md) | /software-factory | Running agents as a software factory | 0 |
-| [S36](S36-writing-beats.md) | /writing-beats, /writing-fragments, /writing-shape | Writing prose: beats, fragments, shape | 1 |
+| [S36](S36-writing-beats.md) | /writing-beats, /writing-fragments, /writing-shape | Writing prose: beats, fragments, shape | 0 |
 | [S99](S99-our-own.md) | — | Our own: V3 material no Matt skill covers (reason required per block group) | 25 |

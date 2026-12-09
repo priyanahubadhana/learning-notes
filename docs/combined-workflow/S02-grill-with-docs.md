@@ -7,8 +7,8 @@
 ## How our workflow fits here
 
 - **Fit:** V3 Explore finds ideas; V3 Grill runs /grill-with-docs on finished, validated specs.
-- **Plain:** first brainstorm, then a strict quiz on the finished plan.
-- **Clash:** [01-0033](S02-grill-with-docs.md#b01-0033) V3 says Grill runs after Validation, on finished specs / Matt's /ask-matt says "/grill-with-docs sharpens the idea" first, before /to-spec → the combined workflow follows V3; owner decides.
+- **Plain:** First brainstorm, then a strict quiz on the finished plan.
+- **Clash:** [01-0033](S02-grill-with-docs.md#b01-0033) V3 says Grill runs after Validation, on finished specs / Matt's /ask-matt says "/grill-with-docs sharpens the idea" first, before /to-spec (ask-matt/SKILL.md) → the combined workflow follows V3; owner decides.
 
 <sub>Note from ticket T1.</sub>
 

@@ -6,45 +6,17 @@
 
 ## How our workflow fits here
 
-- **Fit:** V3 Verification and the 10-check Final Audit are the review in a fresh chat; Built is set by program, Passes by owner.
-- **Plain:** a fresh inspector checks the whole house, not the builder.
-- **Also:** [01-0023](S12-mp-code-review.md#b01-0023) (done when proven), [16-0037](S12-mp-code-review.md#b16-0037) (test steps for owner).
+- **Fit:** V3 Verification and the 10-check Final Audit are the review in a fresh chat; "Built" is set by a program, "Passes" by the owner.
+- **Plain:** A fresh inspector checks the whole house, not the builder.
+- **Also:** [01-0023](S12-mp-code-review.md#b01-0023) (done when proven) and [16-0037](S12-mp-code-review.md#b16-0037) (test steps for the owner) sit here.
 
 <sub>Note from ticket T1.</sub>
 
-- **Fit:** The design checklist (tokens, 44 pt, Undo, contrast, i18n) is the Standards axis for any review of screens.
-- **Plain:** A pilot's pre-flight list, run on every screen.
-- **Also:** [04-0019](S32-chief-of-staff.md#b04-0019) (S01) says the manager reviews once and checks design against the approved picture.
-
-<sub>Note from ticket T2.</sub>
-
-- **Fit:** Treat the design rulebook and theme as the repo's documented design standards. The Standards axis checks each changed screen against them. The Spec axis checks the "old features ticked off" list.
-- **Plain:** A checklist the inspector holds up against every new screen, like a building code.
-- **Clash:** [08-0143](S12-mp-code-review.md#b08-0143)..[08-0162](S12-mp-code-review.md#b08-0162) V3 says every redesigned screen keeps all old functions, and a change is wrong otherwise / Matt's /mp-code-review says "Speculative Generality: ... delete it" and flags code beyond the spec → the combined workflow follows V3; owner decides.
-- **Also:** [09-0030](S12-mp-code-review.md#b09-0030) palette table (S99); [08-0054](S04-domain-modeling.md#b08-0054) one name per thing (S04); [09-0112](S12-mp-code-review.md#b09-0112) feelings become numbers (S24).
+- **Fit:** The design rulebook, the theme and the final palette (V3 and its V2 record) are the repo's documented design standards. /mp-code-review's Standards axis checks each changed screen against them: tokens, 44 pt targets, one Undo, contrast, i18n, one close button, one toast style, fixed sizes and layers, Day, Night and phone width, and "same product, new look keeps every feature" ([08-0143](S12-mp-code-review.md#b08-0143)..[08-0162](S12-mp-code-review.md#b08-0162)).
+- **Plain:** A building code the inspector holds up against every new screen.
+- **Also:** [09-0030](S12-mp-code-review.md#b09-0030) (final palette), [09-0112](S12-mp-code-review.md#b09-0112) (feelings become numbers) and [10-0451](S12-mp-code-review.md#b10-0451) sit here; [08-0054](S04-domain-modeling.md#b08-0054) one name per thing (S04); [04-0019](S32-chief-of-staff.md#b04-0019) check against the approved picture (S32).
 
 <sub>Note from ticket T3.</sub>
-
-- **Fit:** A reviewer checks every screen against these shared rules: same close button, one toast style, fixed sizes and layers, Day, Night and phone-width check.
-- **Plain:** A checklist an inspector walks through on every screen.
-- **Also:** [10-0451](S12-mp-code-review.md#b10-0451) Day, Night and phone-width check; [10-0291](S12-mp-code-review.md#b10-0291) distinct icons.
-
-<sub>Note from ticket T4.</sub>
-
-- **Fit:** The V2 record lists design standards. Check each screen against them: 44 pt targets, one Undo, no lost feature, tokens, motion, bars. This is the V2 record; it feeds the Standards axis.
-- **Plain:** These are the design rules a reviewer holds every screen up against.
-
-<sub>Note from ticket T6.</sub>
-
-- **Fit:** Check each screen against these V2 record standards: bars, sheets, dialogs, toasts, fixed sizes, layers, touch and device rules, settings and tab rules. Treat each rule as a review check for the Standards axis. Report any dropped feature as a Spec fault. These are the V2 record; V3 holds the current rules.
-- **Plain:** A reviewer uses this list to check that every screen follows the same look and behaviour rules.
-
-<sub>Note from ticket T7.</sub>
-
-- **Fit:** The V2 record gives the standards a reviewer checks screens against: the design checklist, chart rules, "same product, new look keeps every feature", and Nielsen's ten for self-review. Check the Spec axis with these.
-- **Plain:** The list used to check that a screen looks right and loses nothing.
-
-<sub>Note from ticket T8.</sub>
 
 ## Our workflow, word for word (V3) · 737 blocks
 

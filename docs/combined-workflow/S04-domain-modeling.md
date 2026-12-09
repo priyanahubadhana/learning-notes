@@ -6,39 +6,24 @@
 
 ## How our workflow fits here
 
-- **Fit:** Approved mock-ups, the clash log and "which rule wins" are our decision records; log each override with the reason against.
+- **Fit:** Approved mock-ups ([12-0044](S04-domain-modeling.md#b12-0044)), the clash log, "which rule wins", the decision status words and their V2 record are our decision records (ADRs); /domain-modeling keeps them with the glossary. Log each override with the reason against.
 - **Plain:** A notebook of past rulings, so nobody argues the same case twice.
-- **Also:** [13-0031](S04-domain-modeling.md#b13-0031), [13-0032](S04-domain-modeling.md#b13-0032) hold the universal decisions of 9 Dec.
+- **Also:** [13-0031](S04-domain-modeling.md#b13-0031) and [13-0032](S04-domain-modeling.md#b13-0032) hold the universal decisions of 9 Dec.
 
 <sub>Note from ticket T2.</sub>
 
-- **Fit:** Put shared design words in the glossary: one name per option, the same words at every level. Record the palette picks and their reasons as decision records (ADRs).
-- **Plain:** One dictionary for the team, plus a diary of why each colour was chosen.
-- **Clash:** [09-0018](S04-domain-modeling.md#b09-0018)..[09-0029](S04-domain-modeling.md#b09-0029) V3 lists many small colour picks as decisions / Matt's /domain-modeling says "Only offer to create an ADR when all three are true" → the combined workflow follows V3 (keep each pick with its reason); owner decides.
+- **Fit:** Put shared design words in the glossary: one name per thing, the same words at every level, and the V3 bar names (Tool bar, Action bar, Selection bar, Hold menu, Mini circle bar). Record each "Decided" pick and its reason as a decision record (ADR).
+- **Plain:** One dictionary for the team, plus a diary of why each choice was made.
+- **Clash:** [09-0018](S04-domain-modeling.md#b09-0018)..[09-0029](S04-domain-modeling.md#b09-0029) V3 lists many small colour picks as decisions / Matt's /domain-modeling says "Only offer to create an ADR when all three are true" (domain-modeling/SKILL.md) → the combined workflow follows V3 (keep each pick with its reason); owner decides.
+- **Also:** [10-0333](S04-domain-modeling.md#b10-0333)..[10-0336](S04-domain-modeling.md#b10-0336) list the names the products already have.
 
 <sub>Note from ticket T3.</sub>
 
-- **Fit:** Use the V3 bar names (Tool bar, Action bar, Selection bar, Hold menu, Mini circle bar) as the shared glossary; one name for one thing, everywhere.
-- **Plain:** Like a shared dictionary: everyone calls the same part by the same word.
-- **Also:** [10-0333](S04-domain-modeling.md#b10-0333)..[10-0336](S04-domain-modeling.md#b10-0336) list the names of what the products already have.
-
-<sub>Note from ticket T4.</sub>
-
 - **Fit:** When a design rule or look is replaced, Claude keeps the old one in History with the reason. It does not delete it.
 - **Plain:** Like a diary of changed minds: old pages stay, so nobody asks the same question twice.
-- **Clash:** [14-0012](S04-domain-modeling.md#b14-0012) V3 keeps replaced items in History, never deleted / Matt's domain-modeling says "delete the old ADR" → the combined workflow follows V3; owner decides.
+- **Clash:** [14-0012](S04-domain-modeling.md#b14-0012) V3 keeps replaced items in History, never deleted / Matt's /domain-modeling says "delete the old ADR" (domain-modeling/ADR-FORMAT.md) → the combined workflow follows V3; owner decides.
 
 <sub>Note from ticket T5.</sub>
-
-- **Fit:** The V2 record holds two kinds of shared words: plain-word naming rules and "Decided" picks with reasons. Treat each pick as a decision record; use one name per thing.
-- **Plain:** These are the agreed words and the choices we made, with why.
-
-<sub>Note from ticket T6.</sub>
-
-- **Fit:** The V2 record keeps the approved mock-ups with their reasons, the clash log (which rule wins), decision status words, the History of removed rules, past looks and app domain notes. Use it as the decision record for design.
-- **Plain:** Why each look was chosen or dropped, and which rule wins when two disagree.
-
-<sub>Note from ticket T8.</sub>
 
 ## Our workflow, word for word (V3) · 343 blocks
 

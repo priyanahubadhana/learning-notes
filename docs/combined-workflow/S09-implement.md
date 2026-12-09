@@ -6,12 +6,12 @@
 
 ## How our workflow fits here
 
-- **Fit:** V3 Execute builds per ticket, commits after each pass, and names any changed approach.
-- **Plain:** build one piece, save, repeat.
+- **Fit:** V3 Execute builds per ticket, commits after each pass, and names any changed approach. /implement does the same for one ticket: tests first at agreed seams, a commit, then /mp-code-review.
+- **Plain:** Build one piece, save, repeat.
 
 <sub>Note from ticket T1.</sub>
 
-- **Fit:** Each task gets a short spec (goal, where, done when, do not touch, report); a builder builds; the manager reviews once against spec and picture.
+- **Fit:** Each task gets a short spec (goal, where, done when, do not touch, report); a builder builds; the manager reviews once against the spec and the picture.
 - **Plain:** One worker, one job card, one checker.
 
 <sub>Note from ticket T2.</sub>

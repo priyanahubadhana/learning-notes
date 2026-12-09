@@ -9,17 +9,12 @@
 
 ## How our workflow fits here
 
-- **Fit:** V3 asks one question at a time in chat; /in-your-own-words restates the goal first.
-- **Plain:** one question at the counter, and Claude repeats your wish back.
-- **Also:** [16-0019](S03-grilling.md#b16-0019) (several questions in a doc may fit S24).
+- **Fit:** V3 runs free talk first, then a five-line "What I heard" (/in-your-own-words), then forms; every pick carries its case against. /grilling (and /grill-me, which only calls /grilling) is the strict interview that follows.
+- **Plain:** Talk first like friends at a table; Claude repeats your wish back; then comes the strict quiz.
+- **Clash:** [16-0019](S03-grilling.md#b16-0019) V3 says "in chat, ask one question at a time" / Matt's /grilling says "Ask the whole frontier in one round" (grilling/SKILL.md) → the combined workflow follows V3 in chat; in a doc, a full round fits V3; owner decides.
+- **Also:** How you approve ([04-0058](S03-grilling.md#b04-0058)..[04-0068](S03-grilling.md#b04-0068)) sits here; [13-0066](S24-to-questionnaire.md#b13-0066) (S24).
 
 <sub>Note from ticket T1.</sub>
-
-- **Fit:** Free talk, then a five-line "What I heard", then forms; every pick carries its case against. Run this before any questionnaire.
-- **Plain:** Talk first like friends at a table; write forms later.
-- **Also:** [04-0061](S03-grilling.md#b04-0061), [04-0063](S03-grilling.md#b04-0063) (S24); [13-0066](S24-to-questionnaire.md#b13-0066) (S24).
-
-<sub>Note from ticket T2.</sub>
 
 - **Fit:** The V2 record says: ask one question at a time with options and a pick. Never ask "do you like it". Use 3 to 5 feeling words and rounds of 12 items.
 - **Plain:** Ask the owner small, concrete questions, never "do you like it?".

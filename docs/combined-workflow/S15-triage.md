@@ -6,9 +6,9 @@
 
 ## How our workflow fits here
 
-- **Fit:** Use /triage when many bugs and requests pile up in an issue tracker. V3 has no issue tracker or labels yet. Its Feedback Loop collects the owner's changes as one batch, and its open-points file holds loose questions. Use /triage later to sort that batch, find each root cause first, and write one brief per item.
+- **Fit:** Use /triage when many bugs and requests pile up in an issue tracker. V3 has no issue tracker or labels yet. The V3 Feedback Loop ([01-0060](S15-triage.md#b01-0060)..[01-0066](S15-triage.md#b01-0066)) and Change in batches ([01-0088](S15-triage.md#b01-0088), [04-0009](S15-triage.md#b04-0009)..[04-0011](S15-triage.md#b04-0011)) sit here: the owner tests and collects changes, they return as one batch, and Explore finds each root cause first. Use /triage later to sort that batch and write one brief per item.
 - **Plain:** Like a hospital front desk that sorts who needs help first. V3 has one short list for now, so no desk is needed yet.
-- **Also:** [01-0060](S15-triage.md#b01-0060), [03-0006](S14-retro.md#b03-0006), [04-0050](S01-ask-matt.md#b04-0050), [01-0096](S09-implement.md#b01-0096), [04-0021](S01-ask-matt.md#b04-0021)
+- **Also:** [03-0006](S14-retro.md#b03-0006) (S14), [04-0050](S01-ask-matt.md#b04-0050), [04-0021](S01-ask-matt.md#b04-0021) (S01), [01-0096](S09-implement.md#b01-0096) (S09).
 
 <sub>Note from ticket T9.</sub>
 

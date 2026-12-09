@@ -10,21 +10,16 @@
 ## How our workflow fits here
 
 - **Fit:** V3 status updates (hourly check-in, full status, Needs you) are the handoff to the owner.
-- **Plain:** short postcards while work runs, a full letter at the end.
+- **Plain:** Short postcards while work runs, a full letter at the end.
 
 <sub>Note from ticket T1.</sub>
 
-- **Fit:** "Nothing lost" is our handoff rule: six-part handoff at chat end, save decisions in batches, check limits first.
+- **Fit:** "Nothing lost" is our handoff rule: a six-part handoff at chat end, decisions saved in batches, limits checked first. /handoff writes the note; /claude-handoff also starts a fresh background agent with it, which matches the V3 fresh chat.
 - **Plain:** Leave a note for the next shift before you go home.
-- **Clash:** [04-0040](S06-handoff.md#b04-0040) V3 says handoffs live in Claude Docs / Matt's /handoff says "Save to the temporary directory ... not the current workspace" → the combined workflow follows V3; owner decides.
+- **Clash:** [04-0040](S06-handoff.md#b04-0040) V3 says "Handoffs live in Claude Docs, one doc each" / Matt's /handoff says "Save to the temporary directory of the user's OS" (handoff/SKILL.md; /claude-handoff does the same) → the combined workflow follows V3; owner decides.
+- **Also:** [14-0114](S06-handoff.md#b14-0114) is the design doc's own handoff, kept inside that doc.
 
 <sub>Note from ticket T2.</sub>
-
-- **Fit:** At each stop, Claude writes what is done, what is next, open questions and a start prompt. The next chat reads them.
-- **Plain:** Like a note left on the fridge for whoever cooks next.
-- **Clash:** [14-0114](S06-handoff.md#b14-0114) V3 keeps the handoff inside the design doc / Matt's /handoff says "Save to the temporary directory of the user's OS" → the combined workflow follows V3; owner decides.
-
-<sub>Note from ticket T5.</sub>
 
 - **Fit:** The V2 handoff block lists what is done, what is next, the working rules for the doc and the start prompt for the next chat. It is the V2 record of a handoff.
 - **Plain:** The note that told the next chat where to continue.

@@ -12,16 +12,12 @@
 
 ## How our workflow fits here
 
-- **Fit:** These blocks describe the owner's note-making style: keywords, flow arrows, cycle diagrams. Use them when you shape notes or prose for the owner. They are the V2 record.
-- **Plain:** This is how the owner likes notes written: few words, arrows, and loops.
+- **Fit:** V3 has no use yet for /writing-fragments, /writing-shape or /writing-beats: V3 writes rules and short notes, not articles. Use /writing-fragments to collect raw material, then /writing-shape or /writing-beats to shape it, only if the owner asks for a long prose piece.
+- **Plain:** Tools for writing a long essay; we write short notes and rules, so they wait on the shelf.
+- **Also:** The owner's note-making style is in S26; only its V2 record heading [15-0840](S26-writing-for-agents.md#b15-0840) stays here.
 
 <sub>Note from ticket T7.</sub>
 
-## Our workflow, word for word (V3) · 1 block
+## Our workflow, word for word (V3) · 0 blocks
 
-
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › My own note-making style</sub>
-
-<a id="b15-0840"></a>
-
-#### My own note-making style
+_No V3 block has this as its main place._

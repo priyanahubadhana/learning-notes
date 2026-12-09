@@ -6,8 +6,8 @@
 
 ## How our workflow fits here
 
-- **Fit:** V3 STE and two-layer writing, visuals, copy-paste, and how to build a skill are the rules for writing for agents.
-- **Plain:** the style guide for notes Claude reads.
+- **Fit:** V3 STE and two-layer writing, visuals, copy-paste and how to build a skill ([01-0099](S26-writing-for-agents.md#b01-0099)) are our rules for writing for agents. /writing-for-agents adds context pointers and the two loads; they match V3 briefs that point to files.
+- **Plain:** The style guide for notes and skills Claude reads.
 
 <sub>Note from ticket T1.</sub>
 
@@ -21,13 +21,15 @@
 
 <sub>Note from ticket T3.</sub>
 
-- **Fit:** Claude picks a diagram by the reader's main need, draws it in the approved style, and writes the doc by V3's working rules.
-- **Plain:** Choose the picture that makes the reader understand fastest, then draw it neatly in our house style.
-- **Also:** [11-0166](S26-writing-for-agents.md#b11-0166)..0167 (outside diagram skill) is in S27; [11-0291](S99-our-own.md#b11-0291)..0303 is in S99.
+- **Fit:** Claude picks a diagram by the reader's main need, draws it in the approved style, and writes the doc by the V3 working rules. Before Claude uses an outside skill, it reads it, then keeps its own changed copy (fork) with the licence file ([11-0166](S26-writing-for-agents.md#b11-0166)..[11-0167](S26-writing-for-agents.md#b11-0167), [04-0031](S26-writing-for-agents.md#b04-0031)..[04-0033](S26-writing-for-agents.md#b04-0033)).
+- **Plain:** Choose the picture that makes the reader understand fastest, and taste a guest chef's recipe before you copy it into our own cookbook.
+- **Fit:** The owner's note-making style ([10-0452](S26-writing-for-agents.md#b10-0452)..[10-0458](S26-writing-for-agents.md#b10-0458) and its V2 record twin [15-0841](S26-writing-for-agents.md#b15-0841)..[15-0846](S26-writing-for-agents.md#b15-0846)) sits here, with Visuals over words: keywords, flow arrows, cycle notes, 10 to 20 big lines a page.
+- **Plain:** How the owner likes notes drawn: few words, arrows and loops.
+- **Also:** [11-0291](S99-our-own.md#b11-0291)..[11-0303](S99-our-own.md#b11-0303) is in S99; the twin heading [15-0840](S26-writing-for-agents.md#b15-0840) is in S36.
 
 <sub>Note from ticket T5.</sub>
 
-## Our workflow, word for word (V3) · 329 blocks
+## Our workflow, word for word (V3) · 330 blocks
 
 
 <sub>From V3: Workflow › Rules that apply throughout</sub>
@@ -877,6 +879,10 @@ Approved artist look, 9 Dec 2026: the cycle diagram on the Workflow tab.
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › My own note-making style</sub>
+
+<a id="b15-0840"></a>
+
+#### My own note-making style
 
 <a id="b15-0841"></a>
 

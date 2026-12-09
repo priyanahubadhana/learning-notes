@@ -6,20 +6,20 @@
 
 ## How our workflow fits here
 
-- **Fit:** V3 specs hold goal, features, tests, reference images; both parties validate before Grill. No code before specs.
-- **Plain:** write the recipe and taste-check it before cooking.
+- **Fit:** V3 specs hold goal, features, tests and reference images; both parties validate them before Grill; no code before specs. /to-spec writes the spec from the talk so far, with no new interview; V3 keeps the spec in its docs, not on an issue tracker.
+- **Plain:** Write the recipe and taste-check it before cooking.
 
 <sub>Note from ticket T1.</sub>
 
 - **Fit:** Spec first; each spec is definitive on what, free on how, and ends with a Do-not-touch line. App behaviour notes feed later specs.
 - **Plain:** Write the recipe card before cooking; say what the dish is, not which pan.
-- **Also:** [04-0062](S03-grilling.md#b04-0062) is the spec draft step; [13-0084](S09-implement.md#b13-0084) (S09) is the per-task mini-spec.
+- **Also:** [04-0062](S03-grilling.md#b04-0062) is the spec draft step (S03); [13-0084](S09-implement.md#b13-0084) (S09) is the per-task mini-spec.
 
 <sub>Note from ticket T2.</sub>
 
 - **Fit:** Write what each screen must do (bars, menus, sheets, database, boards, settings, owner wishes) as testable behaviour lines inside the spec.
 - **Plain:** The "what it should do" list for each screen, written so a test can check each line.
-- **Also:** [10-0286](S11-tdd.md#b10-0286) (test order) goes to S11; [10-0190](S12-mp-code-review.md#b10-0190)..[10-0280](S12-mp-code-review.md#b10-0280) (shared rules) go to S12.
+- **Also:** [10-0286](S11-tdd.md#b10-0286) (test order) is in S11; most of [10-0190](S12-mp-code-review.md#b10-0190)..[10-0280](S12-mp-code-review.md#b10-0280) (shared rules) is in S12.
 
 <sub>Note from ticket T4.</sub>
 

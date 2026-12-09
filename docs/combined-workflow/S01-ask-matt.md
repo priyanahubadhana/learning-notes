@@ -6,17 +6,18 @@
 
 ## How our workflow fits here
 
-- **Fit:** V3 cycle (10 phases, 2 loops) is the map; each V3 phase sits in the Matt skill that does that job.
-- **Plain:** this is the road map; the other rooms are stops on it.
-- **Clash:** [01-0086](S01-ask-matt.md#b01-0086) V3 says start a fresh chat at about 150,000 tokens / Matt's /ask-matt says "keep steps 1–3 in one unbroken context window" → the combined workflow follows V3; owner decides.
+- **Fit:** The V3 cycle (10 phases, 2 loops) is the map; /ask-matt sends each V3 phase to the Matt skill that does that job.
+- **Plain:** This is the road map; the other rooms are stops on it.
+- **Fit:** [01-0086](S01-ask-matt.md#b01-0086) and /ask-matt set the same limit, the ~150k-token "smart zone". At that limit V3 starts a fresh chat; at a phase boundary the /ask-matt default is /compact.
+- **Plain:** Both say a chat gets tired near 150,000 tokens; we open a new chat, Matt usually squeezes the old one.
 - **Also:** [01-0058](S12-mp-code-review.md#b01-0058) (S12), [16-0006](S06-handoff.md#b16-0006) (S06).
 
 <sub>Note from ticket T1.</sub>
 
-- **Fit:** Our model roles, escalation ladder, hard rules and planning order run inside Matt's main flow; the 150K-token limit is his "smart zone".
-- **Plain:** Matt draws the road map; our rules say who drives which stretch and when to swap drivers.
-- **Clash:** [04-0022](S01-ask-matt.md#b04-0022) V3 says the manager (Opus) takes over after two fails / /implement-spec says "Delegate all hands-on work, including debugging, to subagents" → the combined workflow follows V3; owner decides.
-- **Also:** [04-0006](S08-to-tickets.md#b04-0006) (S08), [04-0036](S06-handoff.md#b04-0036) (S06), [04-0058](S03-grilling.md#b04-0058) (S03), [04-0025](S26-writing-for-agents.md#b04-0025) (S26).
+- **Fit:** Our escalation ladder, hard rules and planning order run inside Matt's main flow. Who does what and Helpers start mid-way are in S32.
+- **Plain:** Matt draws the road map; our rules say when to swap drivers.
+- **Clash:** [04-0022](S01-ask-matt.md#b04-0022) V3 says the manager (Opus) takes over after two fails / Matt's /implement-spec says "Delegate all hands-on work, including debugging, to subagents" (implement-spec/SKILL.md) → the combined workflow follows V3; owner decides.
+- **Also:** [04-0006](S08-to-tickets.md#b04-0006) (S08), [04-0036](S06-handoff.md#b04-0036) (S06), [04-0058](S03-grilling.md#b04-0058) (S03), [04-0025](S26-writing-for-agents.md#b04-0025) (S26), [04-0012](S32-chief-of-staff.md#b04-0012)..[04-0020](S32-chief-of-staff.md#b04-0020) and [04-0028](S32-chief-of-staff.md#b04-0028)..[04-0030](S32-chief-of-staff.md#b04-0030) (S32).
 
 <sub>Note from ticket T2.</sub>
 

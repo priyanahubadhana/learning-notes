@@ -6,33 +6,18 @@
 
 ## How our workflow fits here
 
-- **Fit:** V3 has Opus write tests before the build; Sonnet builds and runs them. Two check layers run on every save.
-- **Plain:** one person writes the exam, another sits it.
-- **Clash:** [01-0055](S11-tdd.md#b01-0055) V3 says Opus writes the tests before the build / Matt's /tdd says "Horizontal slicing: writing all tests first, then all implementation" is an anti-pattern → follow V3; owner decides.
-- **Clash:** [01-0056](S11-tdd.md#b01-0056) V3 runs full checks on every save / Matt's /implement says "full test suite once at the end" → follow V3; owner decides.
+- **Fit:** Opus writes the tests before the build; Sonnet builds and runs them; proof means a real-person use; two check layers run on every save; "Built" is set by a program.
+- **Plain:** One person writes the exam, another sits it; the builder never marks their own exam.
+- **Clash:** [01-0055](S11-tdd.md#b01-0055) V3 says Opus writes the tests before the build / Matt's /tdd says "Horizontal slicing: writing all tests first, then all implementation" is an anti-pattern (tdd/SKILL.md) → follow V3; owner decides.
+- **Clash:** [05-0007](S11-tdd.md#b05-0007) V3 says Opus writes the tests, Sonnet builds / Matt's /implement-spec says the implementer "calls the Skill tool with `tdd` to build the ticket" (implement-spec/SKILL.md) → follow V3; owner decides.
+- **Clash:** [01-0056](S11-tdd.md#b01-0056) V3 runs full checks on every save / Matt's /implement says "the full test suite once at the end" (implement/SKILL.md) → follow V3; owner decides.
 
 <sub>Note from ticket T1.</sub>
 
-- **Fit:** Opus writes tests first, Sonnet builds; proof means a real-person use; full checks run on every save; "Built" is set by a program.
-- **Plain:** The builder never marks their own exam.
-- **Clash:** [05-0007](S11-tdd.md#b05-0007) V3 says Opus writes the tests, Sonnet builds / /implement-spec says implementer "calls the Skill tool with `tdd` to build the ticket" → the combined workflow follows V3; owner decides.
-
-<sub>Note from ticket T2.</sub>
-
-- **Fit:** Always write tests for the tricky cases first: fast taps, pen versus finger, offline, reload.
-- **Plain:** Test the awkward moments, not only the easy ones.
-
-<sub>Note from ticket T3.</sub>
-
-- **Fit:** Use the V3 test order (PC, then iPad, then iPhone) and its edge cases (fast taps, Pencil versus finger) as the cases for screen tests.
+- **Fit:** Write tests first for the V3 test order (PC, then iPad, then iPhone) and the tricky cases (fast taps, Pencil versus finger, offline, reload); this holds in V3 and its V2 record.
 - **Plain:** The list of awkward ways a person might tap, so the tests try them.
 
 <sub>Note from ticket T4.</sub>
-
-- **Fit:** The V2 record says to repeat each fault on purpose, fix the root cause, then test again. Always test fast taps, pen versus finger, offline and reload.
-- **Plain:** Make a bug happen again first, fix it, then prove it with a test.
-
-<sub>Note from ticket T6.</sub>
 
 ## Our workflow, word for word (V3) · 15 blocks
 

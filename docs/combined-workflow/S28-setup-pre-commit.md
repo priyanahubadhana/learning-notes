@@ -6,8 +6,8 @@
 
 ## How our workflow fits here
 
-- **Fit:** V3 full checks on every save work like a pre-commit gate.
-- **Plain:** a gatekeeper at every door.
+- **Fit:** V3 runs full checks on every save ([01-0090](S28-setup-pre-commit.md#b01-0090)). /setup-pre-commit adds Husky and lint-staged, so formatting, type checks and tests run before each commit; it fits a JavaScript project only, and it runs on commit, not on every save.
+- **Plain:** A gatekeeper at the door; ours stands at every save, Matt's at every commit.
 
 <sub>Note from ticket T1.</sub>
 

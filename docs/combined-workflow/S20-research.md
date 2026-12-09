@@ -6,8 +6,8 @@
 
 ## How our workflow fits here
 
-- **Fit:** Design research (tokens, taste elicitation, agent tools) is cited background; read it before design work, do not re-research.
-- **Plain:** The library shelf we already read; look there first.
+- **Fit:** Design research (tokens, taste elicitation, agent tools) is cited background; read it before design work, do not re-research. For a new question, /research sends a fresh helper to primary sources and saves one cited Markdown file next to this research.
+- **Plain:** The library shelf we already read; look there first, and add a new book only for a new question.
 
 <sub>Note from ticket T2.</sub>
 

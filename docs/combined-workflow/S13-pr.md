@@ -6,8 +6,8 @@
 
 ## How our workflow fits here
 
-- **Fit:** V3 one-way/two-way door and Install match the PR door call: test before if it cannot be undone.
-- **Plain:** if you can undo it, ship first; if not, check first.
+- **Fit:** V3 Install ([01-0080](S13-pr.md#b01-0080)..[01-0082](S13-pr.md#b01-0082)) uses the one-way or two-way door: test first if it cannot be undone. /pr writes the same call into the PR body under "Merge Danger", next to before-and-after evidence.
+- **Plain:** If you can undo it, ship first; if not, check first.
 
 <sub>Note from ticket T1.</sub>
 

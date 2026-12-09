@@ -6,12 +6,12 @@
 
 ## How our workflow fits here
 
-- **Fit:** V3 Feedback Loop batches changes with root cause first; lessons, Toyota habits and "What we dropped" feed the retro.
-- **Plain:** after a build, write down what to do better next time.
+- **Fit:** /retro reads the V3 lessons: Toyota habits ([03-0003](S14-retro.md#b03-0003)..[03-0010](S14-retro.md#b03-0010)) and "What we dropped" ([01-0120](S14-retro.md#b01-0120)..[01-0122](S14-retro.md#b01-0122)). The Feedback Loop ([01-0060](S15-triage.md#b01-0060)..[01-0066](S15-triage.md#b01-0066)) is now in S15.
+- **Plain:** After a build, write down what to do better next time.
 
 <sub>Note from ticket T1.</sub>
 
-- **Fit:** After each finished task, add one task-log line (date, model, tokens, rounds, hours); /retro reads it.
+- **Fit:** After each finished task, add one task-log line (date, model, tokens, rounds, hours) ([04-0069](S14-retro.md#b04-0069)..[04-0072](S14-retro.md#b04-0072)); /retro reads it.
 - **Plain:** Ring up each sale on the till so the day's total is true.
 
 <sub>Note from ticket T2.</sub>

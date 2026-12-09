@@ -6,8 +6,9 @@
 
 ## How our workflow fits here
 
-- **Fit:** Before Claude installs an outside skill, it reads it, then keeps its own changed copy (fork) with the licence file.
-- **Plain:** Taste a guest chef's recipe first, then write it into our own cookbook.
+- **Fit:** No V3 block has S27 as its main place; reading and forking outside skills ([11-0166](S26-writing-for-agents.md#b11-0166)..[11-0167](S26-writing-for-agents.md#b11-0167)) is in S26. /git-guardrails-claude-code adds a hook that blocks git push, reset --hard, clean -f and branch -D for Claude. V3 would use it only with push allowed, because V3 commits after each passed ticket ([01-0046](S09-implement.md#b01-0046)) and our rules push each step.
+- **Plain:** A lock on the dangerous git buttons; it stays in the drawer, because our rules need Claude to save and send work after each step.
+- **Clash:** CLAUDE.md says "small commits pushed after each step" / Matt's /git-guardrails-claude-code blocks "`git push` (all variants including `--force`)" (git-guardrails-claude-code/SKILL.md) → the combined workflow follows our rule; owner decides.
 
 <sub>Note from ticket T5.</sub>
 

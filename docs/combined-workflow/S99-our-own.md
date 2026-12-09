@@ -4,21 +4,9 @@
 
 ## How our workflow fits here
 
-- **Fit:** Keep the final palette table and the pictures of the final colours word for word. Never retype hex values; copy them from the token files.
-- **Plain:** The paint chart. No Matt skill owns colour values, and they are not a rule a reviewer reads.
-- **Also:** [09-0034](S12-mp-code-review.md#b09-0034) "never type a colour by hand" (S12).
-
-<sub>Note from ticket T3.</sub>
-
-- **Fit:** Keep the owner's visual note-taking style (keyword, flow, cycle notes) as our own rule for how study notes look.
-- **Plain:** How the owner likes their own notes drawn; no Matt skill is about that.
-- **Reason:** [10-0452](S26-writing-for-agents.md#b10-0452)..[10-0458](S26-writing-for-agents.md#b10-0458) is about the notes' own form, not a screen, spec or review.
-
-<sub>Note from ticket T4.</sub>
-
 - **Fit:** These blocks hold design notes for other projects (plant shop, photo editing). They are not part of the Learning Notes workflow.
 - **Plain:** Notes from the owner's other jobs, stored in the same drawer.
-- **Reason:** [11-0291](S99-our-own.md#b11-0291)..[11-0303](S99-our-own.md#b11-0303) no Matt skill is about the look of other products.
+- **Reason:** [11-0291](S99-our-own.md#b11-0291)..[11-0303](S99-our-own.md#b11-0303) (and its V2 record twin [15-1244](S99-our-own.md#b15-1244)..[15-1255](S99-our-own.md#b15-1255)) no Matt skill is about the look of other products.
 
 <sub>Note from ticket T5.</sub>
 

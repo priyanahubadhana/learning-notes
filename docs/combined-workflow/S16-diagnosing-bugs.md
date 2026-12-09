@@ -6,7 +6,7 @@
 
 ## How our workflow fits here
 
-- **Fit:** When a design fault appears, make it happen again on purpose, fix the root cause, then test again. This is the red-first loop.
+- **Fit:** When a fault appears, make it happen again on purpose, fix the root cause, then test again ([08-0098](S16-diagnosing-bugs.md#b08-0098), [15-0098](S16-diagnosing-bugs.md#b15-0098)). /diagnosing-bugs does this: it first builds a feedback loop that goes red on this bug.
 - **Plain:** Catch the bug in the act before you fix it.
 - **Also:** [08-0099](S11-tdd.md#b08-0099) tricky-case tests (S11).
 

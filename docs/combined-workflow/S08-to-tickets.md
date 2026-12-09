@@ -7,14 +7,13 @@
 ## How our workflow fits here
 
 - **Fit:** V3 microspecs are small single-behaviour units; V3 Plan commit comes before any build.
-- **Plain:** cut the job into bite-size pieces, then say yes to the plan.
-- **Clash:** [01-0024](S07-to-spec.md#b01-0024)/[01-0047](S09-implement.md#b01-0047) V3 names /to-spec for tickets and Execute / Matt's /to-tickets "Break a plan, spec... into tracer-bullet tickets" → follow V3; owner decides.
+- **Plain:** Cut the job into bite-size pieces, then say yes to the plan.
 
 <sub>Note from ticket T1.</sub>
 
-- **Fit:** Break each approved spec into small tickets, one behaviour each, one fresh chat each; /plan makes the final plan before tickets.
+- **Fit:** Break each approved spec into small tickets, one behaviour each, one fresh chat each; /plan makes the final plan before /to-tickets cuts it.
 - **Plain:** Cut the cake into slices one person can finish alone.
-- **Also:** [04-0065](S03-grilling.md#b04-0065) is the /plan step.
+- **Also:** [04-0065](S03-grilling.md#b04-0065) is the /plan step (S03).
 
 <sub>Note from ticket T2.</sub>
 

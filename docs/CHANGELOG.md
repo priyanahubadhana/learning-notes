@@ -2,6 +2,12 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 9 Dec 2026: owner's answers to the 15 clashes recorded
+
+- **What:** the answers, the owner's notes and the case against each are saved; cards 8 and 13 are on hold for a data-loss question.
+- **Why:** owner answered waiting question 1.
+- **Files:** docs/questions/clash-answers-2026-12-09.md, docs/DECISIONS.md, docs/CHANGELOG.md.
+
 ### 9 Dec 2026: the 15 clash questions as one page
 
 - **What:** one page with the 15 places where V3 and Matt Pocock's skills disagree: a simple story for each, both sides, options with good and bad points, my pick and the case against it, a tick per clash and a copy-answers button. Also published as a private artifact, as the owner asked.

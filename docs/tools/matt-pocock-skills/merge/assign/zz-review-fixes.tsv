@@ -1,0 +1,26 @@
+# Fix round after the two-axis review (Spec axis findings). These lines OVERRIDE earlier placements.
+# Applied by assemble.py after T1-T9; then V2-record twins follow (see SPEC rule 8).
+!08-0015..08-0035	S05	Main design rule and borrowed brands are look direction; matches its record twin
+!08-0163..08-0172	S12	Eight Sketchbook rules are checkable standards
+!08-0206..08-0222	S12	What to avoid / Instead are checkable standards
+!08-0097	S11	Keep the Reliable heading with its group, as in the record
+!09-0082	S04	Decided: with a reason is a decision record
+!09-0091	S04	Decided: with a reason is a decision record
+!09-0109	S04	Decided: with a reason is a decision record
+!09-0030..09-0031	S12	Final palette is a standard reviewers check; record twin is S12
+!09-0041..09-0046	S12	Palette pictures go with the palette table
+!10-0017..10-0018	S04	Decision with a reason; record twin is S04
+!10-0025	S04	Decision with a reason; record twin is S04
+!10-0077..10-0078	S04	Decision with a reason; record twin is S04
+!10-0113	S04	Decision with a reason; record twin is S04
+!10-0200..10-0201	S04	Decision with a reason; record twin is S04
+!10-0243..10-0244	S04	Decision with a reason; record twin is S04
+!10-0452..10-0458	S26	Owner's note style sits with Visuals over words
+!11-0166..11-0167	S26	Reading outside skills sits with the other skill-reading rules
+!11-0197..11-0290	S05	Reference pictures are look references
+!01-0060..01-0066	S15	Feedback Loop: incoming changes, root cause first, one batch
+!01-0088	S15	Change in batches belongs with the Feedback Loop
+!04-0009..04-0011	S15	Change in batches belongs with the Feedback Loop
+!04-0012..04-0020	S32	Who does what: delegating to helpers
+!04-0028..04-0030	S32	Helpers start mid-way: delegating to helpers
+!04-0058..04-0068	S03	How you approve: keep the numbered list together

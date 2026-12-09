@@ -16,41 +16,7 @@
 
 <sub>Note from ticket T2.</sub>
 
-## Our workflow, word for word (V3) · 22 blocks
-
-
-<sub>From V3: Workflow › 8. Feedback Loop</sub>
-
-<a id="b01-0060"></a>
-
-#### 8. Feedback Loop
-
-<a id="b01-0061"></a>
-
-- You test the build yourself and collect your changes.
-
-<a id="b01-0062"></a>
-
-- Once all the changes are final, they go back through the cycle as one batch.
-
-<a id="b01-0063"></a>
-
-- Start with /in-your-own-words: the AI restates your changes so you can correct them before the batch goes back.
-
-<a id="b01-0064"></a>
-
-- The batch re-enters at Explore, which starts by finding the root cause of each problem.
-
-<a id="b01-0066"></a>
-
-Skill: /in-your-own-words. Principles: Change in batches.
-
-
-<sub>From V3: Workflow › Rules that apply throughout</sub>
-
-<a id="b01-0088"></a>
-
-- **Change in batches.** Feedback is collected and finalised before it re-enters the cycle, not fed in one item at a time.
+## Our workflow, word for word (V3) · 15 blocks
 
 
 <sub>From V3: Workflow › What we dropped</sub>

@@ -25,12 +25,22 @@ for f in sorted(glob.glob("assign/*.tsv")):
         if not line.strip() or line.startswith("#"): continue
         parts = line.split("\t")
         if len(parts) < 2: errors.append(f"{f}:{n} bad line"); continue
-        try: ids = expand(parts[0].strip())
+        override = parts[0].startswith("!")
+        try: ids = expand(parts[0].strip().lstrip("!"))
         except KeyError as e: errors.append(f"{f}:{n} unknown id {e}"); continue
         for i in ids:
             if i not in byid: errors.append(f"{f}:{n} unknown id {i}"); continue
-            if i in place: errors.append(f"{f}:{n} {i} placed twice ({place[i]} and {parts[1]})")
+            if i in place and not override: errors.append(f"{f}:{n} {i} placed twice ({place[i]} and {parts[1]})")
             place[i] = parts[1].strip(); why[i] = parts[2].strip() if len(parts) > 2 else ""
+# Rule 8: a V2-record block (file 15) whose exact text repeats a block of a current tab follows that twin.
+twins = {}
+for b in blocks:
+    if b["id"][:2] != "15" and b["kind"] != "heading" and len(b["text"]) >= 25: twins.setdefault(b["text"], b["id"])
+aligned = 0
+for b in blocks:
+    if b["id"][:2] == "15" and b["text"] in twins and b["id"] in place and twins[b["text"]] in place:
+        t = place[twins[b["text"]]]
+        if place[b["id"]] != t: place[b["id"]] = t; why[b["id"]] = f"follows its twin {twins[b['text']]}"; aligned += 1
 notes = {}
 for f in sorted(glob.glob("notes/*.md")):
     t = os.path.basename(f)[:-3]; cur = None
@@ -101,5 +111,5 @@ for sid, names, title, k in index:
     R.append(f"| [{sid}]({fname(sid, names, title)}) | {', '.join('/'+n for n in names if n != '(none)') or '—'} | {title} | {k} |")
 open(os.path.join(OUT, "README.md"), "w", encoding="utf-8").write("\n".join(R) + "\n")
 json.dump({"place": place, "errors": errors}, open("build/placement.json", "w"), indent=0)
-print(f"placed {len(place)}/{len(blocks)}; errors {len(errors)}")
+print(f"placed {len(place)}/{len(blocks)}; errors {len(errors)}; record blocks moved to follow their twin: {aligned}")
 for e in errors[:30]: print(" ", e)

@@ -14,14 +14,14 @@
 
 - **Fit:** The design checklist (tokens, 44 pt, Undo, contrast, i18n) is the Standards axis for any review of screens.
 - **Plain:** A pilot's pre-flight list, run on every screen.
-- **Also:** [04-0019](S01-ask-matt.md#b04-0019) (S01) says the manager reviews once and checks design against the approved picture.
+- **Also:** [04-0019](S32-chief-of-staff.md#b04-0019) (S01) says the manager reviews once and checks design against the approved picture.
 
 <sub>Note from ticket T2.</sub>
 
 - **Fit:** Treat the design rulebook and theme as the repo's documented design standards. The Standards axis checks each changed screen against them. The Spec axis checks the "old features ticked off" list.
 - **Plain:** A checklist the inspector holds up against every new screen, like a building code.
 - **Clash:** [08-0143](S12-mp-code-review.md#b08-0143)..[08-0162](S12-mp-code-review.md#b08-0162) V3 says every redesigned screen keeps all old functions, and a change is wrong otherwise / Matt's /mp-code-review says "Speculative Generality: ... delete it" and flags code beyond the spec → the combined workflow follows V3; owner decides.
-- **Also:** [09-0030](S99-our-own.md#b09-0030) palette table (S99); [08-0054](S04-domain-modeling.md#b08-0054) one name per thing (S04); [09-0112](S12-mp-code-review.md#b09-0112) feelings become numbers (S24).
+- **Also:** [09-0030](S12-mp-code-review.md#b09-0030) palette table (S99); [08-0054](S04-domain-modeling.md#b08-0054) one name per thing (S04); [09-0112](S12-mp-code-review.md#b09-0112) feelings become numbers (S24).
 
 <sub>Note from ticket T3.</sub>
 
@@ -46,7 +46,7 @@
 
 <sub>Note from ticket T8.</sub>
 
-## Our workflow, word for word (V3) · 1042 blocks
+## Our workflow, word for word (V3) · 737 blocks
 
 
 <sub>From V3: Workflow › 2. Spec-first preparation</sub>
@@ -228,90 +228,6 @@ Deep capability that feels effortless, like Apple: a simple surface with complex
 <a id="b08-0014"></a>
 
 - Calm visuals.
-
-<a id="b08-0015"></a>
-
-**The main design rule: clean, tidy, elegant**
-
-<a id="b08-0016"></a>
-
-Every screen feels calm, sorted into clear boxes, nothing crowded.
-
-<a id="b08-0017"></a>
-
-&#91;image: Reference: a calm home page with a soft banner, thin dividers, three equal columns and one soft colour\]
-
-<a id="b08-0018"></a>
-
-What makes it work:
-
-<a id="b08-0019"></a>
-
-- A soft banner at the top, with a big icon and the page name.
-
-<a id="b08-0020"></a>
-
-- Thin divider bars separate the page into sections.
-
-<a id="b08-0021"></a>
-
-- Three equal columns: links on the left, a quote and a picture in the middle, lists on the right.
-
-<a id="b08-0022"></a>
-
-- Small spaced-out capital headings on a pale strip.
-
-<a id="b08-0023"></a>
-
-- Little pictures between sections make it feel warm, not empty.
-
-<a id="b08-0024"></a>
-
-- Bottom part: Reminders and Quick notes side by side, each with "+ Add new".
-
-<a id="b08-0025"></a>
-
-- One soft colour used everywhere, so it looks calm and elegant.
-
-<a id="b08-0026"></a>
-
-The picture gives ideas only; colours and style come from the theme.
-
-<a id="b08-0027"></a>
-
-**Brands we borrow from**
-
-<a id="b08-0028"></a>
-
-- **Apple:** see North star.
-
-<a id="b08-0029"></a>
-
-- **Toyota:** reliable, never stuck. Its five habits: see the Principles tab, "Toyota habits".
-
-<a id="b08-0030"></a>
-
-- **Dieter Rams / Braun:** as little design as possible. Useful, understandable, unobtrusive, honest, thorough to the last detail.
-
-<a id="b08-0031"></a>
-
-- **Muji:** quiet, no clutter. The content is the hero, not the frame around it.
-
-<a id="b08-0032"></a>
-
-- **Leica / premium craft:** every control feels precise; motion is smooth; nothing jitters, flickers or jumps.
-
-<a id="b08-0033"></a>
-
-- **Linear / Things 3:** speed is a feature. Instant response, keyboard and pen shortcuts, no spinners for local actions.
-
-<a id="b08-0034"></a>
-
-- **Stripe docs / Notion onboarding:** plain words. Every setting says what it does in one line, with a preview where it helps.
-
-<a id="b08-0035"></a>
-
-- **Samsung One UI and Apple:** the calm, even finish.
 
 <a id="b08-0036"></a>
 
@@ -535,10 +451,6 @@ Premium, clear, inspiring; never AI-made.
 <a id="b08-0096"></a>
 
 - Each feature states its speed limit: the most time it may take.
-
-<a id="b08-0097"></a>
-
-**9. Reliable, never stuck.**
 
 <a id="b08-0100"></a>
 
@@ -772,7 +684,130 @@ Premium, clear, inspiring; never AI-made.
 - What is important is never ruined just to keep everything.
 
 
+<sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › The Sketchbook way</sub>
+
+<a id="b08-0163"></a>
+
+#### The Sketchbook way
+
+<a id="b08-0164"></a>
+
+**The eight Sketchbook rules**
+
+<a id="b08-0165"></a>
+
+1. **Picture first, words label.** The drawing carries the idea; words only name things.
+
+<a id="b08-0166"></a>
+
+2. **Clean bones, hand-made skin.** Strict spacing and alignment; loose pen, letters and paint. Pages look hand-made but are never cluttered: even spacing, clear blocks, balance.
+
+<a id="b08-0167"></a>
+
+3. **One big idea per block.** Size shows importance: one big idea, smaller related things around it.
+
+<a id="b08-0168"></a>
+
+4. **Every page is a path.** Numbers, arrows or a road guide the eye, so a page reads like a journey or a story: a road, a process, a storyboard.
+
+<a id="b08-0169"></a>
+
+5. **Colour means something, the same everywhere.** Uniform in every theme: area colours, tab order, where things sit on each page kind, icon meanings, a heading with a bar under it.
+
+<a id="b08-0170"></a>
+
+6. **Dashboards are clean maps, not drawings.** They read at a glance: percentages, cards, small charts, a heading with a bar under it. The hand-made style does not suit them; paint only as small accents.
+
+   &#91;image: Reference: coloured number boxes with an icon, a big number and the change\]
+
+   Picture: coloured number boxes with an icon, a big number and the change.
+
+   &#91;image: Reference: a full analytics page built from calm modular blocks\]
+
+   Picture: a full analytics page built from calm modular blocks: lots of information, nothing messy.
+
+<a id="b08-0171"></a>
+
+7. **One drawing kit everywhere.** Boxes, dividers, numbers, bullets, task and idea icons, boxes joined by arrows, clouds and shapes that group ideas. Every theme draws the same set in its own way.
+
+<a id="b08-0172"></a>
+
+8. **Clouds yes; glow, neon and gloss only where the theme fits.**
+   - Clouds are allowed: cloud shapes that group ideas, and hand-drawn decorative clouds in small doses.
+   - Sketchbook theme (warm paper and ink): no gloss, no neon. No glow either.
+   - Galaxy graph and night visuals: glow fits ("bigger waves of light, more like a nebula"). Neon stays out, even there.
+   - No generic "AI gloss" look anywhere.
+
+
 <sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › Not AI-made</sub>
+
+<a id="b08-0206"></a>
+
+#### Not AI-made
+
+<a id="b08-0207"></a>
+
+**What to avoid**
+
+<a id="b08-0208"></a>
+
+- Inter or Roboto everywhere.
+
+<a id="b08-0209"></a>
+
+- Purple-on-white gradients.
+
+<a id="b08-0210"></a>
+
+- Glow and neon, except where the theme fits (see Sketchbook rule 8).
+
+<a id="b08-0211"></a>
+
+- Glassy gloss on content.
+
+<a id="b08-0212"></a>
+
+- Three identical feature cards.
+
+<a id="b08-0213"></a>
+
+- Cookie-cutter layouts.
+
+<a id="b08-0214"></a>
+
+- Flat empty backgrounds.
+
+<a id="b08-0215"></a>
+
+- Placeholder text.
+
+<a id="b08-0216"></a>
+
+**Instead**
+
+<a id="b08-0217"></a>
+
+- Commit to one look.
+
+<a id="b08-0218"></a>
+
+- Strong size and weight contrast.
+
+<a id="b08-0219"></a>
+
+- Real content.
+
+<a id="b08-0220"></a>
+
+- Many kinds of element, few of each.
+
+<a id="b08-0221"></a>
+
+- "Fewer things at once, more useful."
+
+<a id="b08-0222"></a>
+
+- Depth one tap away.
 
 <a id="b08-0223"></a>
 
@@ -879,6 +914,30 @@ The theme is Sketchbook: one base theme shared by everything, plus small tweaks 
 
 - Plain paper behind boards. No dotted background on canvas boards: a simple clean background in the theme's paper colour while the new look is on. With the new look off, Obsidian's default stays.
 
+<a id="b09-0030"></a>
+
+**Final palette** (every text pair checked at 4.5:1 or more)
+
+<a id="b09-0031"></a>
+
+| Token | Use | Day | Night |
+| --- | --- | --- | --- |
+| paper | page background | #eceff1 | #1E1E1E |
+| card | card, panel | #f8f9fa | #252525 |
+| side | side bar | #e3e7eb | #2A2A2A |
+| line | thin lines | #d0d6dc | #3A3A3A |
+| ink | main text | #141c2b | #ece6da |
+| muted | secondary text | #525e70 | #b0a798 |
+| accent | links, active tab, main bar | #1d65a0 | #9cbbe3 |
+| soft | soft fill | #dae7f3 | #2d3441 |
+| bold | one bold fill per screen | #1f3d6b | #3e5884 |
+| paint | title dots, learning bars | #c8963e | #d9ab55 |
+| personal / knowledge / projects | area colours | #a8433a / #1d65a0 / #5f4a96 | #e3907e / #8db7e2 / #bba4d8 |
+| again | Again and wrong answers only | #8b2a4c | #f2a3bb |
+| due | due soon | #f08a3c | (same) |
+| level new / learning / review / mastered | one colour per study level, every tab | #6b7686 / #a8741c / #1d65a0 / #2e7d4f | #9a9387 / #d9ab55 / #8db7e2 / #8fca9e |
+| db paper / head / row / bar | Database tab | #fffaf3 / #f2e2cd / #fbdfca / #1d65a0 | #1f1c19 / #2a2622 / #26324a / #8ec0ea |
+
 <a id="b09-0032"></a>
 
 - Card-type pills (concept, example, question, problem, fix, source, my take) each have a soft tint and an ink; a type pill always shows icon + word, never colour alone.
@@ -914,6 +973,30 @@ The theme is Sketchbook: one base theme shared by everything, plus small tweaks 
 <a id="b09-0040"></a>
 
 - **Paper is the AI's choice.** The exact paper colour is not fixed: the AI picks the paper that suits each page or drawing, from these references, all kept: cool light grey (#eceff1, the palette's Day paper), sketchbook cream, and the Database tab's warm papers (#fffaf3 by day; #1f1c19 / #2a2622 at night). The Night theme itself stays charcoal.
+
+<a id="b09-0041"></a>
+
+&#91;image: Reference: final colours by day on the PC\]
+
+<a id="b09-0042"></a>
+
+Final colours by day: Moonlit day paper, Mist side bar, ink outline on the open page.
+
+<a id="b09-0043"></a>
+
+&#91;image: Reference: final colours by night on the PC\]
+
+<a id="b09-0044"></a>
+
+Final colours by night: Hokusai warm dark paper, the old night highlight on the open page.
+
+<a id="b09-0045"></a>
+
+&#91;image: Reference: the Database tab in the final colours\]
+
+<a id="b09-0046"></a>
+
+Database tab, day and night.
 
 <a id="b09-0047"></a>
 
@@ -1064,10 +1147,6 @@ Rail icons. Decided: A, ruled notebook and repeat arrows around a card.
 
 &#91;image: Reference: how round are menus, cards, panels and toasts\]
 
-<a id="b09-0082"></a>
-
-Radii. Decided: mixed; menus take B ("this one looks better"), everything else A (cards 20, inputs 8, sheets 24).
-
 
 <sub>From V3: Design › 2. Theme › The Sketchbook look › Motion</sub>
 
@@ -1110,10 +1189,6 @@ Radii. Decided: mixed; menus take B ("this one looks better"), everything else A
 <a id="b09-0090"></a>
 
 &#91;image: Reference: one set of motion times or a loose 150 ms\]
-
-<a id="b09-0091"></a>
-
-Motion scale. Decided: A, one motion scale.
 
 
 <sub>From V3: Design › 2. Theme › The Sketchbook look › Component looks</sub>
@@ -1188,10 +1263,6 @@ Motion scale. Decided: A, one motion scale.
 <a id="b09-0108"></a>
 
 &#91;image: Reference: can Compact mode shrink targets\]
-
-<a id="b09-0109"></a>
-
-Compact density. Decided: A, targets stay 44; only spacing tightens.
 
 
 <sub>From V3: Design › 2. Theme › The Sketchbook look › How the theme works</sub>
@@ -1710,30 +1781,6 @@ Premium, clear, inspiring; never AI-made.
 
 - A card keeps its size and gets no extra line: its title itself says its true purpose.
 
-<a id="b15-0054"></a>
-
-**3. One job, one part, one name.**
-
-<a id="b15-0055"></a>
-
-- A thing is built once, used everywhere, and called the same everywhere: in the app, in Settings and in the specs.
-
-<a id="b15-0056"></a>
-
-- One name per option. The same words for beginners and experts.
-
-<a id="b15-0057"></a>
-
-- No duplicates: one way to reach each thing. For example, view-switch boxes that repeated the tab bar were removed, and so was a drawn graph that the real graph already covered.
-
-<a id="b15-0058"></a>
-
-- Labels are names only, with no small type words after them (like "app", "sketch", "clean"): "I like the clean UI".
-
-<a id="b15-0059"></a>
-
-- A new look applies everywhere at once, not in one place only.
-
 <a id="b15-0060"></a>
 
 **4. Calm, precise motion.**
@@ -1881,6 +1928,14 @@ Premium, clear, inspiring; never AI-made.
 <a id="b15-0096"></a>
 
 - Each feature states its speed limit: the most time it may take.
+
+<a id="b15-0100"></a>
+
+- Nothing waits without a message and a way out (like Cancel or Back).
+
+<a id="b15-0101"></a>
+
+- Mistake-proof design: the wrong action is made impossible (poka-yoke), for example a Save button that cannot be pressed twice.
 
 <a id="b15-0108"></a>
 
@@ -2316,54 +2371,9 @@ The theme is Sketchbook: one base theme shared by everything, plus small tweaks 
 
 #### The Sketchbook look
 
-<a id="b15-0282"></a>
-
-Final values live in the palette and token files; copy those, never retype colours.
-
-<a id="b15-0283"></a>
-
-| Decision | Value |
-| --- | --- |
-| Devices and time | iPad and PC; mostly at night |
-| Spacing | airy |
-| Corners | rounded |
-| Colour strength | by importance: soft for ordinary things, bold for the most important |
-| Headings | clean; handwriting only for small accents ("some") |
-| Boxes | hand-made paint boxes; keep the hand-drawn outline shape; not yellowish or bluish fills |
-| Paper | light paper by day, dark warm matte paper at night; no glass |
-| Bars | solid paper |
-| Overall style | sketchbook calm, drawn like a real artist or doodle artist |
-| Mix, colour amount | medium |
-
-<a id="b15-0284"></a>
-
-**Lines, paint and paper**
-
-<a id="b15-0285"></a>
-
-- Lines: ink (slightly wobbly) and clean only. No pencil line.
-
-<a id="b15-0286"></a>
-
-- Paint: watercolour with few white specks; paint always covers the whole word or shape, never a thin line or a small dot behind it. Pencil colour may cover a whole note like a sticky note.
-
-<a id="b15-0287"></a>
-
-- Paper: sketchbook cream; pencil paper is textured with fine grain.
-
 <a id="b15-0288"></a>
 
 **Parts (drawing kit)**
-
-<a id="b15-0289"></a>
-
-| Part | Chosen or liked |
-| --- | --- |
-| Title | icon on a big paint dot beside the title (loved); full paint behind the title; no thin one-line highlight |
-| Boxes | ink box, pencil box (loved), colour outline (dashboards), container with a tab, pencil sticky note |
-| Icons | Lucide, one meaning each; on a watercolour dot, pencil dot, or clean outline tile (dashboards); big drawn icon with paint; no pen or hand in pictures |
-| Dividers, numbers | paint kit and pencil kit |
-| Tags | handwritten; the database uses clear labels: icon + "Study page", coloured dot + "Active" |
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › Colours</sub>
@@ -2515,9 +2525,25 @@ Bars for progress; a ring only for the Pomodoro clock; a donut only for parts of
 
 - **No slashed zero.** Atkinson Hyperlegible's slashed zero ("Ø4") is turned off through font settings, or numbers use Nunito.
 
+<a id="b15-0334"></a>
+
+&#91;image: Reference: Nunito against Atkinson Hyperlegible, side by side\]
+
+<a id="b15-0335"></a>
+
+Reading letters: Nunito (left) against Atkinson Hyperlegible (right). Picked: Atkinson, "easy to read".
+
 <a id="b15-0336"></a>
 
 **Quick fonts:** Easy to read (Atkinson Hyperlegible, the default), Classic (Literata), Handwritten (Patrick Hand).
+
+<a id="b15-0337"></a>
+
+&#91;image: Reference: which three quick fonts are offered first\]
+
+<a id="b15-0338"></a>
+
+Quick fonts. Decided: A, Easy to read, Classic, Handwritten.
 
 <a id="b15-0339"></a>
 
@@ -2562,6 +2588,22 @@ Bars for progress; a ring only for the Pomodoro clock; a donut only for parts of
 
 - **Never:** arrow characters used as icons; a sparkle icon; old icons in a new picture.
 
+<a id="b15-0349"></a>
+
+&#91;image: Reference: icon stroke 1.6 or 1.75\]
+
+<a id="b15-0350"></a>
+
+Icon stroke. Decided: B, 1.75 (the picture won over the newer document).
+
+<a id="b15-0351"></a>
+
+&#91;image: Reference: rail icons for Notebooks and Review\]
+
+<a id="b15-0352"></a>
+
+Rail icons. Decided: A, ruled notebook and repeat arrows around a card.
+
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › Spacing, corners and layers</sub>
 
@@ -2588,6 +2630,10 @@ Bars for progress; a ring only for the Pomodoro clock; a donut only for parts of
 <a id="b15-0358"></a>
 
 - **Elevation:** resting card, menu, dialog; day shadows light and blue-ink tinted, night shadows black and deeper.
+
+<a id="b15-0359"></a>
+
+&#91;image: Reference: how round are menus, cards, panels and toasts\]
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › Motion</sub>
@@ -2627,6 +2673,10 @@ Bars for progress; a ring only for the Pomodoro clock; a donut only for parts of
 <a id="b15-0367"></a>
 
 - Nothing animates while typing or drawing.
+
+<a id="b15-0368"></a>
+
+&#91;image: Reference: one set of motion times or a loose 150 ms\]
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › Component looks</sub>
@@ -2698,6 +2748,10 @@ Bars for progress; a ring only for the Pomodoro clock; a donut only for parts of
 
 - **Compact:** tightens spacing only, one step down in lists. Targets stay 44 and text never shrinks.
 
+<a id="b15-0386"></a>
+
+&#91;image: Reference: can Compact mode shrink targets\]
+
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › How the theme works</sub>
 
@@ -2724,10 +2778,6 @@ Bars for progress; a ring only for the Pomodoro clock; a donut only for parts of
 
 #### 3. App screens
 
-<a id="b15-0393"></a>
-
-The whole UI: layouts, components, wireframes and mock-ups.
-
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › The frame</sub>
 
@@ -2739,34 +2789,6 @@ The whole UI: layouts, components, wireframes and mock-ups.
 
 **Side rail**
 
-<a id="b15-0396"></a>
-
-- Order: logo, then the main spaces, then Day/Night, then the gear.
-
-<a id="b15-0397"></a>
-
-- 56 wide, with 44 buttons.
-
-<a id="b15-0398"></a>
-
-- The active space gets a soft fill and a 3 px edge bar.
-
-<a id="b15-0399"></a>
-
-- Badges show counts ("17 due").
-
-<a id="b15-0400"></a>
-
-- Spaces can be hidden, except the main one.
-
-<a id="b15-0401"></a>
-
-- The gear opens one menu, the same everywhere.
-
-<a id="b15-0402"></a>
-
-- On phones the rail becomes a bottom tab bar, with "More" holding the gear menu.
-
 <a id="b15-0403"></a>
 
 **Top bar**
@@ -2775,93 +2797,13 @@ The whole UI: layouts, components, wireframes and mock-ups.
 
 - 52 high, flat.
 
-<a id="b15-0405"></a>
-
-- Left to right: side bar toggle, panel toggle, breadcrumbs, "Saved", Search (Ctrl K), at most 3 screen actions with "Done" last.
-
-<a id="b15-0406"></a>
-
-- Undo and Redo per device: on the iPad, Undo and Redo both sit on the tool bar; on the iPhone, Undo sits on the tool row and Redo waits in ⋯ (it can be added to the row with Customise bar…); the PC has no buttons, only the keys (Ctrl+Z Undo; Ctrl+Shift+Z or Ctrl+Y Redo).
-
-<a id="b15-0407"></a>
-
-- A screen's own title and tabs sit in the content, never in the top bar.
-
-<a id="b15-0410"></a>
-
-**Side bar and left panel**
-
-<a id="b15-0411"></a>
-
-- The side bar lists what the space holds; the panel shows what is open, with tabs (for example Pages, Outline, Resources).
-
-<a id="b15-0412"></a>
-
-- Docked on wide screens, drawers on phones. On an upright iPad the side bar slides over the page.
-
-<a id="b15-0413"></a>
-
-- The current item is highlighted and centred.
-
-<a id="b15-0414"></a>
-
-- Hold and drag to reorder, with Undo.
-
-<a id="b15-0417"></a>
-
-**The side bar look, learned from Cupertino**
-
-<a id="b15-0418"></a>
-
-- Top-level folders are bold headers with a chevron; children are lighter and indented.
-
-<a id="b15-0419"></a>
-
-- No file icons on note rows. Type icons only on things that are not notes, such as a .base table or a .canvas board.
-
-<a id="b15-0420"></a>
-
-- Almost no colour (Cupertino tints the frame by only 2 %).
-
-<a id="b15-0421"></a>
-
-- Archive rows are quiet.
-
-<a id="b15-0422"></a>
-
-- Page tabs are a floating pill, centred.
-
-<a id="b15-0430"></a>
-
-**The final side bar (loved)**
-
-<a id="b15-0431"></a>
-
-&#91;image: Screen: Side bar, final\]
-
 <a id="b15-0432"></a>
 
 Final side bar: loved.
 
-<a id="b15-0433"></a>
-
-&#91;image: Screen: Side bar, groups at the bottom and gear menu\]
-
-<a id="b15-0434"></a>
-
-Groups at the bottom and the gear menu: loved.
-
-<a id="b15-0435"></a>
-
-&#91;image: Screen: Side bar, Projects open\]
-
 <a id="b15-0436"></a>
 
 Projects open: loved.
-
-<a id="b15-0437"></a>
-
-&#91;image: Screen: Side bar, areas\]
 
 <a id="b15-0438"></a>
 
@@ -2871,10 +2813,6 @@ Side bar, areas.
 
 **Scrolling**
 
-<a id="b15-0440"></a>
-
-- The page itself never scrolls; only the inner areas do.
-
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Bars</sub>
 
@@ -2882,487 +2820,29 @@ Side bar, areas.
 
 #### Bars
 
-<a id="b15-0442"></a>
-
-**Five names, used everywhere**
-
-<a id="b15-0443"></a>
-
-- Tool bar, Action bar, Selection bar, Hold menu, Mini circle bar (a bar folded into a small circle). ("Pickers" are now called Selection bar.)
-
-<a id="b15-0444"></a>
-
-- The same tool never appears in two bars; the second bar holds only what the first does not.
-
-<a id="b15-0445"></a>
-
-- "Every change must be applied everywhere the thing is used."
-
-<a id="b15-0450"></a>
-
-**Tool bar ("organised like GoodNotes")**
-
-<a id="b15-0451"></a>
-
-- Tools: Undo and Redo first, at the far left (on the iPhone, Undo here and Redo in ⋯), then Text, Pen, Eraser, Shapes, Lasso, Insert, then ⋯ (with ▾, ending in "Customise bar…") and Minimise.
-
-<a id="b15-0452"></a>
-
-- Backspace and New line sit side by side (hold New line for Heading, Checklist, Divider).
-
-<a id="b15-0453"></a>
-
-- Hold and slide picks a tool.
-
-<a id="b15-0454"></a>
-
-- Tap a tool: it becomes active (accent tint) and its row appears below. Tap again: its card opens. One card at a time; taps inside a card never reach the page; the text selection is kept.
-
-<a id="b15-0455"></a>
-
-- Tool row: 44 px chips on one line, never scrolling sideways; names fold first, then into "⋯ n". Order: options, Favourites, a hairline, "+" and "☰".
-
-<a id="b15-0456"></a>
-
-- Tool options read in this order: type ▾, then size, then colour, then feel. Only 3 or 4 colours show; the rest sit under ▾.
-
-<a id="b15-0457"></a>
-
-- Colour is shown as a dot with no name; size is shown visually, not as a word like "medium".
-
-<a id="b15-0458"></a>
-
-- Pen: Type ▾ (six tiles with a sample stroke: Fountain, Ballpoint, Brush, Pencil, Marker, Highlighter), Size ▾ (three dots), Colour ▾ (six swatches; Pro adds your own), Feel ▾, Favourites.
-
-<a id="b15-0459"></a>
-
-- Text: Box ▾, Format ▾ (tabs Text, Style, Paragraph; active styles show "on"), B, I, Favourites.
-
-<a id="b15-0460"></a>
-
-- Insert card: Picture, Table, Shape, Camera, Callout, Card. Pro adds File, Audio, Write pad, Handwriting, Tape, Magnifier, Ruler, page links, database, mind map, templates.
-
-<a id="b15-0461"></a>
-
-- Favourites on every tab: "+" adds (tool, setup, preview, name); "☰" organises (live preview, drag, move to start or end, remove with Undo, reset). Favourites are capped at about 5 so the row stays calm.
-
-<a id="b15-0462"></a>
-
-- "All tools" is grouped by task and searchable. Icon-only tools get a long-press tooltip and a "What is this?" line.
-
-<a id="b15-0463"></a>
-
-- "Back to (tool)" chip (Professional): shows the last tool's icon; one tap swaps back.
-
-<a id="b15-0464"></a>
-
-- The ⋯ menu pattern: a top row of icon tiles with labels, then folded ▾ groups, all folded when it opens. Items already on the bar are left out.
-
-<a id="b15-0465"></a>
-
-- Every tool icon shows clearly what it does, with even proportions; no two icons look alike (learn from GoodNotes, Notability, OneNote and Apple Notes). A sticky-note button looks like a sticky note.
-
-<a id="b15-0466"></a>
-
-- Controls keep enough distance from the typing cursor and from each other (for example the scroll arrow apart from Backspace), so nothing is pressed by mistake.
-
-<a id="b15-0467"></a>
-
-- Wherever a row has more items than fit, a tiny scroll indicator shows it, the same everywhere: "it takes very little to no space and it's really pretty".
-
-<a id="b15-0470"></a>
-
-**Editing and layouts of the tool bar**
-
-<a id="b15-0471"></a>
-
-- Edit it on the bar itself: touch and hold, drag, Done. Core tools are locked; removed tools wait in a "More tools" tray.
-
-<a id="b15-0472"></a>
-
-- The tool bar has a Customise option to choose and order tools; the old app's tools (lasso, text, pen, eraser and the rest) come to it.
-
-<a id="b15-0473"></a>
-
-- While dragging a bar, faint drop zones show where it will land.
-
-<a id="b15-0474"></a>
-
-- Layouts (Pro): Beginner, Professional, up to 3 of your own, per device, reset.
-
-<a id="b15-0475"></a>
-
-&#91;image: Feature picture: Tool bar you can edit\]
-
 <a id="b15-0476"></a>
 
 Tool bar you can edit.
-
-<a id="b15-0477"></a>
-
-**Tool bar while writing**
-
-<a id="b15-0478"></a>
-
-- Only one of our keyboard bars at a time.
-
-<a id="b15-0479"></a>
-
-- "Hide tool bar while writing": the tool bar can hide itself and leave a small "Show toolbar" pill.
-
-<a id="b15-0480"></a>
-
-- The floating format bar keeps its size and place.
-
-<a id="b15-0481"></a>
-
-- Dark mode draws the default black pen as light ink.
-
-<a id="b15-0482"></a>
-
-- On the iPhone the tool bar starts folded as a small circle in a bottom corner, above Obsidian's own mobile toolbar. A tap opens it; scrolling, a tap on the page or » folds it again. Why: no Pencil on the iPhone, mostly keyboard typing. iPad and PC are unchanged.
-
-<a id="b15-0483"></a>
-
-**Folding into a circle (iPhone)**
-
-<a id="b15-0484"></a>
-
-"Should just scroll away ... into a circle kind of thing" in a corner, and open again when needed. Why: on the iPhone there is no Pencil and most work is typing; the bar is mainly for the iPad.
-
-<a id="b15-0485"></a>
-
-- Folded at the start: the Mini circle bar, a small round button showing the icon of the active tool (the pen at first), in the bottom right corner, just above Obsidian's own mobile bar.
-
-<a id="b15-0486"></a>
-
-- Folded, the page gets the top space back, so more lines show while you type.
-
-<a id="b15-0487"></a>
-
-- The circle moves up and down with the keyboard and never covers the text you type.
-
-<a id="b15-0488"></a>
-
-- Obsidian's own bar above the keyboard, and the keyboard, do not change.
-
-<a id="b15-0489"></a>
-
-- Holding the circle moves it; it needs no grip. A tap on the circle opens the same two-row bar as the approved iPhone look, in its place at the top; the page moves down and the circle hides.
-
-<a id="b15-0490"></a>
-
-- Undo is on the tool row, one tap; Redo waits in ⋯ with the other extra tools, and can be added to the row with Customise bar…
-
-<a id="b15-0491"></a>
-
-- » folds the bar back into the circle. Scrolling the page or tapping the text also folds it; you never need to close it by hand.
-
-<a id="b15-0492"></a>
-
-- Folded or open is saved on each device, not synced.
-
-<a id="b15-0493"></a>
-
-- iPad keeps the full bar (made for the iPad and the Pencil); the PC does not change.
-
-<a id="b15-0494"></a>
-
-&#91;image: Picture: the fold in three steps, folded, bar open, folded again\]
-
-<a id="b15-0495"></a>
-
-The whole flow: folded, tap the circle, bar open; scroll, tap the page or », folded again.
-
-<a id="b15-0496"></a>
-
-&#91;image: Picture: step 1, folded, the circle in the bottom right corner, Day and Night\]
-
-<a id="b15-0497"></a>
-
-Step 1, folded: the start state, Day and Night.
-
-<a id="b15-0498"></a>
-
-&#91;image: Picture: step 2, tap the circle and the two-row bar opens\]
 
 <a id="b15-0499"></a>
 
 Step 2, the bar open.
 
-<a id="b15-0500"></a>
-
-&#91;image: Picture: step 3, scroll or tap the page and the bar folds\]
-
-<a id="b15-0501"></a>
-
-Step 3, the bar folds by itself.
-
-<a id="b15-0504"></a>
-
-**Floating tool bar: one rulebook for both apps**
-
-<a id="b15-0505"></a>
-
-One set of floating tool bar rules for both the Learning Notes app and the Obsidian plugin:
-
-<a id="b15-0506"></a>
-
-| Topic | Where the rules are |
-| --- | --- |
-| 1. Folding into a circle (iPhone) | Folding into a circle (iPhone), above |
-| 2. Pin icon (pinned and unpinned) | Moving, docking and pinning a bar |
-| 3. Six-dot grip | Moving, docking and pinning a bar |
-| 4. Docking on four sides, and the gaps near the frame borders | Moving, docking and pinning a bar |
-| 5. Where a bar rests after drag and drop | Moving, docking and pinning a bar; Action bar |
-
-<a id="b15-0507"></a>
-
-**Action bar (one bar for any selection)**
-
-<a id="b15-0508"></a>
-
-- No fixed place: it floats near the selection and never covers it (tries below, above, right, left). It never goes over the words or past the page.
-
-<a id="b15-0509"></a>
-
-- Starts with ⠿ and the pin (empty = floating, filled = pinned; no ✕). A pin keeps it in place; the grip drags and docks it on four sides, per device. It ends with », which folds it into the Mini circle bar, a small circle (like the iPhone tool bar); a tap on the circle opens it again, and holding the circle moves it (it needs no grip). The pin and the fold are separate: pinned with nothing selected, the bar stays open in its place until you press ».
-
-<a id="b15-0510"></a>
-
-- Caret or words: B/I ▾, Colour, Size, Font, Highlight, Cut, Copy, Paste ▾, Delete, ⋯ (Make card, Add to summary, Revise mark, Customise bar…; words add Link).
-
-<a id="b15-0511"></a>
-
-- Box: Edit text, B/I ▾, Colour, Size, Font, Align ▾, List ▾, Box style, then the same ending. Picture: the ending only.
-
-<a id="b15-0512"></a>
-
-- Paste ▾ remembers the last format per notebook; one press pastes.
-
-<a id="b15-0513"></a>
-
-- Look: Size shows the number + ▾; Font shows "Aa" + ▾; Colour is a filled circle + ▾ ("never a letter with a line"); Box style is a rounded square with a colour drop; every list button has ▾; Paste is one split button; Delete is the only red.
-
-<a id="b15-0514"></a>
-
-- "Keeps Cut, Copy, Paste and Delete where my hand expects them, and stays put when I pin it." Nothing moves.
-
-<a id="b15-0515"></a>
-
-&#91;image: Close-up: the six-dot grip and the pin at the top of the Action bar\]
-
-<a id="b15-0516"></a>
-
-Close-up: the six-dot grip (drag) and the pin (keeps the bar in one place).
-
-<a id="b15-0517"></a>
-
-&#91;image: Close-up: Undo, ⋯ and the » fold arrow on the bar\]
-
-<a id="b15-0518"></a>
-
-Close-up: » (callout 6, drawn here as a double up-arrow) folds the bar into a circle.
-
-<a id="b15-0519"></a>
-
-&#91;image: Close-up: the bar folded into a small circle\]
-
-<a id="b15-0520"></a>
-
-Close-up: the folded circle; a tap opens the bar again, and holding it moves it.
-
-<a id="b15-0521"></a>
-
-**Moving, docking and pinning a bar**
-
-<a id="b15-0522"></a>
-
-- A bar's room is the page column inside the app frame, less any panel lying over it. It never sits over the rail, the side bar or the top bar.
-
-<a id="b15-0523"></a>
-
-- The page column keeps a small gap near each of its four borders: top, left, right and bottom. These are the dock zones. While you drag, they show as faint labelled strips (TOP, LEFT, RIGHT, BOTTOM).
-
-<a id="b15-0524"></a>
-
-- Drag by the six-dot grip ⠿ (44 px hit area). A tap on the grip (the finger moves under 8 px) moves nothing.
-
-<a id="b15-0525"></a>
-
-- Dropped within 24 px of an edge, the bar docks there. By finger, the left and right zones reach 96 px from the edge and top and bottom 64 px, because the iPad takes the very edge. A touch the system cancels inside a zone still docks.
-
-<a id="b15-0526"></a>
-
-- Docked left or right, the bar stands upright in the gap beside the page; docked top or bottom, it lies flat. It rests in its own gap over the page; the page does not move.
-
-<a id="b15-0527"></a>
-
-- Dragged along a docked edge, it slides along that edge. Dropped half off the screen, it settles back fully inside.
-
-<a id="b15-0528"></a>
-
-- The pin: empty = floating, filled = pinned. Pinned or docked, the bar stays on every page and after a restart, stored on the device. Pinned, it joins the frame: nothing covers it.
-
-<a id="b15-0529"></a>
-
-- Unpinned, it floats at the first free of the five places (below, above, upright right, upright left, under the Tool bar).
-
-<a id="b15-0530"></a>
-
-- When a panel opens over the page, a docked bar re-docks to the new edges at once. A pinned bar with no room left folds (the pin is kept) and comes back when the panel closes.
-
-<a id="b15-0531"></a>
-
-- Pinned with nothing selected, it stays open in its place. » folds it into a small circle; a tap on the circle opens it again.
-
-<a id="b15-0532"></a>
-
-- A press on the bar never reaches the page: no caret move, no typing, no ink behind. While the grip is held, and for 450 ms after, the page takes no touch.
-
-<a id="b15-0533"></a>
-
-- A floating bar is at most 760 px wide, starts centred just above the bottom edge, and keeps its place as a share of the room it has.
-
-<a id="b15-0534"></a>
-
-- Minimised bars become chips on the right edge, starting 64 px below the top bar, stacked 8 px apart.
-
-<a id="b15-0535"></a>
-
-&#91;image: Screenshot: the four dock zones while dragging the bar\]
-
-<a id="b15-0536"></a>
-
-The four dock zones inside the page column, shown while dragging.
-
-<a id="b15-0537"></a>
-
-&#91;image: Screenshot: bar docked on the right, upright, with the grip and the pin\]
-
-<a id="b15-0538"></a>
-
-Docked on the right: the bar stands upright in the gap beside the page, with the six-dot grip and the pin at the top.
-
-<a id="b15-0539"></a>
-
-&#91;image: Screenshot: bar docked at the bottom\]
-
 <a id="b15-0540"></a>
 
 Docked at the bottom.
-
-<a id="b15-0541"></a>
-
-&#91;image: Screenshot: pinned bar with nothing selected\]
-
-<a id="b15-0542"></a>
-
-Pinned, with nothing selected (older look with ⋯ and ✕; now the pinned bar stays open, and » folds it into a circle).
 
 <a id="b15-0543"></a>
 
 **Customise bar…**
 
-<a id="b15-0544"></a>
-
-- The last row of ⋯, on every bar; it opens on the kind of selection you are in.
-
-<a id="b15-0545"></a>
-
-- Presets (Edit, Study, or your own), one set of buttons for each kind of selection, and a live preview.
-
-<a id="b15-0546"></a>
-
-- Drag ≡ to reorder; − sends a button under ⋯; + brings it back onto the bar; Reset puts the standard back.
-
-<a id="b15-0547"></a>
-
-- ✓ saves and closes; ✕ closes and keeps the old set. Sets are stored on the device.
-
-<a id="b15-0548"></a>
-
-- Nothing can be lost: every button is on the bar or under ⋯. The Mini circle bar has its own tab here too, so it can be customised like every other bar.
-
-<a id="b15-0549"></a>
-
-- Mini circle bar: it shows the icon of the tool that is active right now. Its tab in Customise bar… lets each person add the few tools they always use (for example two or three) to reach them from the circle, or grow it into a complete tool bar. It offers the same customising as the tool bar; only because it is small does it start with one tool by default.
-
-<a id="b15-0550"></a>
-
-**Hold menu (right-click or long-press)**
-
-<a id="b15-0551"></a>
-
-- A small row at the press point.
-
-<a id="b15-0552"></a>
-
-- Beginner: Cut, Copy, Paste ▾, Delete, ⋯.
-
-<a id="b15-0553"></a>
-
-- Full: Paste ▾, Copy, Cut, Duplicate, Turn into ▾, Colour ▾, Add to favourites, Comment, Delete.
-
-<a id="b15-0554"></a>
-
-- ⋯ opens a command list in place.
-
-<a id="b15-0555"></a>
-
-- Works on rows too (pages, notebooks, tasks).
-
-<a id="b15-0556"></a>
-
-- Never covers selection handles.
-
-<a id="b15-0557"></a>
-
-- Right-click always opens it, also on a misspelled word.
-
 <a id="b15-0558"></a>
 
 **Selection bars**
 
-<a id="b15-0559"></a>
-
-- Colour: one click applies and closes; an accent ring marks the chosen one.
-
-<a id="b15-0560"></a>
-
-- Font: three quick fonts, each in its own face, plus "More fonts…"; ✓ on the current one.
-
-<a id="b15-0561"></a>
-
-- Size: slider, −, number, + with a live sample; one Undo per drag.
-
-<a id="b15-0562"></a>
-
-&#91;image: Reference: our approved selection bar with presets\]
-
-<a id="b15-0563"></a>
-
-Our own approved picture: a selection bar with presets.
-
 <a id="b15-0564"></a>
 
 **Floating bars**
-
-<a id="b15-0565"></a>
-
-- Bottom centre, always with a minimise button.
-
-<a id="b15-0566"></a>
-
-- The minimise button is big and easy to see; a gentle reminder highlight can show where it is.
-
-<a id="b15-0567"></a>
-
-- Minimised bars become an accent chip on the right edge, with an icon and a label.
-
-<a id="b15-0568"></a>
-
-- Content keeps 84 px clear at the bottom.
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › More, sheets, dialogs and menus</sub>
@@ -3407,14 +2887,6 @@ Our own approved picture: a selection bar with presets.
 
 - One control per screen, last, with ▾, ending in "Customise bar…".
 
-<a id="b15-0588"></a>
-
-&#91;image: Reference: More first and dots last, or one control\]
-
-<a id="b15-0589"></a>
-
-More and the three dots. Decided: B plus an arrow, one control, last ("cleaner like this").
-
 <a id="b15-0590"></a>
 
 **More sheet**
@@ -3435,49 +2907,9 @@ More and the three dots. Decided: B plus an arrow, one control, last ("cleaner l
 
 - The page stays visible beside it for live previews.
 
-<a id="b15-0595"></a>
-
-&#91;image: Reference: where the check and cross sit on sheets\]
-
-<a id="b15-0596"></a>
-
-Check and cross on sheets. Decided: A, ✕ top left, ✓ top right.
-
-<a id="b15-0597"></a>
-
-&#91;image: Reference: More sheet width 440 or 376\]
-
-<a id="b15-0598"></a>
-
-Sheet width. Decided: B, 376 ("the smaller the better here").
-
-<a id="b15-0599"></a>
-
-&#91;image: Screen: Home, + View sheet\]
-
-<a id="b15-0600"></a>
-
-The "+ View" sheet: loved.
-
-<a id="b15-0601"></a>
-
-&#91;image: Screen: Calendar, add session sheet\]
-
-<a id="b15-0602"></a>
-
-The "+ Add session" sheet: loved.
-
 <a id="b15-0603"></a>
 
 **Page ⋯ sheet**
-
-<a id="b15-0604"></a>
-
-- Beginner: 8 items (Rename, Move, Duplicate, Export, History, Lock, Delete, Reading mode).
-
-<a id="b15-0605"></a>
-
-- Pro: groups Page, View, Share, Protect, Tools; up to 5 pinned tiles on top.
 
 <a id="b15-0606"></a>
 
@@ -3514,34 +2946,6 @@ The "+ Add session" sheet: loved.
 <a id="b15-0614"></a>
 
 - An explanation (like "Built from") opens as a pop-up over the page, never by replacing the page, so I don't lose where I was.
-
-<a id="b15-0615"></a>
-
-&#91;image: Screen: Home, where this comes from pop-up\]
-
-<a id="b15-0616"></a>
-
-The "Where this comes from" pop-up: loved.
-
-<a id="b15-0617"></a>
-
-&#91;image: Screen: Database, columns pop-over\]
-
-<a id="b15-0618"></a>
-
-Study columns and the Columns switches: loved.
-
-<a id="b15-0619"></a>
-
-**"/" command list (writing menu)**
-
-<a id="b15-0620"></a>
-
-- Beginner: about 12 items (Basic, Study, Insert) plus "Show all" (Basic, Lists, Study, Media, Data, Page).
-
-<a id="b15-0621"></a>
-
-- Filter by name, recent 3, favourites, "Arrange this menu", "My blocks".
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Toasts and messages</sub>
@@ -3581,14 +2985,6 @@ Study columns and the Columns switches: loved.
 <a id="b15-0630"></a>
 
 - Bottom-right stack, from low to high: status bar, then pills, then toast.
-
-<a id="b15-0631"></a>
-
-&#91;image: Reference: toast as a pill at the bottom centre or a box at the bottom right\]
-
-<a id="b15-0632"></a>
-
-Toasts. Decided: a pill, but at the bottom right on every device, with ✕ and Undo.
 
 <a id="b15-0633"></a>
 
@@ -3647,53 +3043,9 @@ The frame uses one small set of fixed sizes, all in px.
 
 **Layers, low to high:** base 0, sticky 10, rail and tab bar 20, floating bar 25, drawers 30, sheet 35, dialog 40, pop menu 45, status bar 50, pills 55, toast 60. A menu opened inside a dialog shows on top of it. While a dialog is open, the page behind it is dimmed and locked, so a stray tap selects nothing there; a tap outside an open menu closes only the menu.
 
-<a id="b15-0643"></a>
-
-&#91;embedded content: Layers · a menu inside a dialog\]
-
-<a id="b15-0644"></a>
-
-Layers: a menu opened inside a dialog sits on top, so every choice can be seen.
-
-<a id="b15-0645"></a>
-
-&#91;image: Screen: Home, where this comes from pop-up\]
-
-<a id="b15-0646"></a>
-
-Layers: the "Where this comes from" pop-up sits above the page, and the page behind it stays still.
-
-<a id="b15-0647"></a>
-
-&#91;image: Screen: Database, columns pop-over\]
-
-<a id="b15-0648"></a>
-
-Layers: the Columns pop-over sits above the table it changes.
-
-<a id="b15-0649"></a>
-
-&#91;image: Reference: side list width 288 or 264\]
-
-<a id="b15-0650"></a>
-
-Side bar width: 288 ("a bit bigger, easier to tap").
-
-<a id="b15-0651"></a>
-
-&#91;image: Reference: tool bar height 64 or 52\]
-
 <a id="b15-0652"></a>
 
 Tool bar height: 64.
-
-<a id="b15-0653"></a>
-
-&#91;image: Reference: More sheet width 440 or 376\]
-
-<a id="b15-0654"></a>
-
-Sheet width: 376 ("the smaller the better here").
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Customising: one pattern everywhere</sub>
@@ -3705,30 +3057,6 @@ Sheet width: 376 ("the smaller the better here").
 <a id="b15-0656"></a>
 
 Tap the thing, a ✎ or ⋯ appears, a 376 px card opens beside it, the card changes only that thing, one Undo. Used by boxes, pages, dashboard blocks, bars, views and Home.
-
-<a id="b15-0657"></a>
-
-&#91;image: Reference: our approved selection bar with presets\]
-
-<a id="b15-0658"></a>
-
-Our own approved picture: a selection bar with presets.
-
-<a id="b15-0659"></a>
-
-&#91;image: Reference: GoodNotes style presets\]
-
-<a id="b15-0660"></a>
-
-GoodNotes style presets: the calm Beginner model.
-
-<a id="b15-0661"></a>
-
-&#91;image: Reference: GoodNotes advanced style options\]
-
-<a id="b15-0662"></a>
-
-GoodNotes advanced style: everything one tap deeper.
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Touch, layers and cards</sub>
@@ -3764,44 +3092,12 @@ Undo and Redo, the Action bar and the bottom-right stack have their rules under 
 
 #### Devices and Obsidian
 
-<a id="b15-0670"></a>
-
-- iPhone keeps Obsidian's own way of working (its toolbar and gestures); the look comes inside that, as close to PC and iPad as it allows.
-
-<a id="b15-0671"></a>
-
-- Inside that, our own tool bar folds into the Mini circle bar on the iPhone; Obsidian's own parts (shown dashed grey in the picture below) do not change.
-
-<a id="b15-0672"></a>
-
-- Never replace Obsidian's file explorer, editor, Sync or plugin behaviour; such a case goes to me first.
-
-<a id="b15-0673"></a>
-
-- In Obsidian there is no Level: it is always the Professional screen.
-
-<a id="b15-0674"></a>
-
-- Test order: PC, then iPad, then iPhone. Edge cases: fast taps, Pencil versus finger, offline, reload, app switch, small screen, big notebook.
-
-<a id="b15-0675"></a>
-
-&#91;image: Picture: the fold in three steps, folded, bar open, folded again\]
-
-<a id="b15-0676"></a>
-
-iPhone in Obsidian: our bar folds and opens; dashed grey marks Obsidian's own parts, which stay as they are.
-
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Tools and menus</sub>
 
 <a id="b15-0677"></a>
 
 #### Tools and menus
-
-<a id="b15-0678"></a>
-
-The tool bar, Action bar, Hold menu, selection bars, pop-ups, Page ⋯ sheet and "/" list have their rules under Bars and under More, sheets, dialogs and menus. This heading holds the rest.
 
 <a id="b15-0679"></a>
 
@@ -3811,112 +3107,12 @@ The tool bar, Action bar, Hold menu, selection bars, pop-ups, Page ⋯ sheet and
 
 **Writing menus**
 
-<a id="b15-0681"></a>
-
-- Block handle "+" and ⠿ (28 px inside a 44 target): Delete, Duplicate, Turn into ▾, Move up or down; hold 0.3 s to drag with a drop line.
-
-<a id="b15-0682"></a>
-
-- Paste keeps the look of what you copied, with no question; Paste ▾ offers Keep original, Plain text, As text box, As table, As quote, Link or Embed, Clean up with AI.
-
-<a id="b15-0683"></a>
-
-- New-page card: Blank, default template, More templates…, paper style, "Always start with…".
-
-<a id="b15-0684"></a>
-
-**Search everything:** one search (Ctrl K) over pages, tools and settings; each row shows the icon, name, where it lives, shortcut and "Pin to bar"; recent, favourites and recommended when empty; "N results" live. The command palette: 640 wide, a 56 px input, 44 px rows, shortcut hints in the footer, a dimmed backdrop. "Nothing is hard to find."
-
-<a id="b15-0685"></a>
-
-**Device modes:** Computer, Touch and Pencil presets (bar place, button size, hover tips, shortcut hints); auto switch with Undo; Touch and Pencil never under 44; no jump between modes.
-
-<a id="b15-0686"></a>
-
-**Help and tips:** tips after 450 ms (keyboard only after Tab), an ⓘ on touch; meaning plus an example in 130 characters or fewer; help lines under harder features; "Show help" switch, and the layout does not move when it is off.
-
-<a id="b15-0687"></a>
-
-**Keyboard shortcuts:** Alt+N new page, Alt+Shift+N sub-page, Alt+R review, Alt+T today's journal, Ctrl+K search, Ctrl+Shift+K features, Ctrl+\\ hide menu, Ctrl+Shift+V plain paste, "/" block menu, Esc closes, double-click renames; in review Space or Enter and 1 to 4; ⌘ and ⌥ shown on Apple devices.
-
-<a id="b15-0688"></a>
-
-**Databases and calendar** (one of my three daily tools)
-
-<a id="b15-0689"></a>
-
-- Views: Table, Board, Calendar, Gallery, List and Dashboard. Deleting a view is soft and can be undone; the last view of a database cannot be deleted.
-
-<a id="b15-0690"></a>
-
-- Scrolling inside a database never selects rows; a tap selects; only a hold (300 ms, with grow feedback) starts a drag.
-
-<a id="b15-0691"></a>
-
-- The database header wraps to "⋯ more" on narrow widths and never scrolls sideways; on a phone, a wide table scrolls sideways only inside its own frame, never the page.
-
-<a id="b15-0692"></a>
-
-- Calendar: a finger holds a chip 0.35 s to drag; the Pencil drags at once; multi-day rows use an End date column; the Year view's dot gets stronger with more rows, with no numbers, to stay calm; Pencil users get ◀▶ buttons as well as the swipe.
-
-<a id="b15-0693"></a>
-
-- Dashboards: weeks start on Monday, months on the 1st; deleting a chart never touches the data.
-
-<a id="b15-0694"></a>
-
-- A broken import row is listed for checking, never silently dropped.
-
-<a id="b15-0695"></a>
-
-**Patterns taken from inspiration apps** (the tool bar patterns are under Bars)
-
-<a id="b15-0696"></a>
-
-- **Ink:** separate scale and rotate handles (not combined); hold at the end of a stroke to snap to a perfect shape; layers with eye, lock and rename, shown as a small stack icon with a count; the eraser shows a circle at the chosen size.
-
-<a id="b15-0697"></a>
-
-- **Spaces and search:** fixed tabs with one search always at the top; names get two lines, not an ellipsis; always show a breadcrumb; search results grouped by space with a snippet; a "Linked from" list.
-
-<a id="b15-0698"></a>
-
-- **Library and reader:** a cover gallery with a progress bar and a "Continue" button; one "Aa" sheet (Font, Layout, Themes, More) inside the reader only; Page Flip (peek ahead with a slider and "back to where I was"); time left in chapter and book; a highlight pop-up with colours first, then Note, Copy, Look up, Pin; "Original page / Reflowed" switch for PDFs.
-
-<a id="b15-0699"></a>
-
-- **Review:** a deck is a saved filter; every deck card shows three small numbers (New, Learning, Due); one plain "Pause" instead of suspend and bury; four answer buttons with the next interval printed on each; a "N cards match" preview; a "Review 10 now" button; streaks without nagging notifications.
-
-<a id="b15-0700"></a>
-
-- **Home:** an optional morning "plan the day" and evening "shut down", one screen each; Top 3 as big tickable lines with "2 of 3"; quick add with plain-word dates; a manual drag-in Eisenhower matrix; a running-timer chip visible everywhere; habits as a 7-day strip, no heavy chart; overdue carried over calmly with "Plan again", never a red shame list; one scroll, big cards, empty sections hidden.
-
-<a id="b15-0701"></a>
-
-- **Read aloud:** a mini player pill (title, play/pause, stop) above the tab bar in every space; speed chips; a sleep timer (minutes or end of chapter); "Read from here"; the sentence being read is highlighted.
-
-<a id="b15-0702"></a>
-
-- **Views:** a small segmented view switcher, remembered per tab; "Duplicate view" and "Reset to default"; start with 3 starter templates, the rest behind "More".
-
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › What the products already have</sub>
 
 <a id="b15-0721"></a>
 
 #### What the products already have
-
-<a id="b15-0722"></a>
-
-A redesign only re-skins these; nothing is dropped or invented.
-
-<a id="b15-0723"></a>
-
-- **Vault plugin:** rail (Home, Library, Notebooks, Review, Projects, Assistant, AI, theme toggle, trash); Home dashboards (reviews per day, cards by state, streak, continue reading, projects, notebooks, open tasks, board, maps, recently changed; cockpit with today's tasks, due cards, habits); notebook front page (continue reading, review this notebook, chapters table, progress, maps and drawings, cover picture); study tabs (Dashboard, Summary, Mind map, Notes, Database, Review); review session and stats; calendar month view; Library with PDF highlights; study timer; favourites; clickable sketch maps.
-
-<a id="b15-0724"></a>
-
-- **Learning Notes app:** rail and phone tab bar; side bar (Today, Search, Review, Quick access, notebook tree, Tags, Templates, Saved searches); Home with arrangeable cards (Top 3, task matrix, time blocks, focus timer, routines, briefing, cards due, day record, evening review, daily highlight, streaks, heatmaps); notebook overview; database views (Table, Board, Calendar, Gallery, List); Library and reader; Review (Again, Hard, Good, Easy); search with Ctrl K; Settings v5; Journal; Templates.
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › The customisation screen</sub>
@@ -3925,56 +3121,12 @@ A redesign only re-skins these; nothing is dropped or invented.
 
 #### The customisation screen
 
-<a id="b15-0726"></a>
-
-Principle 11 in practice.
-
-<a id="b15-0727"></a>
-
-- **First launch:** one question ("How well do you know this app?": New, Used a little, Experienced) plus 4 starter cards with pictures. Starters only set starting values and never hide anything. The level (Beginner or Professional) is a starter, never a filter.
-
-<a id="b15-0728"></a>
-
-- **Groups:** about 6 short groups, each with a grey value line. Common rows first, then one "Advanced" row with a count.
-
-<a id="b15-0729"></a>
-
-- **Feature switches:** inside their own group, with "Turn on all in this group".
-
-<a id="b15-0730"></a>
-
-- **"Show all settings":** opens every Advanced row without turning anything on.
-
-<a id="b15-0731"></a>
-
-- **Search:** one search finds settings, tools and switches; act on a result in place; when opened, the result gets a short hand-drawn ink outline (like side bar C) that fades after about a second. Glow only on themes where it fits, such as the galaxy graph at night.
-
-<a id="b15-0732"></a>
-
-- **Reset:** by row, group or everything, always with Undo; notes never touched.
-
-<a id="b15-0733"></a>
-
-- **Pictures:** only on rows that change the look; wide screens get a big live preview.
-
-<a id="b15-0734"></a>
-
-- **Per device:** some settings say "This device" and stay there; the rest follow you.
-
-<a id="b15-0735"></a>
-
-- **Rare tools:** test tools stay in Advanced, found by search.
-
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Tabs</sub>
 
 <a id="b15-0736"></a>
 
 #### Tabs
-
-<a id="b15-0737"></a>
-
-Six by default, Summary first; "Edit tabs…" per notebook (hide, reorder, rename).
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Screen looks and patterns</sub>
@@ -3983,36 +3135,13 @@ Six by default, Summary first; "Edit tabs…" per notebook (hide, reorder, renam
 
 #### Screen looks and patterns
 
-<a id="b15-0739"></a>
+<a id="b15-0757"></a>
 
-| Screen | Look |
-| --- | --- |
-| Notes | hand-made: numbered ink or pencil boxes, paint behind headings, Do / Avoid, quote, big idea in the middle |
-| Summary | hand-made: watercolour road with painted steps, 4 equal boxes under it, storyboard frames, journey road |
-| Database | clean table with progress; rows grouped by status with counts; coloured labels; photo thumbnails; view tabs; hours worked and lateness |
-| Page dashboard | clean: number cards, how-well-I-know-it bars, next step, linked pages |
-| Home | clean map plus number cards, a painted banner, a galaxy graph at the bottom; not a Power BI tile grid; cards can be arranged |
-| Side bar | Quiet list as the base ("the best one"), a hand-drawn ink outline on the open item, bigger area text and images, groups, Today and Due now tiles; night iPad version liked |
-| Pomodoro | own page: timer ring, progress grid in theme colours, stats; Home card behind a switch; no tree, no score |
-| Projects | summary at the top, cards with cover photos, one-line description, progress; board later |
-| Calendar | Day / Week / Month / Year views; Week planner is the Week view; Day view not cluttered |
-| Canvas | one per project, Miro-style, 4 ready frames |
+&#91;image: Reference: project cards with cover photos\]
 
-<a id="b15-0740"></a>
+<a id="b15-0758"></a>
 
-- Views (Board, Week planner) are view types, like Notion's, not separate pages.
-
-<a id="b15-0741"></a>
-
-- Streaks are plain "7 days", never a flame or badge. No money cards for now.
-
-<a id="b15-0742"></a>
-
-- AI label: "Made with your AI · Keep as mine · Remove"; no dotted outline.
-
-<a id="b15-0743"></a>
-
-- No picture, no build: every new screen part is drawn and approved before it is built.
+Project cards: cover photos make the page feel alive; clear order on each card (name, dates and category, progress, tasks left, days to deadline).
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Comments</sub>
@@ -4021,48 +3150,12 @@ Six by default, Summary first; "Edit tabs…" per notebook (hide, reorder, renam
 
 #### Comments
 
-<a id="b15-0760"></a>
-
-Comments work like Notion and Claude artifact comments.
-
-<a id="b15-0761"></a>
-
-- No hover icon in the margin on lines without a comment; a Comment button sits in our tool bar instead. Lines with a comment show a small bubble with the count.
-
-<a id="b15-0762"></a>
-
-- After tapping Comment, the block nearest the mouse, finger or Pencil is outlined; a tap picks it and the thread lives on that block.
-
-<a id="b15-0763"></a>
-
-- The thread card sits in the right margin with the author picture, name and date; the commented text gets a soft highlight. The "Add a comment…" box has an attachment option and no @mention. Hover actions: Resolve (tick) and "⋯" with Edit, Copy link, Delete, Mark as unread. An attached picture shows as a 200 pt thumbnail, full size on tap.
-
-<a id="b15-0764"></a>
-
-- On a board card the comment count is a tappable chip with a speech-bubble icon.
-
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Boards</sub>
 
 <a id="b15-0765"></a>
 
 #### Boards
-
-<a id="b15-0766"></a>
-
-- Cards snap into slots like a Kanban board, never overlapping; the order inside a lane is the build order.
-
-<a id="b15-0767"></a>
-
-- A drag never opens the card, on any device; a click without a move opens it. On touch, the first tap selects (so dragging works) and a second tap or a small Open button opens. The Open button stays 44 px at any zoom.
-
-<a id="b15-0768"></a>
-
-- A moved card shows a "Moving" chip with Undo. If there is a problem, the card keeps its new place with a "Check this" chip and buttons Use my fix, Keep my move, Let's talk.
-
-<a id="b15-0769"></a>
-
-- View switches (Board, Mind map, Flow) live in the tab bar outside the canvas, so they stay 44 px when the map is zoomed out.
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Overview and control pages</sub>
@@ -4071,84 +3164,12 @@ Comments work like Notion and Claude artifact comments.
 
 #### Overview and control pages
 
-<a id="b15-0771"></a>
-
-- **Look:** Miro look, Jira structure. Views as tabs (overview, graph, mind map, flow, Kanban) plus a Home tab of tiles from which every part opens. Each view has a scope picker (whole project or one part).
-
-<a id="b15-0772"></a>
-
-- **Order on the page:** a summary on top, then fixed sections, like Apple Health. On top: status, what needs me, one number per question. A tracker is a ring, one sentence and its steps, with detail folded. Warnings suggest one step and wait for my tap.
-
-<a id="b15-0773"></a>
-
-- **Depth switch:** One line | Visual (default) | Status | In depth.
-
-<a id="b15-0774"></a>
-
-- **Filters:** one grouped filter control (phone and iPad friendly); a chip beside "Whole project" names the current part and applies its filters in one tap; one tick opens every detail.
-
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Screens in detail</sub>
 
 <a id="b15-0775"></a>
 
 #### Screens in detail
-
-<a id="b15-0776"></a>
-
-- **Home:** a paint-dot house, "Good evening, Priyanshu" and a one-line summary at the top. Top 3 shows "1 of 3"; a tap ticks and the item stays, only ✕ removes it; a fourth is refused, never swapped; yesterday's three show with ✓ or ✕. Home is a dashboard I can build myself (add, remove, drag sections and tabs, such as a "Morning" tab), and learning progress can use my own weights per activity.
-
-<a id="b15-0777"></a>
-
-- **Projects:** view tabs Classic · Ongoing · Kanban · Gantt (greyed, "later") · Archived · + View, then Search, Filter and Sort; no Costs tab. Archived cards show faded covers, the date they were archived and a Bring back button.
-
-<a id="b15-0778"></a>
-
-- **Notebook covers:** pick a print (Mountain road, Wave, Rice terraces, Night garden, Plain paper) or my own file.
-
-<a id="b15-0779"></a>
-
-- **Calendar:** no unlabelled colour dots; on the iPad, wider cells and no time stamps (the PC keeps them).
-
-<a id="b15-0780"></a>
-
-- **Review:** works one-handed on the phone, with the answer bar in the thumb zone; the next 7 days shown as a hand-ruled table with pencil-hatched bars (only on this page).
-
-<a id="b15-0781"></a>
-
-- **Reading:** a progress chip such as "42 % · about 5 min left", resume where I stopped, bookmarks as ribbons in the margin.
-
-<a id="b15-0782"></a>
-
-- **Bin:** Restore and Delete forever are visible buttons, never hover-only; rows say "Deleted 3 days ago".
-
-<a id="b15-0783"></a>
-
-- **Reader lock:** a calm popover, clear icon states and a small shake when a tap is ignored; one mode where nothing responds (a page left on display).
-
-<a id="b15-0784"></a>
-
-- **Vault map pages:** each opens with a cover picture, a hero card with a one-line purpose, a nav row of links, then stat tiles and side-by-side columns. Home starts with "My three doors" and a clickable mind map of the second brain.
-
-<a id="b15-0785"></a>
-
-- **iPhone:** the page tab row gets an arrow and a small scroll bar so every tab can be reached; the old app's tools (lasso, text, pen, eraser and the rest) come to the tool bar. The phone top bar row keeps 44 px buttons and is built for screens 390 px wide or wider; the divider stays; nothing shrinks below 44.
-
-<a id="b15-0786"></a>
-
-- **iPad upright:** the side bar slides over the page. Enter opens the first search result. Starters are Simple, Everything on and Classic look; the gear menu keeps a Starter row.
-
-<a id="b15-0787"></a>
-
-- **Approved Settings and frame pictures:** search window; states sheet with the Arrange window; starters; Changed by me and Reset everything; gear menu; pin chooser, device tag, build line, Undo row; new-features list; iPad upright drawer.
-
-<a id="b15-0788"></a>
-
-- **Editing is restyled, not rebuilt:** Obsidian still edits; its slash menu, \[\[ links and # tags stay untouched.
-
-<a id="b15-0789"></a>
-
-- **Maps one click away:** a notebook's first click is its dashboard with its sub-pages; projects are dashboards fed by their notebooks.
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Boxes, notes and small details</sub>
@@ -4157,50 +3178,6 @@ Comments work like Notion and Claude artifact comments.
 
 #### Boxes, notes and small details
 
-<a id="b15-0791"></a>
-
-- **Text box handles:** a bigger, clearer grab tab (≡) on top of the box, like Notability. Handles are easy with the Pencil: 44 pt hit area or more, grow when grabbed, live resize, never switching to ink mid-drag.
-
-<a id="b15-0792"></a>
-
-- **Moving a text box:** the ≡ grab tab is the only way to drag; hold it about 0.1 s and the box lifts with the same satisfying drop feel as cards (wiggle, glide, small squeeze, wood tap), but a smaller lift of 1.05 so the writing is not disturbed.
-
-<a id="b15-0793"></a>
-
-- **Sticky notes in the reader:** a new one opens for editing; a tap shows a read view like real paper (tilted −0.6°, one rounder corner, only ✕ and ✏️); a long-press of 0.4 s lifts it to move anywhere on the page.
-
-<a id="b15-0794"></a>
-
-- **Reader padlock:** modes Everything works, Reading mode, View only (and Frozen for Professional); hold 1.5 s with a filling ring to unlock; in View only, a tap on a tool gives a small shake and a message; the text says it is a comfort lock, not security.
-
-<a id="b15-0795"></a>
-
-- **Text style extras:** a Title style (the biggest heading, centred), justify and a toggle list.
-
-<a id="b15-0796"></a>
-
-- **Zoom pill:** pinch zoom shows the zoom % in a small pill for 2 seconds.
-
-<a id="b15-0797"></a>
-
-- **Recording chip:** one recording at a time app-wide, shown as a red chip "Recording 0:12 · Stop".
-
-<a id="b15-0798"></a>
-
-- **Pictures from the web** never load by themselves: a "Load picture" card shows the site name; Professional can choose "Always load from this site".
-
-<a id="b15-0799"></a>
-
-- **AI changes waiting for me:** an Inbox shows why each one waits, with Show changes (new words in green, old words struck through), Accept and Reject.
-
-<a id="b15-0800"></a>
-
-- **Settings previews and tours:** settings show visual previews; the guided tour can be replayed from Help, and more tours download on demand.
-
-<a id="b15-0801"></a>
-
-- **Updates:** a full-screen update is forced only when needed (a storage change or data fix), with a 5-second countdown; other updates stay optional with a small pill.
-
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › From my mock-up comments</sub>
 
@@ -4208,93 +3185,9 @@ Comments work like Notion and Claude artifact comments.
 
 #### From my mock-up comments
 
-<a id="b15-0803"></a>
-
-**Holding, dragging and spacing**
-
-<a id="b15-0804"></a>
-
-- A hold (with the small movement that happens naturally) opens a thing's options; only a deliberate drag moves it. Moving things like sticky notes needs a longer hold, so nothing moves by mistake.
-
-<a id="b15-0805"></a>
-
-- While dragging, the other items slide away live to show where the drop will land, with both a drop line and a see-through copy of the item; ▲▼ arrows give a second way to move items up and down.
-
-<a id="b15-0806"></a>
-
-- In layout editing, only the boxes move; text inside is never selected.
-
-<a id="b15-0807"></a>
-
-- A grab bar (≡) is only for dragging; a ⋯ right next to it holds the extra options.
-
 <a id="b15-0808"></a>
 
 **Bars and tools**
-
-<a id="b15-0809"></a>
-
-- Every icon must show clearly what its tool does, with even proportions; no two icons may look alike (learn from GoodNotes, Notability, OneNote and Apple Notes); a sticky-note button should look like a sticky note.
-
-<a id="b15-0810"></a>
-
-- The minimise button of a bar must be big and easy to see; a gentle reminder highlight can show where it is.
-
-<a id="b15-0811"></a>
-
-- Link has Unlink beside it; a box can be locked from its bar; box style replaces a row of dotted toggles. On the phone's edit bar: text size, highlight and bold, with the rest in ⋯.
-
-<a id="b15-0812"></a>
-
-**Previews and settings**
-
-<a id="b15-0813"></a>
-
-- A preview must change for every setting, look exactly like the app, never be blurry and never cover what it previews.
-
-<a id="b15-0814"></a>
-
-- One setting page with a picker for which item (for example which notebook) is being changed, instead of a separate page per item.
-
-<a id="b15-0815"></a>
-
-- Names describe the thing, not a code: voices are listed by kind (male or female, high or low pitch), with favourites pinned at the top.
-
-<a id="b15-0816"></a>
-
-- Hover shows a tool's name; holding shows a one-line description; a setting turns this on or off; new users see the hint and the name by default.
-
-<a id="b15-0817"></a>
-
-- AI: a "Claude ▾" picker for the model, Auto by default, an effort level, and the cost always visible.
-
-<a id="b15-0818"></a>
-
-**Panels, reader and pages**
-
-<a id="b15-0819"></a>
-
-- Panels never open by themselves; they open only when I tap.
-
-<a id="b15-0820"></a>
-
-- A notebook's side panel has a Pages tab that works like Acrobat (reorder, add, delete pages), an Outline centred on where I am, and tabs I can add or remove with +.
-
-<a id="b15-0821"></a>
-
-- The reader turns pages by tapping near the left or right edge, with a smooth page animation like Kindle; its side tabs default to Outline, Pages, then Annotations.
-
-<a id="b15-0822"></a>
-
-- A book's info card keeps the shape of a book (squarish), not a wide strip.
-
-<a id="b15-0823"></a>
-
-- On a paper page, if a table or object runs past the page, the app offers to turn it into an endless-scroll page.
-
-<a id="b15-0824"></a>
-
-- Home timeline: a slider sets how long a block is (10 minutes to 10 hours).
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › From my chats</sub>
@@ -4303,57 +3196,13 @@ Comments work like Notion and Claude artifact comments.
 
 #### From my chats
 
-<a id="b15-0826"></a>
-
-Design wishes I only said in chat.
-
-<a id="b15-0827"></a>
-
-**Reading and study pages**
-
-<a id="b15-0828"></a>
-
-- I prefer dark mode, and I read on the iPad in portrait, like a book.
-
-<a id="b15-0829"></a>
-
-- Study notes should be visual and interactive (diagrams, icons, flowcharts, pen drawings, colour) but never hard on the eyes; use a font made for long reading.
-
-<a id="b15-0830"></a>
-
-- Order of study material: mind map first (to come back to again and again), then review cards with the answer hidden until tapped (like GoodNotes tape), then detailed notes, short notes and visual notes. Complete, but not overly detailed.
-
 <a id="b15-0831"></a>
 
 **Search**
 
-<a id="b15-0832"></a>
-
-- One search that opens small as a pop-up and grows into a full screen; on the phone it is full screen.
-
-<a id="b15-0833"></a>
-
-- Shopping-style filters that narrow step by step (type, then notebook, then tag, then details), like Amazon; only the filters that apply are shown, each with a count.
-
-<a id="b15-0834"></a>
-
-- Simple by default, with "More filters" for advanced use; as customisable as possible while staying minimal; views List, Compact and Grouped, remembered.
-
-<a id="b15-0835"></a>
-
-- "Did you mean…?" appears only when a search finds nothing. Pickers are touch-friendly on phones. Tags stay neutral grey unless I pick a colour.
-
-<a id="b15-0836"></a>
-
-- Hidden shortcuts must be findable on screen (for example a dashed "try it" box for # and \[\[).
-
 <a id="b15-0837"></a>
 
 **Settings and checks**
-
-<a id="b15-0838"></a>
-
-- Each control sits below its label, with a "Reset to default" link once changed; a wrong value shows a red message and is never saved.
 
 <a id="b15-0839"></a>
 
@@ -4366,38 +3215,6 @@ Design wishes I only said in chat.
 
 #### Charts and project visuals
 
-<a id="b15-1136"></a>
-
-- **Clean bars, exact numbers on request.** Bars stay clean; a toggle under them shows the exact percent. "Show numbers" is closed by default and stays open on that device until I close it (not synced).
-
-<a id="b15-1137"></a>
-
-- **Time shown by length, not clock.** Day plan blocks are sized by how long they take (2 h, 3 h), with no clock times.
-
-<a id="b15-1138"></a>
-
-- **Charts I loved:** the plan-against-actual chart (keep it); a themed done and pending visual with an "at this pace" time; time and cost side by side, totals by default, with a date filter. Keep every purpose chart built before.
-
-<a id="b15-1139"></a>
-
-- **Flow over time.** The Flow view is the journey over time with time and cost: simple on top, depth on tap. A flowchart view shows the whole flow in one easy picture beside the mind map.
-
-<a id="b15-1140"></a>
-
-- **Hill chart and budget bar.** Each part shows a hill chart from "Finding out how" (left) to "Only doing it" (right), and a budget bar written as text, such as ▰▰▰▱▱▱ 1.5 of 3 days · then we cut, not add days. Status colours in plan maps: done green, building orange, to do grey.
-
-<a id="b15-1141"></a>
-
-- **Board cards** have a picture on top; the dashboard sits at the top of the board.
-
-<a id="b15-1142"></a>
-
-- **The graph is the real Obsidian graph,** never a drawn copy: coloured by life area (or by part, for a project), home pages (maps) shown in gold, archives hidden. My own graph settings are never changed.
-
-<a id="b15-1143"></a>
-
-- **Canvas maps:** one colour per part, titled group frames, a readable default zoom and status chips; Excalidraw where it looks better.
-
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 4. Visuals › More visual rules</sub>
 
@@ -4405,48 +3222,12 @@ Design wishes I only said in chat.
 
 #### More visual rules
 
-<a id="b15-1145"></a>
-
-- **Review stats:** a retention line with the target band shaded, due-forecast bars, a mastery bar per notebook and a heatmap, filtered by notebook and time range.
-
-<a id="b15-1146"></a>
-
-- **Dashboard map:** loved the organisation; remove the "Remembered" review-card ring.
-
-<a id="b15-1147"></a>
-
-- **Section labels (new idea):** a small ribbon label as a section label inside Notes, for sub-headings.
-
-<a id="b15-1148"></a>
-
-- **Highlight meanings:** purple for a section heading, blue for a key term, pink for a limit, green for a rule, yellow for the key lines on a page (about one or two is recommended, not a hard limit: highlight more when the lines need it, but too much yellow stops meaning anything). Purple marks structure and yellow marks importance, so they never clash. Each colour has one job, so a page can be scanned for every limit or every rule at a glance. Soft highlighter tints taken from the final palette (Part 2).
-
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work › Same product, new look</sub>
 
 <a id="b15-1311"></a>
 
 #### Same product, new look
-
-<a id="b15-1312"></a>
-
-- A new look changes only the style; every feature stays.
-
-<a id="b15-1313"></a>
-
-- New screens show only what the app really has or plans to have.
-
-<a id="b15-1314"></a>
-
-- No invented tabs, areas, buttons or panels. A new idea is written down as a suggestion and waits for my yes.
-
-<a id="b15-1315"></a>
-
-- Before drawing a screen, take a picture of the real one and keep every part in the same spot.
-
-<a id="b15-1316"></a>
-
-- Inside that, the designer can still make it look nicer, and can show a better idea next to the faithful version, marked "new idea".
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work › Checklist for every design and review</sub>
@@ -4522,13 +3303,6 @@ Design wishes I only said in chat.
 <a id="b15-1358"></a>
 
 - [ ] No glow, no neon, no sparkle icon, no "AI gloss".
-
-
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work › Making and checking pictures</sub>
-
-<a id="b15-1377"></a>
-
-- Self-review before showing (Nielsen's ten, short): visible status; real-world words; undo and escape; consistency with the system; error prevention; recognition over recall; shortcuts for experts; minimal design; clear errors; help where needed. Plus: does it match the approved picture and the rules?
 
 
 <sub>From V3: Principles › Personal preference › Test steps</sub>

@@ -33,7 +33,7 @@ for sid, names, title in secs:
 for f in glob.glob("assign/*.tsv"):
     for n, line in enumerate(open(f, encoding="utf-8"), 1):
         parts = line.rstrip("\n").split("\t")
-        if len(parts) > 1 and parts[1].strip() == "S99" and (len(parts) < 3 or not parts[2].strip()): fail.append(f"{f}:{n} S99 without a reason")
+        if len(parts) > 1 and not parts[0].startswith("#") and parts[1].strip() == "S99" and (len(parts) < 3 or not parts[2].strip()): fail.append(f"{f}:{n} S99 without a reason")
 norm = lambda b: ("#### " + b["text"].lstrip("#").strip()) if b["kind"] == "heading" else b["text"]
 for b in blocks:
     s = place.get(b["id"])

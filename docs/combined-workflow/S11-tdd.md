@@ -34,7 +34,7 @@
 
 <sub>Note from ticket T6.</sub>
 
-## Our workflow, word for word (V3) · 16 blocks
+## Our workflow, word for word (V3) · 15 blocks
 
 
 <sub>From V3: Workflow › 7. Verification</sub>
@@ -81,6 +81,10 @@
 
 <sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › The core principles</sub>
 
+<a id="b08-0097"></a>
+
+**9. Reliable, never stuck.**
+
 <a id="b08-0099"></a>
 
 - Tricky cases are always tested: fast taps, pen versus finger, offline, reload.
@@ -99,18 +103,13 @@
 
 **9. Reliable, never stuck.**
 
-<a id="b15-0098"></a>
-
-- A fault is made to happen again on purpose, fixed at its root, and tested again.
-
 <a id="b15-0099"></a>
 
 - Tricky cases are always tested: fast taps, pen versus finger, offline, reload.
 
-<a id="b15-0100"></a>
 
-- Nothing waits without a message and a way out (like Cancel or Back).
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Devices and Obsidian</sub>
 
-<a id="b15-0101"></a>
+<a id="b15-0674"></a>
 
-- Mistake-proof design: the wrong action is made impossible (poka-yoke), for example a Save button that cannot be pressed twice.
+- Test order: PC, then iPad, then iPhone. Edge cases: fast taps, Pencil versus finger, offline, reload, app switch, small screen, big notebook.

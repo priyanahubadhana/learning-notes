@@ -31,7 +31,7 @@
 
 <sub>Note from ticket T8.</sub>
 
-## Our workflow, word for word (V3) · 83 blocks
+## Our workflow, word for word (V3) · 72 blocks
 
 
 <sub>From V3: Principles › Management › Nothing lost</sub>
@@ -201,52 +201,6 @@ None right now.
 <a id="b15-1526"></a>
 
 Stopped on 8 Dec 2026, with every part of Version 1 built into Version 2: Parts 1 to 8, History (with Version 1's History tab as "Past looks kept for reference") and App behaviour notes. Parts 1 to 3 were audited word by word against Version 1, and the whole doc was checked once for order, leftover dates, file paths and round names (none in the rulebook). Version 2 is built from Design Testing Version 1 (https://claude.ai/artifact/RzXLrZXTDh5EyB2ivXVuSV), which must not be changed any more.
-
-<a id="b15-1527"></a>
-
-**How we work on this doc**
-
-<a id="b15-1528"></a>
-
-- Nothing from Version 1 may be lost; it is only reorganised. Every rule, my own words in quotes, and every picture that fits.
-
-<a id="b15-1529"></a>
-
-- No dates, source file names or "decided on" notes in Version 2.
-
-<a id="b15-1530"></a>
-
-- Every picture goes right beside the rule it belongs to, even if a picture appears more than once. Copy pictures from Version 1 into this doc as each piece is written.
-
-<a id="b15-1531"></a>
-
-- Go one small piece at a time: read it to me in full, in simple words, wait for my yes, then write it in.
-
-  Each piece is now written straight into the doc with its pictures, and I review it here. Anything I turn down is taken out and logged in History.
-
-<a id="b15-1533"></a>
-
-- Removed or replaced items go to History, never just deleted.
-
-<a id="b15-1534"></a>
-
-- Process rules (how we decide and work) go to Part 7, not Principles.
-
-<a id="b15-1536"></a>
-
-- Always go part by part, one heading at a time, so nothing gets cluttered.
-
-<a id="b15-1537"></a>
-
-- How the app works (not how it looks) goes to App behaviour notes at the end, not into the rulebook.
-
-<a id="b15-1538"></a>
-
-- A gap that only needs a missing line (the picture or app already shows the answer) is written straight in and reported to me; ask only about real choices.
-
-<a id="b15-1539"></a>
-
-- To show an icon or idea, cut a close-up from a reference picture already in the doc (crop it) and put it beside the rule; the full picture stays where it is.
 
 <a id="b15-1540"></a>
 

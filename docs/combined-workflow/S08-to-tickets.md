@@ -14,7 +14,7 @@
 
 - **Fit:** Break each approved spec into small tickets, one behaviour each, one fresh chat each; /plan makes the final plan before tickets.
 - **Plain:** Cut the cake into slices one person can finish alone.
-- **Also:** [04-0065](S08-to-tickets.md#b04-0065) is the /plan step.
+- **Also:** [04-0065](S03-grilling.md#b04-0065) is the /plan step.
 
 <sub>Note from ticket T2.</sub>
 
@@ -23,7 +23,7 @@
 
 <sub>Note from ticket T8.</sub>
 
-## Our workflow, word for word (V3) · 13 blocks
+## Our workflow, word for word (V3) · 11 blocks
 
 
 <sub>From V3: Workflow › 2. Spec-first preparation</sub>
@@ -77,17 +77,3 @@ Specs are broken into small tickets, each covering one behaviour, like a microsp
 <a id="b04-0008"></a>
 
 Used in: Spec-first preparation, Execute.
-
-
-<sub>From V3: Principles › Management › Planning rules</sub>
-
-<a id="b04-0065"></a>
-
-7. /plan turns what you approved into the final plan, which you approve before anything is built.
-
-
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work › Building the look into a product</sub>
-
-<a id="b15-1381"></a>
-
-- Each task: a short spec (goal, where, done when, do not touch, report); a builder builds; the manager reviews once against the spec and the approved picture.

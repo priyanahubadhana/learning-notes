@@ -25,7 +25,7 @@
 
 <sub>Note from ticket T8.</sub>
 
-## Our workflow, word for word (V3) · 62 blocks
+## Our workflow, word for word (V3) · 45 blocks
 
 
 <sub>From V3: Workflow</sub>
@@ -169,60 +169,6 @@ The context window is the AI's working desk: every message, file and reply sits 
 Used in: Execute, and any long chat in any phase.
 
 
-<sub>From V3: Principles › Management › Change in batches</sub>
-
-<a id="b04-0009"></a>
-
-#### Change in batches
-
-<a id="b04-0010"></a>
-
-Feedback is collected and finalised before it re-enters the cycle, not fed in one item at a time.
-
-<a id="b04-0011"></a>
-
-Used in: Explore, Feedback Loop.
-
-
-<sub>From V3: Principles › Management › Who does what</sub>
-
-<a id="b04-0012"></a>
-
-#### Who does what
-
-<a id="b04-0013"></a>
-
-Each job goes to the cheapest model that can do it. Names in brackets are today's models and will change.
-
-<a id="b04-0014"></a>
-
-- **Planning:** you and the manager model plan together (currently Opus, medium effort). Opus can also plan on its own when needed. High effort only when the task needs it.
-
-<a id="b04-0015"></a>
-
-- **Manager** (currently Opus, medium effort): manages the work and reviews each task once it is done.
-
-<a id="b04-0016"></a>
-
-- **Builders and code reviewers** (currently Sonnet): subagents that write and review the code.
-
-<a id="b04-0017"></a>
-
-- **Readers** (currently Haiku): subagents for reading-heavy jobs. They send back a short report, and the manager reads only that.
-
-<a id="b04-0018"></a>
-
-- **Fable:** only when you ask for it, because it is expensive.
-
-<a id="b04-0019"></a>
-
-**Added 8 Dec, reviews:** the manager reviews each task once. For design work, the manager also checks it against the approved picture before it comes back to me. The advisor joins only after two failed fixes. Reviews run side by side, each in a fresh helper chat, and send back a short report.
-
-<a id="b04-0020"></a>
-
-Used in: Plan mode, Execute.
-
-
 <sub>From V3: Principles › Management › When a fix fails</sub>
 
 <a id="b04-0021"></a>
@@ -240,21 +186,6 @@ Builder (Sonnet) → after two fails, the manager (Opus) takes over → the advi
 <a id="b04-0024"></a>
 
 Used in: Execute, Verification.
-
-
-<sub>From V3: Principles › Management › Helpers start mid-way</sub>
-
-<a id="b04-0028"></a>
-
-#### Helpers start mid-way
-
-<a id="b04-0029"></a>
-
-A helper can start whenever the work needs one; no fresh chat is needed to begin.
-
-<a id="b04-0030"></a>
-
-Used in: Execute, and any phase that needs a helper.
 
 
 <sub>From V3: Principles › Management › How Claude decides</sub>
@@ -328,17 +259,6 @@ Work is planned in small steps, and nothing is built before you approve the spec
 <a id="b15-1309"></a>
 
 #### 7. How we work
-
-<a id="b15-1310"></a>
-
-How we make design decisions together: how we decide, which rule wins, the clash log, the checklist, recording, tools and cost, and research.
-
-
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Handoff for the next chat</sub>
-
-<a id="b15-1535"></a>
-
-- Tokens are scarce: say before any big step.
 
 
 <sub>From V3: Principles › Personal preference › Tokens are scarce</sub>

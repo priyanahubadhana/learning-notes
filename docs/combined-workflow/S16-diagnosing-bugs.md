@@ -12,11 +12,18 @@
 
 <sub>Note from ticket T3.</sub>
 
-## Our workflow, word for word (V3) · 1 block
+## Our workflow, word for word (V3) · 2 blocks
 
 
 <sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › The core principles</sub>
 
 <a id="b08-0098"></a>
+
+- A fault is made to happen again on purpose, fixed at its root, and tested again.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 1. Principles › The core principles</sub>
+
+<a id="b15-0098"></a>
 
 - A fault is made to happen again on purpose, fixed at its root, and tested again.

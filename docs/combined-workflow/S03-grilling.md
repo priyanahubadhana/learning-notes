@@ -17,7 +17,7 @@
 
 - **Fit:** Free talk, then a five-line "What I heard", then forms; every pick carries its case against. Run this before any questionnaire.
 - **Plain:** Talk first like friends at a table; write forms later.
-- **Also:** [04-0061](S24-to-questionnaire.md#b04-0061), [04-0063](S24-to-questionnaire.md#b04-0063) (S24); [13-0066](S24-to-questionnaire.md#b13-0066) (S24).
+- **Also:** [04-0061](S03-grilling.md#b04-0061), [04-0063](S03-grilling.md#b04-0063) (S24); [13-0066](S24-to-questionnaire.md#b13-0066) (S24).
 
 <sub>Note from ticket T2.</sub>
 
@@ -26,7 +26,7 @@
 
 <sub>Note from ticket T8.</sub>
 
-## Our workflow, word for word (V3) · 21 blocks
+## Our workflow, word for word (V3) · 22 blocks
 
 
 <sub>From V3: Skills</sub>
@@ -67,9 +67,37 @@ How it is built: the header between the two `---` lines is the part Claude reads
 
 2. After each round, Claude writes a five-line "What I heard", and you correct it on the spot.
 
+<a id="b04-0061"></a>
+
+3. A questionnaire with options records the answers. Each question offers a recommended answer, an alternative and "other". Open design points are drawn as pictures with Claude's pick marked. Claude decides small details itself.
+
+<a id="b04-0062"></a>
+
+4. The spec is drafted with a goal line, the expected behaviour, the steps to get there (each with its own test), a "builds on" list of related specs, and a design and quality check at the bottom.
+
+<a id="b04-0063"></a>
+
+5. A confirm sheet: you answer each point with "Yes", "Explain again" or "Change to…", in chat. The sheet is also shown on a visual page you can tap.
+
+<a id="b04-0064"></a>
+
+6. The picture comes once the specs are approved. Specs come as a formatted, visual page, and each section starts with a drawing; words only label it. The picture fits the case: an image for a change to how something looks, a diagram for a long plan, and an HTML file to try for a drag or movement. When only part changes, Claude shows just the changed area, at the same scale.
+
+<a id="b04-0065"></a>
+
+7. /plan turns what you approved into the final plan, which you approve before anything is built.
+
 <a id="b04-0066"></a>
 
 **Honesty throughout:** each of Claude's picks comes with the case against it. When you overrule Claude, your choice and Claude's reason against are logged. A fresh Opus chat attacks each risky spec, looking only for what is wrong.
+
+<a id="b04-0067"></a>
+
+**Reminders:** anything waiting on you is sent right away, then listed under "Needs you" in every message until you answer.
+
+<a id="b04-0068"></a>
+
+Used in: Explore, Spec-first preparation, Validation, Plan mode.
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work › Finding my taste (never ask "do you like it?")</sub>
@@ -77,33 +105,6 @@ How it is built: the header between the two `---` lines is the part Claude reads
 <a id="b15-1363"></a>
 
 #### Finding my taste (never ask "do you like it?")
-
-<a id="b15-1364"></a>
-
-- Start from 3 to 5 target feeling words; show clearly different options; collect quick gut picks; check them against the words.
-
-<a id="b15-1365"></a>
-
-- Methods, best first: this-or-that picture pairs (change ONE thing, random sides); pick 1 of 3 style tiles; pick up to 3 words it should feel like and 1 it must never (about 25 shuffled words, about 40 % negative); sliders only to confirm; thumbs on things I already know; optional text last.
-
-<a id="b15-1366"></a>
-
-- Keep a round to 12 items or about 8 minutes. End with a "what we heard" summary to confirm.
-
-<a id="b15-1367"></a>
-
-- Each answer maps to a token: airy or packed to spacing; round or sharp to radius; soft or bold to colour strength; hand-made or clean to heading font and box style; light or dark to theme. A "never" word becomes a hard rule.
-
-<a id="b15-1368"></a>
-
-- Picks save to the PC by themselves; every picker page also has Save to PC and Copy buttons.
-
-
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Handoff for the next chat</sub>
-
-<a id="b15-1532"></a>
-
-- Ask one question at a time, with options explained and a recommendation marked. I am a beginner.
 
 
 <sub>From V3: Principles › Personal preference › Questions</sub>

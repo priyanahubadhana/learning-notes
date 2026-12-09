@@ -21,7 +21,7 @@
 
 <sub>Note from ticket T8.</sub>
 
-## Our workflow, word for word (V3) · 18 blocks
+## Our workflow, word for word (V3) · 20 blocks
 
 
 <sub>From V3: Workflow › 6. Execute</sub>
@@ -106,3 +106,11 @@ Ideas to try later, not part of the workflow yet.
 <a id="b15-1380"></a>
 
 - Tokens to a web app: the same tokens file (or design-token JSON via Style Dictionary). Share tokens, not component code.
+
+<a id="b15-1381"></a>
+
+- Each task: a short spec (goal, where, done when, do not touch, report); a builder builds; the manager reviews once against the spec and the approved picture.
+
+<a id="b15-1382"></a>
+
+- One worker per place, one adviser per batch.

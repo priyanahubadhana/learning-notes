@@ -16,7 +16,7 @@
 - **Fit:** Use these blocks as input when a UI prototype explores looks. Give each variant the Sketchbook look, the "what to avoid" list and the liked references. Keep the variants structurally different.
 - **Plain:** A mood board you hand to the designer before they sketch three options.
 - **Clash:** [08-0149](S12-mp-code-review.md#b08-0149)..[08-0154](S12-mp-code-review.md#b08-0154) V3 says "Never delete a look": keep the old look as a theme or in History / Matt's /prototype says "throwaway code" and "throw the rest away" (UI.md) → the combined workflow follows V3; owner decides.
-- **Also:** [08-0223](S12-mp-code-review.md#b08-0223)..[08-0231](S12-mp-code-review.md#b08-0231) quality bar (S12); [09-0030](S99-our-own.md#b09-0030) palette (S99).
+- **Also:** [08-0223](S12-mp-code-review.md#b08-0223)..[08-0231](S12-mp-code-review.md#b08-0231) quality bar (S12); [09-0030](S12-mp-code-review.md#b09-0030) palette (S99).
 
 <sub>Note from ticket T3.</sub>
 
@@ -51,14 +51,7 @@
 
 <sub>Note from ticket T8.</sub>
 
-## Our workflow, word for word (V3) · 1106 blocks
-
-
-<sub>From V3: Principles › Management › Planning rules</sub>
-
-<a id="b04-0064"></a>
-
-6. The picture comes once the specs are approved. Specs come as a formatted, visual page, and each section starts with a drawing; words only label it. The picture fits the case: an image for a change to how something looks, a diagram for a long plan, and an HTML file to try for a drag or movement. When only part changes, Claude shows just the changed area, at the same scale.
+## Our workflow, word for word (V3) · 1173 blocks
 
 
 <sub>From V3: Principles › Design</sub>
@@ -92,59 +85,94 @@ UI lessons for every app. They also go into the DESIGN.md that /design-check che
 **Don't rely on browser pop-ups for confirmations.** Confirm inside the app's own UI, not with the browser's built-in pop-up. Browser pop-ups block the whole page, look different in every browser and don't follow the app's design. Use the app's own dialog, or let the action happen with an undo. Found by /code-review on the workflow-tracker test app. Used in: Final Audit Check (Polish), /design-check.
 
 
+<sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › North star and feeling</sub>
+
+<a id="b08-0015"></a>
+
+**The main design rule: clean, tidy, elegant**
+
+<a id="b08-0016"></a>
+
+Every screen feels calm, sorted into clear boxes, nothing crowded.
+
+<a id="b08-0017"></a>
+
+&#91;image: Reference: a calm home page with a soft banner, thin dividers, three equal columns and one soft colour\]
+
+<a id="b08-0018"></a>
+
+What makes it work:
+
+<a id="b08-0019"></a>
+
+- A soft banner at the top, with a big icon and the page name.
+
+<a id="b08-0020"></a>
+
+- Thin divider bars separate the page into sections.
+
+<a id="b08-0021"></a>
+
+- Three equal columns: links on the left, a quote and a picture in the middle, lists on the right.
+
+<a id="b08-0022"></a>
+
+- Small spaced-out capital headings on a pale strip.
+
+<a id="b08-0023"></a>
+
+- Little pictures between sections make it feel warm, not empty.
+
+<a id="b08-0024"></a>
+
+- Bottom part: Reminders and Quick notes side by side, each with "+ Add new".
+
+<a id="b08-0025"></a>
+
+- One soft colour used everywhere, so it looks calm and elegant.
+
+<a id="b08-0026"></a>
+
+The picture gives ideas only; colours and style come from the theme.
+
+<a id="b08-0027"></a>
+
+**Brands we borrow from**
+
+<a id="b08-0028"></a>
+
+- **Apple:** see North star.
+
+<a id="b08-0029"></a>
+
+- **Toyota:** reliable, never stuck. Its five habits: see the Principles tab, "Toyota habits".
+
+<a id="b08-0030"></a>
+
+- **Dieter Rams / Braun:** as little design as possible. Useful, understandable, unobtrusive, honest, thorough to the last detail.
+
+<a id="b08-0031"></a>
+
+- **Muji:** quiet, no clutter. The content is the hero, not the frame around it.
+
+<a id="b08-0032"></a>
+
+- **Leica / premium craft:** every control feels precise; motion is smooth; nothing jitters, flickers or jumps.
+
+<a id="b08-0033"></a>
+
+- **Linear / Things 3:** speed is a feature. Instant response, keyboard and pen shortcuts, no spinners for local actions.
+
+<a id="b08-0034"></a>
+
+- **Stripe docs / Notion onboarding:** plain words. Every setting says what it does in one line, with a preview where it helps.
+
+<a id="b08-0035"></a>
+
+- **Samsung One UI and Apple:** the calm, even finish.
+
+
 <sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › The Sketchbook way</sub>
-
-<a id="b08-0163"></a>
-
-#### The Sketchbook way
-
-<a id="b08-0164"></a>
-
-**The eight Sketchbook rules**
-
-<a id="b08-0165"></a>
-
-1. **Picture first, words label.** The drawing carries the idea; words only name things.
-
-<a id="b08-0166"></a>
-
-2. **Clean bones, hand-made skin.** Strict spacing and alignment; loose pen, letters and paint. Pages look hand-made but are never cluttered: even spacing, clear blocks, balance.
-
-<a id="b08-0167"></a>
-
-3. **One big idea per block.** Size shows importance: one big idea, smaller related things around it.
-
-<a id="b08-0168"></a>
-
-4. **Every page is a path.** Numbers, arrows or a road guide the eye, so a page reads like a journey or a story: a road, a process, a storyboard.
-
-<a id="b08-0169"></a>
-
-5. **Colour means something, the same everywhere.** Uniform in every theme: area colours, tab order, where things sit on each page kind, icon meanings, a heading with a bar under it.
-
-<a id="b08-0170"></a>
-
-6. **Dashboards are clean maps, not drawings.** They read at a glance: percentages, cards, small charts, a heading with a bar under it. The hand-made style does not suit them; paint only as small accents.
-
-   &#91;image: Reference: coloured number boxes with an icon, a big number and the change\]
-
-   Picture: coloured number boxes with an icon, a big number and the change.
-
-   &#91;image: Reference: a full analytics page built from calm modular blocks\]
-
-   Picture: a full analytics page built from calm modular blocks: lots of information, nothing messy.
-
-<a id="b08-0171"></a>
-
-7. **One drawing kit everywhere.** Boxes, dividers, numbers, bullets, task and idea icons, boxes joined by arrows, clouds and shapes that group ideas. Every theme draws the same set in its own way.
-
-<a id="b08-0172"></a>
-
-8. **Clouds yes; glow, neon and gloss only where the theme fits.**
-   - Clouds are allowed: cloud shapes that group ideas, and hand-drawn decorative clouds in small doses.
-   - Sketchbook theme (warm paper and ink): no gloss, no neon. No glow either.
-   - Galaxy graph and night visuals: glow fits ("bigger waves of light, more like a nebula"). Neon stays out, even there.
-   - No generic "AI gloss" look anywhere.
 
 <a id="b08-0173"></a>
 
@@ -277,77 +305,6 @@ Keep the theme; raise the art. For illustrations (banners, summary road, mind ma
 <a id="b08-0205"></a>
 
 Pictures are decoration at the edges (banners, empty states, covers); reading and data areas stay calm.
-
-
-<sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › Not AI-made</sub>
-
-<a id="b08-0206"></a>
-
-#### Not AI-made
-
-<a id="b08-0207"></a>
-
-**What to avoid**
-
-<a id="b08-0208"></a>
-
-- Inter or Roboto everywhere.
-
-<a id="b08-0209"></a>
-
-- Purple-on-white gradients.
-
-<a id="b08-0210"></a>
-
-- Glow and neon, except where the theme fits (see Sketchbook rule 8).
-
-<a id="b08-0211"></a>
-
-- Glassy gloss on content.
-
-<a id="b08-0212"></a>
-
-- Three identical feature cards.
-
-<a id="b08-0213"></a>
-
-- Cookie-cutter layouts.
-
-<a id="b08-0214"></a>
-
-- Flat empty backgrounds.
-
-<a id="b08-0215"></a>
-
-- Placeholder text.
-
-<a id="b08-0216"></a>
-
-**Instead**
-
-<a id="b08-0217"></a>
-
-- Commit to one look.
-
-<a id="b08-0218"></a>
-
-- Strong size and weight contrast.
-
-<a id="b08-0219"></a>
-
-- Real content.
-
-<a id="b08-0220"></a>
-
-- Many kinds of element, few of each.
-
-<a id="b08-0221"></a>
-
-- "Fewer things at once, more useful."
-
-<a id="b08-0222"></a>
-
-- Depth one tap away.
 
 
 <sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › Inspiration and references</sub>
@@ -586,21 +543,9 @@ The whole UI: layouts, components, wireframes and mock-ups.
 
 #### The frame
 
-<a id="b10-0017"></a>
-
-&#91;image: Reference: top bar controls, Back and Forward or Undo and Redo\]
-
-<a id="b10-0018"></a>
-
-Top bar controls. Decided: A, Undo and Redo at the top left, no Back and Forward. Later replaced by Undo and Redo per device (above).
-
 <a id="b10-0024"></a>
 
 &#91;image: Reference: side list width 288 or 264\]
-
-<a id="b10-0025"></a>
-
-Side list width. Decided: A, 288 ("a bit bigger, easier to tap").
 
 <a id="b10-0026"></a>
 
@@ -693,14 +638,6 @@ Side bar, areas.
 
 <sub>From V3: Design › 3. App screens › The frame › Bars</sub>
 
-<a id="b10-0077"></a>
-
-&#91;image: Reference: tool bar height 64 or 52\]
-
-<a id="b10-0078"></a>
-
-Tool bar height. Decided: A, 64.
-
 <a id="b10-0084"></a>
 
 &#91;image: Feature picture: Tool bar you can edit\]
@@ -748,10 +685,6 @@ Step 3, the bar folds by itself.
 <a id="b10-0112"></a>
 
 &#91;image: Picture: which bottom corner holds the circle, right or left\]
-
-<a id="b10-0113"></a>
-
-Circle corner. Decided: A, the right corner (the right thumb reaches it; most iPhone apps put a round button there).
 
 <a id="b10-0125"></a>
 
@@ -856,14 +789,6 @@ The bar for a mixed selection. GoodNotes has a pin on its bar and no Edit button
 
 <sub>From V3: Design › 3. App screens › The frame › More, sheets, dialogs and menus</sub>
 
-<a id="b10-0200"></a>
-
-&#91;image: Reference: More first and dots last, or one control\]
-
-<a id="b10-0201"></a>
-
-More and the three dots. Decided: B plus an arrow, one control, last ("cleaner like this").
-
 <a id="b10-0207"></a>
 
 &#91;image: Reference: where the check and cross sit on sheets\]
@@ -911,17 +836,6 @@ The "Where this comes from" pop-up: loved.
 <a id="b10-0230"></a>
 
 Study columns and the Columns switches: loved.
-
-
-<sub>From V3: Design › 3. App screens › The frame › Toasts and messages</sub>
-
-<a id="b10-0243"></a>
-
-&#91;image: Reference: toast as a pill at the bottom centre or a box at the bottom right\]
-
-<a id="b10-0244"></a>
-
-Toasts. Decided: a pill, but at the bottom right on every device, with ✕ and Undo.
 
 
 <sub>From V3: Design › 3. App screens › The frame › Sizes</sub>
@@ -1970,6 +1884,385 @@ No repeated "in one picture" title. Four equal boxes good; the bigger box with a
 Approved journey path, Day and Night: smooth inked road with gold dashes, gold done stops, two colours per stop, crisp marker notes, centred heading, large centred icons, no text over the drawing.
 
 
+<sub>From V3: Design › 4. Visuals › How the AI picks a diagram › Reference pictures, all in one place</sub>
+
+<a id="b11-0197"></a>
+
+#### Reference pictures, all in one place
+
+<a id="b11-0198"></a>
+
+Every picture here is taste to learn from, never something to copy into the app.
+
+<a id="b11-0199"></a>
+
+**Mood pictures I chose, taste only, never to copy into the app:** purple-gold knowledge graph art; moonlit blue cliffs; blue-flower samurai (night blue); sunset mountains with a motorbike (teal sky, peach and orange); a "Daily mindmap" with curved coloured lines and words; an illustrated Japan map poster (aged paper, muted red, small drawings, labels); a hand-drawn mind map on lined paper (outlined boxes, arrows, bulb, gears); a pastel concept map; a Hokusai-style wave (indigo, cream, ochre).
+
+<a id="b11-0200"></a>
+
+&#91;image: Reference 21: purple-gold knowledge graph art\]
+
+<a id="b11-0201"></a>
+
+Picture 21: Purple-gold knowledge graph art.
+
+<a id="b11-0202"></a>
+
+&#91;image: Reference 22: moonlit blue cliffs (night)\]
+
+<a id="b11-0203"></a>
+
+Picture 22: Moonlit blue cliffs (night).
+
+<a id="b11-0204"></a>
+
+&#91;image: Reference 23: blue-flower samurai (night blue)\]
+
+<a id="b11-0205"></a>
+
+Picture 23: Blue-flower samurai (night blue).
+
+<a id="b11-0206"></a>
+
+&#91;image: Reference 24: sunset mountains and a motorbike (teal sky, peach and orange)\]
+
+<a id="b11-0207"></a>
+
+Picture 24: Sunset mountains and a motorbike (teal sky, peach and orange).
+
+<a id="b11-0208"></a>
+
+&#91;image: Reference 25: "Daily mindmap": curved coloured lines with words, a teal box on cream\]
+
+<a id="b11-0209"></a>
+
+Picture 25: "Daily mindmap": curved coloured lines with words, a teal box on cream.
+
+<a id="b11-0210"></a>
+
+&#91;image: Reference 26: illustrated Japan map poster: aged paper, muted red, small drawings, labels\]
+
+<a id="b11-0211"></a>
+
+Picture 26: Illustrated Japan map poster: aged paper, muted red, small drawings, labels.
+
+<a id="b11-0212"></a>
+
+&#91;image: Reference 27: hand-drawn mind map on lined paper: outlined boxes, arrows, bulb, gears\]
+
+<a id="b11-0213"></a>
+
+Picture 27: Hand-drawn mind map on lined paper: outlined boxes, arrows, bulb, gears.
+
+<a id="b11-0214"></a>
+
+&#91;image: Reference 28: pastel concept map\]
+
+<a id="b11-0215"></a>
+
+Picture 28: Pastel concept map.
+
+<a id="b11-0216"></a>
+
+&#91;image: Reference 29: Hokusai-style wave: indigo, cream, ochre\]
+
+<a id="b11-0217"></a>
+
+Picture 29: Hokusai-style wave: indigo, cream, ochre.
+
+<a id="b11-0218"></a>
+
+&#91;image: Reference 30: Student Notebook (Vanilla) theme\]
+
+<a id="b11-0219"></a>
+
+Picture 30: Student Notebook (Vanilla): "So clean and tidy and so beautiful and elegant." Used for how to categorise things.
+
+<a id="b11-0220"></a>
+
+**Art factor pictures**
+
+<a id="b11-0221"></a>
+
+&#91;image: Reference 31: woodblock print, Liberty and Fuji with cherry blossom\]
+
+<a id="b11-0222"></a>
+
+Picture 31: Woodblock print, Liberty and Fuji with cherry blossom: "pretty refined, I like the edges here" (clean framed edges, ink outlines, flat layered colour).
+
+<a id="b11-0223"></a>
+
+&#91;image: Reference 32: sunrise rice terraces\]
+
+<a id="b11-0224"></a>
+
+Picture 32: Sunrise rice terraces.
+
+<a id="b11-0225"></a>
+
+&#91;image: Reference 33: sunset sea blend\]
+
+<a id="b11-0226"></a>
+
+Picture 33: Sunset sea blend: areas flowing softly into each other.
+
+<a id="b11-0227"></a>
+
+&#91;image: Reference 34: art nouveau clouds and temple\]
+
+<a id="b11-0228"></a>
+
+Picture 34: Art nouveau clouds and temple: ornamental curling clouds.
+
+<a id="b11-0229"></a>
+
+**Galaxy graph pictures (my own references)**
+
+<a id="b11-0230"></a>
+
+&#91;image: Reference 35: dense graph of thousands of crisp tiny points and hair-thin links\]
+
+<a id="b11-0231"></a>
+
+Picture 35: Dense graph of thousands of crisp tiny points and hair-thin links.
+
+<a id="b11-0232"></a>
+
+&#91;image: Reference 36: Orion nebula\]
+
+<a id="b11-0233"></a>
+
+Picture 36: Orion nebula: vivid, sharp stars on a rich cloud.
+
+<a id="b11-0234"></a>
+
+&#91;image: Reference 37: small galaxies linked by thin crisp orbit lines with nebula filaments\]
+
+<a id="b11-0235"></a>
+
+Picture 37: Small galaxies linked by thin crisp orbit lines with nebula filaments.
+
+<a id="b11-0236"></a>
+
+&#91;image: Reference 38: aurora\]
+
+<a id="b11-0237"></a>
+
+Picture 38: Aurora: sharp curtains of light with a reflection.
+
+<a id="b11-0238"></a>
+
+&#91;image: Reference 39: "Waterlicht" blue light waves\]
+
+<a id="b11-0239"></a>
+
+Picture 39: "Waterlicht" blue light waves: crisp bands of light across the sky.
+
+<a id="b11-0240"></a>
+
+&#91;image: Reference 41: Milky Way colours\]
+
+<a id="b11-0241"></a>
+
+Picture 41: Milky Way colours.
+
+<a id="b11-0242"></a>
+
+&#91;image: Reference 42: Andromeda galaxy\]
+
+<a id="b11-0243"></a>
+
+Picture 42: Andromeda galaxy.
+
+<a id="b11-0244"></a>
+
+&#91;image: Reference 43: Milky Way over a tree\]
+
+<a id="b11-0245"></a>
+
+Picture 43: Milky Way over a tree.
+
+<a id="b11-0246"></a>
+
+**My gallery pictures Y1 to Y21**
+
+<a id="b11-0247"></a>
+
+Pictures I gave for the artist gallery. Notes are mine where I wrote one; where I wrote none, the line says what the picture shows.
+
+<a id="b11-0248"></a>
+
+&#91;image: Reference Y1: my own vault in dark mode\]
+
+<a id="b11-0249"></a>
+
+Y1: no note from me; it shows my own vault in dark mode, Projects side bar, phases as columns on a board, AI helper panel on the right.
+
+<a id="b11-0250"></a>
+
+&#91;image: Reference Y2: my own vault, phases as boxed lanes\]
+
+<a id="b11-0251"></a>
+
+Y2: no note from me; it shows my own vault, phases as boxed lanes of feature cards joined by lines.
+
+<a id="b11-0252"></a>
+
+&#91;image: Reference Y3: small diagram plus small box\]
+
+<a id="b11-0253"></a>
+
+Y3: small diagram plus small box; neat, clean, lots of information yet cleanly presented.
+
+<a id="b11-0254"></a>
+
+&#91;image: Reference Y4: dashboard with percentages, cards and charts at the top\]
+
+<a id="b11-0255"></a>
+
+Y4: dashboard with percentages, cards and charts at the top; readable without thinking.
+
+<a id="b11-0256"></a>
+
+&#91;image: Reference Y5: file finder like Mac or Windows folders\]
+
+<a id="b11-0257"></a>
+
+Y5: file finder like Mac or Windows folders; familiar.
+
+<a id="b11-0258"></a>
+
+&#91;image: Reference Y6: clean, balanced spacing, good-quality diagrams\]
+
+<a id="b11-0259"></a>
+
+Y6: clean, balanced spacing, good-quality diagrams.
+
+<a id="b11-0260"></a>
+
+&#91;image: Reference Y7: diagrams that look interactive and human-made\]
+
+<a id="b11-0261"></a>
+
+Y7: diagrams that look interactive and human-made; many sections, organised.
+
+<a id="b11-0262"></a>
+
+&#91;image: Reference Y8: the font and the drawn arrows\]
+
+<a id="b11-0263"></a>
+
+Y8: the font and the drawn arrows; learning from annotated screenshots.
+
+<a id="b11-0264"></a>
+
+&#91;image: Reference Y9: dense colourful sketchnote of a talk\]
+
+<a id="b11-0265"></a>
+
+Y9: no note from me; it shows a dense, colourful sketchnote of an Alan Kay talk (Melinda Walker): bold marker lettering, doodles, bright colours.
+
+<a id="b11-0266"></a>
+
+&#91;image: Reference Y10: font and objects that read like a visual story, a book vibe. Loved\]
+
+<a id="b11-0267"></a>
+
+Y10: font and objects that read like a visual story, a book vibe. Loved.
+
+<a id="b11-0268"></a>
+
+&#91;image: Reference Y11: centred story path (good for build stages), text over diagrams\]
+
+<a id="b11-0269"></a>
+
+Y11: centred story path (good for build stages), text over diagrams; overall only average.
+
+<a id="b11-0270"></a>
+
+&#91;image: Reference Y12: hand-drawn sketchnote in a spiral sketchbook\]
+
+<a id="b11-0271"></a>
+
+Y12: no note from me; it shows a hand-drawn sketchnote "Design systems at scale" in a spiral sketchbook: black ink lettering, small doodles, a touch of colour.
+
+<a id="b11-0272"></a>
+
+&#91;image: Reference Y13: KPI dashboard advert\]
+
+<a id="b11-0273"></a>
+
+Y13: no note from me; it shows a KPI dashboard advert: dark navy, glossy blue 3D icons, charts on a laptop.
+
+<a id="b11-0274"></a>
+
+&#91;image: Reference Y14: CRM dashboard\]
+
+<a id="b11-0275"></a>
+
+Y14: no note from me; it shows a CRM dashboard: white page, blue number tiles, line charts and donuts.
+
+<a id="b11-0276"></a>
+
+&#91;image: Reference Y15: graph view that is visually appealing, synced with the image, translucent. Loved\]
+
+<a id="b11-0277"></a>
+
+Y15: graph view that is visually appealing, synced with the image, translucent. Loved.
+
+<a id="b11-0278"></a>
+
+&#91;image: Reference Y16: dark dashboard with gradient cards\]
+
+<a id="b11-0279"></a>
+
+Y16: no note from me; it shows a dark dashboard with purple and pink gradient cards and an area chart.
+
+<a id="b11-0280"></a>
+
+&#91;image: Reference Y17: Obsidian Excalidraw plugin page with a sketched mind map\]
+
+<a id="b11-0281"></a>
+
+Y17: no note from me; it shows the Obsidian Excalidraw plugin page, with a hand-sketched mind map example.
+
+<a id="b11-0282"></a>
+
+&#91;image: Reference Y18: my vault notebook page in dark mode with stat tiles\]
+
+<a id="b11-0283"></a>
+
+Y18: no note from me; it shows my own vault notebook page in dark mode: stat tiles (learned, due) and a "Pages by folder" table.
+
+<a id="b11-0284"></a>
+
+&#91;image: Reference Y19: the same notebook page with more stat tiles\]
+
+<a id="b11-0285"></a>
+
+Y19: no note from me; it shows the same notebook page with more stat tiles (pages, review cards, due, learned).
+
+<a id="b11-0286"></a>
+
+&#91;image: Reference Y20: few words, deep meaning through diagrams and flowcharts, sections forming a dashboard\]
+
+<a id="b11-0287"></a>
+
+Y20: few words, deep meaning through diagrams and flowcharts, sections forming a dashboard. "Awesome".
+
+<a id="b11-0288"></a>
+
+&#91;image: Reference Y21: Brandy Agerbeck's site, watercolour paint dots\]
+
+<a id="b11-0289"></a>
+
+Y21: Brandy Agerbeck's site: the watercolour paint dots. "Look so realistic, but different and unique and pretty".
+
+<a id="b11-0290"></a>
+
+**Where pictures live:** every picture sits right beside the rule it belongs to, even when that means showing it twice. The thousands of other original pictures (redrawn screens, mock-ups, proof screenshots, galaxy versions, palettes, banners, app test shots) are listed with their folders in Version 1's picture index, for when an original is needed.
+
+
 <sub>From V3: Design › 5. Versions and approved mock-ups</sub>
 
 <a id="b12-0001"></a>
@@ -2670,7 +2963,90 @@ What this means for the look: white or warm paper, black ink hand lettering, air
 10. **Audible:** the sleep timer and the mini player earn their place; make them reachable everywhere.
 
 
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › The Sketchbook look</sub>
+
+<a id="b15-0282"></a>
+
+Final values live in the palette and token files; copy those, never retype colours.
+
+<a id="b15-0283"></a>
+
+| Decision | Value |
+| --- | --- |
+| Devices and time | iPad and PC; mostly at night |
+| Spacing | airy |
+| Corners | rounded |
+| Colour strength | by importance: soft for ordinary things, bold for the most important |
+| Headings | clean; handwriting only for small accents ("some") |
+| Boxes | hand-made paint boxes; keep the hand-drawn outline shape; not yellowish or bluish fills |
+| Paper | light paper by day, dark warm matte paper at night; no glass |
+| Bars | solid paper |
+| Overall style | sketchbook calm, drawn like a real artist or doodle artist |
+| Mix, colour amount | medium |
+
+<a id="b15-0284"></a>
+
+**Lines, paint and paper**
+
+<a id="b15-0285"></a>
+
+- Lines: ink (slightly wobbly) and clean only. No pencil line.
+
+<a id="b15-0286"></a>
+
+- Paint: watercolour with few white specks; paint always covers the whole word or shape, never a thin line or a small dot behind it. Pencil colour may cover a whole note like a sticky note.
+
+<a id="b15-0287"></a>
+
+- Paper: sketchbook cream; pencil paper is textured with fine grain.
+
+<a id="b15-0289"></a>
+
+| Part | Chosen or liked |
+| --- | --- |
+| Title | icon on a big paint dot beside the title (loved); full paint behind the title; no thin one-line highlight |
+| Boxes | ink box, pencil box (loved), colour outline (dashboards), container with a tab, pencil sticky note |
+| Icons | Lucide, one meaning each; on a watercolour dot, pencil dot, or clean outline tile (dashboards); big drawn icon with paint; no pen or hand in pictures |
+| Dividers, numbers | paint kit and pencil kit |
+| Tags | handwritten; the database uses clear labels: icon + "Study page", coloured dot + "Active" |
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens</sub>
+
+<a id="b15-0393"></a>
+
+The whole UI: layouts, components, wireframes and mock-ups.
+
+
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › The frame</sub>
+
+<a id="b15-0415"></a>
+
+&#91;image: Reference: side list width 288 or 264\]
+
+<a id="b15-0417"></a>
+
+**The side bar look, learned from Cupertino**
+
+<a id="b15-0418"></a>
+
+- Top-level folders are bold headers with a chevron; children are lighter and indented.
+
+<a id="b15-0419"></a>
+
+- No file icons on note rows. Type icons only on things that are not notes, such as a .base table or a .canvas board.
+
+<a id="b15-0420"></a>
+
+- Almost no colour (Cupertino tints the frame by only 2 %).
+
+<a id="b15-0421"></a>
+
+- Archive rows are quiet.
+
+<a id="b15-0422"></a>
+
+- Page tabs are a floating pill, centred.
 
 <a id="b15-0423"></a>
 
@@ -2700,8 +3076,120 @@ B, Grouped cards: take its groups and the Today and Due now tiles ("loved here")
 
 C, Paper index: take the hand-drawn ink outline on the open item, and the bigger area text and images. The night iPad version is liked.
 
+<a id="b15-0430"></a>
+
+**The final side bar (loved)**
+
+<a id="b15-0431"></a>
+
+&#91;image: Screen: Side bar, final\]
+
+<a id="b15-0433"></a>
+
+&#91;image: Screen: Side bar, groups at the bottom and gear menu\]
+
+<a id="b15-0434"></a>
+
+Groups at the bottom and the gear menu: loved.
+
+<a id="b15-0435"></a>
+
+&#91;image: Screen: Side bar, Projects open\]
+
+<a id="b15-0437"></a>
+
+&#91;image: Screen: Side bar, areas\]
+
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Bars</sub>
+
+<a id="b15-0475"></a>
+
+&#91;image: Feature picture: Tool bar you can edit\]
+
+<a id="b15-0494"></a>
+
+&#91;image: Picture: the fold in three steps, folded, bar open, folded again\]
+
+<a id="b15-0495"></a>
+
+The whole flow: folded, tap the circle, bar open; scroll, tap the page or », folded again.
+
+<a id="b15-0496"></a>
+
+&#91;image: Picture: step 1, folded, the circle in the bottom right corner, Day and Night\]
+
+<a id="b15-0497"></a>
+
+Step 1, folded: the start state, Day and Night.
+
+<a id="b15-0498"></a>
+
+&#91;image: Picture: step 2, tap the circle and the two-row bar opens\]
+
+<a id="b15-0500"></a>
+
+&#91;image: Picture: step 3, scroll or tap the page and the bar folds\]
+
+<a id="b15-0501"></a>
+
+Step 3, the bar folds by itself.
+
+<a id="b15-0502"></a>
+
+&#91;image: Picture: which bottom corner holds the circle, right or left\]
+
+<a id="b15-0515"></a>
+
+&#91;image: Close-up: the six-dot grip and the pin at the top of the Action bar\]
+
+<a id="b15-0516"></a>
+
+Close-up: the six-dot grip (drag) and the pin (keeps the bar in one place).
+
+<a id="b15-0517"></a>
+
+&#91;image: Close-up: Undo, ⋯ and the » fold arrow on the bar\]
+
+<a id="b15-0518"></a>
+
+Close-up: » (callout 6, drawn here as a double up-arrow) folds the bar into a circle.
+
+<a id="b15-0519"></a>
+
+&#91;image: Close-up: the bar folded into a small circle\]
+
+<a id="b15-0520"></a>
+
+Close-up: the folded circle; a tap opens the bar again, and holding it moves it.
+
+<a id="b15-0535"></a>
+
+&#91;image: Screenshot: the four dock zones while dragging the bar\]
+
+<a id="b15-0536"></a>
+
+The four dock zones inside the page column, shown while dragging.
+
+<a id="b15-0537"></a>
+
+&#91;image: Screenshot: bar docked on the right, upright, with the grip and the pin\]
+
+<a id="b15-0538"></a>
+
+Docked on the right: the bar stands upright in the gap beside the page, with the six-dot grip and the pin at the top.
+
+<a id="b15-0539"></a>
+
+&#91;image: Screenshot: bar docked at the bottom\]
+
+<a id="b15-0541"></a>
+
+&#91;image: Screenshot: pinned bar with nothing selected\]
+
+<a id="b15-0542"></a>
+
+Pinned, with nothing selected (older look with ⋯ and ✕; now the pinned bar stays open, and » folds it into a circle).
 
 <a id="b15-0569"></a>
 
@@ -2738,6 +3226,165 @@ Lasso selection of text and the bar that follows it.
 <a id="b15-0577"></a>
 
 The bar for a mixed selection. GoodNotes has a pin on its bar and no Edit button; ours has both.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › More, sheets, dialogs and menus</sub>
+
+<a id="b15-0595"></a>
+
+&#91;image: Reference: where the check and cross sit on sheets\]
+
+<a id="b15-0596"></a>
+
+Check and cross on sheets. Decided: A, ✕ top left, ✓ top right.
+
+<a id="b15-0597"></a>
+
+&#91;image: Reference: More sheet width 440 or 376\]
+
+<a id="b15-0598"></a>
+
+Sheet width. Decided: B, 376 ("the smaller the better here").
+
+<a id="b15-0599"></a>
+
+&#91;image: Screen: Home, + View sheet\]
+
+<a id="b15-0600"></a>
+
+The "+ View" sheet: loved.
+
+<a id="b15-0601"></a>
+
+&#91;image: Screen: Calendar, add session sheet\]
+
+<a id="b15-0602"></a>
+
+The "+ Add session" sheet: loved.
+
+<a id="b15-0615"></a>
+
+&#91;image: Screen: Home, where this comes from pop-up\]
+
+<a id="b15-0616"></a>
+
+The "Where this comes from" pop-up: loved.
+
+<a id="b15-0617"></a>
+
+&#91;image: Screen: Database, columns pop-over\]
+
+<a id="b15-0618"></a>
+
+Study columns and the Columns switches: loved.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Sizes</sub>
+
+<a id="b15-0643"></a>
+
+&#91;embedded content: Layers · a menu inside a dialog\]
+
+<a id="b15-0644"></a>
+
+Layers: a menu opened inside a dialog sits on top, so every choice can be seen.
+
+<a id="b15-0645"></a>
+
+&#91;image: Screen: Home, where this comes from pop-up\]
+
+<a id="b15-0646"></a>
+
+Layers: the "Where this comes from" pop-up sits above the page, and the page behind it stays still.
+
+<a id="b15-0647"></a>
+
+&#91;image: Screen: Database, columns pop-over\]
+
+<a id="b15-0648"></a>
+
+Layers: the Columns pop-over sits above the table it changes.
+
+<a id="b15-0649"></a>
+
+&#91;image: Reference: side list width 288 or 264\]
+
+<a id="b15-0650"></a>
+
+Side bar width: 288 ("a bit bigger, easier to tap").
+
+<a id="b15-0653"></a>
+
+&#91;image: Reference: More sheet width 440 or 376\]
+
+<a id="b15-0654"></a>
+
+Sheet width: 376 ("the smaller the better here").
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Customising: one pattern everywhere</sub>
+
+<a id="b15-0659"></a>
+
+&#91;image: Reference: GoodNotes style presets\]
+
+<a id="b15-0660"></a>
+
+GoodNotes style presets: the calm Beginner model.
+
+<a id="b15-0661"></a>
+
+&#91;image: Reference: GoodNotes advanced style options\]
+
+<a id="b15-0662"></a>
+
+GoodNotes advanced style: everything one tap deeper.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Devices and Obsidian</sub>
+
+<a id="b15-0675"></a>
+
+&#91;image: Picture: the fold in three steps, folded, bar open, folded again\]
+
+<a id="b15-0676"></a>
+
+iPhone in Obsidian: our bar folds and opens; dashed grey marks Obsidian's own parts, which stay as they are.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Tools and menus</sub>
+
+<a id="b15-0695"></a>
+
+**Patterns taken from inspiration apps** (the tool bar patterns are under Bars)
+
+<a id="b15-0696"></a>
+
+- **Ink:** separate scale and rotate handles (not combined); hold at the end of a stroke to snap to a perfect shape; layers with eye, lock and rename, shown as a small stack icon with a count; the eraser shows a circle at the chosen size.
+
+<a id="b15-0697"></a>
+
+- **Spaces and search:** fixed tabs with one search always at the top; names get two lines, not an ellipsis; always show a breadcrumb; search results grouped by space with a snippet; a "Linked from" list.
+
+<a id="b15-0698"></a>
+
+- **Library and reader:** a cover gallery with a progress bar and a "Continue" button; one "Aa" sheet (Font, Layout, Themes, More) inside the reader only; Page Flip (peek ahead with a slider and "back to where I was"); time left in chapter and book; a highlight pop-up with colours first, then Note, Copy, Look up, Pin; "Original page / Reflowed" switch for PDFs.
+
+<a id="b15-0699"></a>
+
+- **Review:** a deck is a saved filter; every deck card shows three small numbers (New, Learning, Due); one plain "Pause" instead of suspend and bury; four answer buttons with the next interval printed on each; a "N cards match" preview; a "Review 10 now" button; streaks without nagging notifications.
+
+<a id="b15-0700"></a>
+
+- **Home:** an optional morning "plan the day" and evening "shut down", one screen each; Top 3 as big tickable lines with "2 of 3"; quick add with plain-word dates; a manual drag-in Eisenhower matrix; a running-timer chip visible everywhere; habits as a 7-day strip, no heavy chart; overdue carried over calmly with "Plan again", never a red shame list; one scroll, big cards, empty sections hidden.
+
+<a id="b15-0701"></a>
+
+- **Read aloud:** a mini player pill (title, play/pause, stop) above the tab bar in every space; speed chips; a sleep timer (minutes or end of chapter); "Read from here"; the sentence being read is highlighted.
+
+<a id="b15-0702"></a>
+
+- **Views:** a small segmented view switcher, remembered per tab; "Duplicate view" and "Reset to default"; start with 3 starter templates, the rest behind "More".
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Screen feedback</sub>
@@ -2785,30 +3432,6 @@ My verdict on the first screens: "more than what I could expect".
 
 #### My words by area
 
-<a id="b15-0713"></a>
-
-- **Summary:** "a visual diagram, a flow chart with text blocks, different colours, different sizes of text by importance"; "too many words are noise". Reference: the GoodNotes "Bacterial cell" page.
-
-<a id="b15-0714"></a>
-
-- **Mind map:** "see in a glimpse and get a complete idea"; zoom, drag, the whole diagram available; "too many restrictions" disliked.
-
-<a id="b15-0715"></a>
-
-- **Notes:** "more of a text document" with coloured boxes and diagrams between parts; sources at the end.
-
-<a id="b15-0716"></a>
-
-- **Database:** the front page works like a Notion database; pages and sub-pages like heading 1, 2, 3; not a dense table.
-
-<a id="b15-0717"></a>
-
-- **Dashboard:** "the main view of everything, opens first"; Home "purpose-first: fewer things at once, more useful"; the Home templates mock-up was loved.
-
-<a id="b15-0718"></a>
-
-- **Review:** readable on the phone on the way to the office.
-
 <a id="b15-0719"></a>
 
 - **Paper look:** "B Calm edge".
@@ -2819,6 +3442,25 @@ My verdict on the first screens: "more than what I could expect".
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Screen looks and patterns</sub>
+
+<a id="b15-0739"></a>
+
+| Screen | Look |
+| --- | --- |
+| Notes | hand-made: numbered ink or pencil boxes, paint behind headings, Do / Avoid, quote, big idea in the middle |
+| Summary | hand-made: watercolour road with painted steps, 4 equal boxes under it, storyboard frames, journey road |
+| Database | clean table with progress; rows grouped by status with counts; coloured labels; photo thumbnails; view tabs; hours worked and lateness |
+| Page dashboard | clean: number cards, how-well-I-know-it bars, next step, linked pages |
+| Home | clean map plus number cards, a painted banner, a galaxy graph at the bottom; not a Power BI tile grid; cards can be arranged |
+| Side bar | Quiet list as the base ("the best one"), a hand-drawn ink outline on the open item, bigger area text and images, groups, Today and Due now tiles; night iPad version liked |
+| Pomodoro | own page: timer ring, progress grid in theme colours, stats; Home card behind a switch; no tree, no score |
+| Projects | summary at the top, cards with cover photos, one-line description, progress; board later |
+| Calendar | Day / Week / Month / Year views; Week planner is the Week view; Day view not cluttered |
+| Canvas | one per project, Miro-style, 4 ready frames |
+
+<a id="b15-0743"></a>
+
+- No picture, no build: every new screen part is drawn and approved before it is built.
 
 <a id="b15-0744"></a>
 
@@ -2871,14 +3513,6 @@ Pomodoro stats: 4 boxes in a row (total focus time, sessions, average session, s
 <a id="b15-0756"></a>
 
 Projects summary: 4 boxes with an icon, a big number and a label; 3 small charts under them.
-
-<a id="b15-0757"></a>
-
-&#91;image: Reference: project cards with cover photos\]
-
-<a id="b15-0758"></a>
-
-Project cards: cover photos make the page feel alive; clear order on each card (name, dates and category, progress, tasks left, days to deadline).
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Screen pictures</sub>
@@ -3385,36 +4019,12 @@ Projects open: loved.
 
 #### 4. Visuals
 
-<a id="b15-0971"></a>
-
-How the AI picks a diagram, the seven diagram types, and how each kind of visual looks.
-
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 4. Visuals › How the AI picks a diagram</sub>
 
 <a id="b15-0972"></a>
 
 #### How the AI picks a diagram
-
-<a id="b15-0973"></a>
-
-The AI follows these steps in order, top to bottom, every time it makes a diagram:
-
-<a id="b15-0974"></a>
-
-1. **Pick the main purpose.** Ask what the reader needs to understand most. Purposes: process (steps in order), structure (how parts fit), ideas (mind maps, brainstorming), connections (what links to what), data (charts), comparison (side-by-side choices).
-
-<a id="b15-0975"></a>
-
-2. **Tie? Make two diagrams.** If two purposes are equally strong, draw two small diagrams instead of one crowded one.
-
-<a id="b15-0976"></a>
-
-3. **Choose the skills.** There will be several diagram skills. Use whichever fit the purpose, mixing them if needed.
-
-<a id="b15-0977"></a>
-
-4. **Too big? Zoom in.** If one step holds too much, draw a small diagram of it beside the main one, of any type and with whichever skill fits, linked to that step by an arrow. Example: a process loop where one step opens into its own flowchart.
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 4. Visuals › The seven diagram types</sub>
@@ -3423,29 +4033,6 @@ The AI follows these steps in order, top to bottom, every time it makes a diagra
 
 #### The seven diagram types
 
-<a id="b15-0979"></a>
-
-Three groups, each answering one question. The AI asks which question the reader has, then picks from that group.
-
-<a id="b15-0980"></a>
-
-1. **How does it work?**
-   - **Flowchart:** steps, loops and decisions.
-   - **Timeline:** what happens when (plans, Gantt, week planner, focus grid).
-
-<a id="b15-0981"></a>
-
-2. **How does it fit?**
-   - **Mind map:** ideas that branch and link (topics, notes, Obsidian-style connections).
-   - **Board:** items you move around (brainstorming, Kanban, Miro-style planning).
-
-<a id="b15-0982"></a>
-
-3. **What does it look like?**
-   - **Image:** design references with notes right beside each picture.
-   - **UI mockup:** an app screen before it is built, from rough wireframe to polished mockup.
-   - **HTML view:** a page to click, compare and pick (charts, comparisons, pickers that show options side by side).
-
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 4. Visuals › The seven diagram types › Reference pictures by type</sub>
 
@@ -3453,73 +4040,13 @@ Three groups, each answering one question. The AI asks which question the reader
 
 #### Reference pictures by type
 
-<a id="b15-0984"></a>
-
-Ideas only; colours and style come from the theme.
-
 <a id="b15-0985"></a>
 
 **Timeline**
 
-<a id="b15-0986"></a>
-
-&#91;image: Reference: week planner with days across, hours down and soft-coloured study blocks\]
-
-<a id="b15-0987"></a>
-
-Week planner: days across, hours down; rounded pastel blocks, each with a small tag, a title and a time; a side panel with the overall % in a donut.
-
-<a id="b15-0988"></a>
-
-&#91;image: Reference: progress grid with days across and weeks down\]
-
-<a id="b15-0989"></a>
-
-Focus grid: only the "Progress Report" grid (bottom right). Days across, weeks down; a darker square means more focus. Theme colours, not red.
-
 <a id="b15-0990"></a>
 
 **Board**
-
-<a id="b15-0991"></a>
-
-&#91;image: Reference: four framed areas on one board: flow chart, brainstorm, to-do columns, timeline\]
-
-<a id="b15-0992"></a>
-
-Miro-style board: four tools on one page, each in its own rounded box; sticky notes in colour groups; cards with a coloured edge and a status label.
-
-<a id="b15-0993"></a>
-
-&#91;image: Reference: plan grid with months across and areas down, big sticky notes and arrows\]
-
-<a id="b15-0994"></a>
-
-Plan grid: months across, areas down, each area with a title and a short question; big bright sticky notes for goals; the arrows and visual markers are awesome too; clean white board, soft colours, lots of space.
-
-<a id="b15-0995"></a>
-
-**HTML view (data and charts)**
-
-<a id="b15-0996"></a>
-
-&#91;image: Reference: donut chart with small numbers beside it\]
-
-<a id="b15-0997"></a>
-
-Donut with numbers beside it: one look shows everything; each number small and quiet, a label on top and a small change under it.
-
-<a id="b15-0998"></a>
-
-&#91;image: Reference: dashboard split into neat blocks: table, bar chart and big numbers\]
-
-<a id="b15-0999"></a>
-
-Dashboard in blocks: one block per kind of information, each with a small grey title; table rows show a % with a thin bar; a row turns light red when something is off.
-
-<a id="b15-1000"></a>
-
-**Flowchart, mind map, image and UI mockup:** the flowchart's look is in the "Style choices" table and Part 5 (Versions); mind map pictures are under the mind map headings below; image and UI mockup pictures are in Part 3 (App screens).
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 4. Visuals › Flowchart: style choices</sub>
@@ -3528,23 +4055,6 @@ Dashboard in blocks: one block per kind of information, each with a small grey t
 
 #### Flowchart: style choices
 
-<a id="b15-1002"></a>
-
-The flowchart's starting look, from the first test diagram (Part 5, Versions). Later versions change it only where Part 5 says so.
-
-<a id="b15-1003"></a>
-
-| Element | Choice |
-| --- | --- |
-| Canvas | 960 × 470, off-white background, one title line at the top |
-| Font | Helvetica / Arial; bold for step names, smaller regular text for detail |
-| Boxes | Rounded rectangles, white fill, coloured border only |
-| Numbering | Each step numbered (1–7) inside its box |
-| Arrows | Solid dark lines with arrowheads; straight on the main path |
-| Loops | Routed around the outer edge, each with a short label |
-| Colour | Blue start, purple key step, yellow decision, green end |
-| Words | About 5 words per box at most |
-
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 4. Visuals › Mind map</sub>
 
@@ -3552,85 +4062,13 @@ The flowchart's starting look, from the first test diagram (Part 5, Versions). L
 
 #### Mind map
 
-<a id="b15-1005"></a>
-
-- **Main: A, the sketchnote poster.** Topic in a centre circle, outlined drawn icons, a word next to every drawing, clean ink lines (never paint-brush lines). "I liked icons and text here, it's clean and easy to understand; also I can see small doodles or emoji, it's lovely."
-
-<a id="b15-1006"></a>
-
-- **Second theme: B, the notebook page.** "Very clear, will be used in some concepts."
-
-<a id="b15-1007"></a>
-
-- The night version is liked too.
-
-<a id="b15-1008"></a>
-
-- Liked earlier: organic branches, labelled containers, a tidy tree. Clouds are not the default, but there is no rule against them: add them whenever they make a map more interactive and appealing. Mind maps can have different themes and ready-made shapes.
-
-<a id="b15-1009"></a>
-
-- The app's mind maps come in three themes: Calm, Bold and Paper.
-
 <a id="b15-1010"></a>
 
 &#91;image: Reference: mind map A, the sketchnote poster\]
 
-<a id="b15-1011"></a>
-
-A, sketchnote poster (main): topic in a centre circle, numbered branches, drawn icons, a word next to every drawing.
-
-<a id="b15-1012"></a>
-
-&#91;image: Reference: mind map B, the notebook page\]
-
-<a id="b15-1013"></a>
-
-B, notebook page (second theme): lined paper, labelled boxes, open arrows, little lists.
-
-<a id="b15-1014"></a>
-
-&#91;image: Reference: mind map night version\]
-
-<a id="b15-1015"></a>
-
-Night version on warm dark paper (liked). The look is the reference; the colours follow the Night theme's charcoal (Part 2), not this warm brown.
-
 <a id="b15-1016"></a>
 
 **My words**
-
-<a id="b15-1017"></a>
-
-"I liked the icons, and the topic in a circle in the centre: loved it. The way the diagrams are outlined, I loved them. But they need to be more descriptive: a word should be near each. I hated the paintbrush lines on the branches. I want it more like an artist's creation." Branch colours did not work well; watercolour zones only partly. The current mind map in "Prompting well" was also really pretty: keep it as a theme.
-
-<a id="b15-1018"></a>
-
-**How a sketch mind map is drawn**
-
-<a id="b15-1019"></a>
-
-- Centre: an ellipse about 320 × 140, title size 36, a pale accent fill.
-
-<a id="b15-1020"></a>
-
-- Branches: 5 to 8, spread evenly round the centre; branch label size 24; a thick arrow (stroke 4) from the centre; one colour per branch.
-
-<a id="b15-1021"></a>
-
-- Sub-items: 2 to 4 per branch, further out, size 18, thin lines (stroke 2), the branch's colour, with air between them.
-
-<a id="b15-1022"></a>
-
-- One doodle (about 80 px) beside each branch label; key words highlighted with a translucent highlight behind the text.
-
-<a id="b15-1023"></a>
-
-- Paper follows the theme (Part 2, Colours): cream by day; the Night theme's colours at night, with light ink, as in the liked night picture above.
-
-<a id="b15-1024"></a>
-
-- What reads well: one image in the centre, short key words, branches thick at the root and thin at the tips, air between branches, at least three colours with one per branch, hierarchy by line weight and lettering size.
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 4. Visuals › Galaxy graph</sub>
@@ -3927,89 +4365,17 @@ Approved journey path, Day and Night: smooth inked road with gold dashes, gold d
 
 #### Diagram and page taste
 
-<a id="b15-1095"></a>
-
-My gallery picks, each with its picture.
-
-<a id="b15-1096"></a>
-
-- A small diagram plus a small box: neat, clean, lots of information yet cleanly presented.
-
-<a id="b15-1097"></a>
-
-&#91;image: Reference Y3: small diagram plus small box\]
-
-<a id="b15-1098"></a>
-
-- A dashboard with percentages, cards and charts at the top: readable without thinking.
-
-<a id="b15-1099"></a>
-
-&#91;image: Reference Y4: dashboard with percentages, cards and charts at the top\]
-
-<a id="b15-1100"></a>
-
-- A file finder like Mac or Windows folders: familiar.
-
 <a id="b15-1101"></a>
 
 &#91;image: Reference: file finder like Mac or Windows folders\]
-
-<a id="b15-1102"></a>
-
-- Clean, balanced spacing and good-quality diagrams.
-
-<a id="b15-1103"></a>
-
-&#91;image: Reference Y6: clean, balanced spacing, good-quality diagrams\]
-
-<a id="b15-1104"></a>
-
-- Diagrams that look interactive and human-made; many sections, organised.
 
 <a id="b15-1105"></a>
 
 &#91;image: Reference: diagrams that look interactive and human-made\]
 
-<a id="b15-1106"></a>
-
-- The font and the drawn arrows; learning from annotated screenshots.
-
 <a id="b15-1107"></a>
 
 &#91;image: Reference: the font and the drawn arrows\]
-
-<a id="b15-1108"></a>
-
-- Font and objects that read like a visual story, a book vibe: loved.
-
-<a id="b15-1109"></a>
-
-&#91;image: Reference Y10: font and objects that read like a visual story, a book vibe. Loved\]
-
-<a id="b15-1110"></a>
-
-- A centred story path (good for build stages), text over diagrams; overall only average.
-
-<a id="b15-1111"></a>
-
-&#91;image: Reference Y11: centred story path (good for build stages), text over diagrams\]
-
-<a id="b15-1112"></a>
-
-- A graph synced with the image, translucent: loved.
-
-<a id="b15-1113"></a>
-
-&#91;image: Reference Y15: graph view that is visually appealing, synced with the image, translucent. Loved\]
-
-<a id="b15-1114"></a>
-
-- Few words, deep meaning through diagrams and flowcharts, sections forming a dashboard: "awesome".
-
-<a id="b15-1115"></a>
-
-&#91;image: Reference Y20: few words, deep meaning through diagrams and flowcharts, sections forming a dashboard\]
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 4. Visuals › My visual principle</sub>
@@ -4018,82 +4384,9 @@ My gallery picks, each with its picture.
 
 #### My visual principle
 
-<a id="b15-1117"></a>
-
-**In one line:** complex things become a page where the picture does the explaining and the words only label it.
-
-<a id="b15-1118"></a>
-
-What my reference pictures share:
-
-<a id="b15-1119"></a>
-
-- Hand-made, not boxed: handwriting, hand-drawn arrows, small doodles; never a grid of grey rectangles.
-
-<a id="b15-1120"></a>
-
-- One idea in the middle, five to eight branches outward, each branch a short phrase plus a tiny picture.
-
-<a id="b15-1121"></a>
-
-- Picture before words: a bicycle, a bomb, a ballot box carry the idea; the words only label it.
-
-<a id="b15-1122"></a>
-
-- Warm paper, few colours: cream or white paper, black ink, three or four accent colours used for meaning (one per branch), highlights under key words.
-
-<a id="b15-1123"></a>
-
-- Playful but orderly: lettering size makes the hierarchy (big title, medium branch names, small details).
-
-<a id="b15-1124"></a>
-
-- Dashboards calm and data-rich: big numbers, soft tiles, lots of air.
-
-<a id="b15-1125"></a>
-
-**Look per page kind (switchable per page):**
-
-<a id="b15-1126"></a>
-
-| Page kind | Look | Notes |
-| --- | --- | --- |
-| Summary boards, mind maps | Sketch: hand-drawn lines and font, doodles, warm paper | I may draw over it on the iPad; the generated part is the skeleton |
-| Feature maps, big data sets, trackers | Clean: one colour per group, titled group frames, readable at every zoom | order over charm |
-| Study pages | the app's design system as built | unchanged |
-| Home, tracker dashboards | dashboard: big numbers, tiles, charts | numbers at a glance |
-
 <a id="b15-1127"></a>
 
 **Drawings:**
-
-<a id="b15-1128"></a>
-
-- Every generated drawing is an editable Excalidraw or Canvas file, never a flat picture.
-
-<a id="b15-1129"></a>
-
-- Free doodle and icon libraries may be used, plus a library of our own drawn in the Excalidraw style, reused everywhere for consistency.
-
-<a id="b15-1130"></a>
-
-- No AI-generated pictures that cost money.
-
-<a id="b15-1131"></a>
-
-- Each look starts with ONE sample I approve; then the rest follow.
-
-<a id="b15-1132"></a>
-
-- Hand-made feel: roughness 1 (artist) or 2 (cartoonist); font Excalifont (the free successor of Virgil), or a custom font; stroke widths 1, 2 or 4.
-
-<a id="b15-1133"></a>
-
-- Colours come from the final palette (Part 2), not older sketch colours.
-
-<a id="b15-1134"></a>
-
-- Clean look (Canvas): a column per layer, nodes stacked evenly with even gaps, one colour per group, the group label names the area; arrows only between neighbouring layers.
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 4. Visuals › Reference pictures, all in one place</sub>
@@ -4318,17 +4611,9 @@ Y1: no note from me; it shows my own vault in dark mode, Projects side bar, phas
 
 Y2: no note from me; it shows my own vault, phases as boxed lanes of feature cards joined by lines.
 
-<a id="b15-1204"></a>
-
-&#91;image: Reference Y3: small diagram plus small box\]
-
 <a id="b15-1205"></a>
 
 Y3: small diagram plus small box; neat, clean, lots of information yet cleanly presented.
-
-<a id="b15-1206"></a>
-
-&#91;image: Reference Y4: dashboard with percentages, cards and charts at the top\]
 
 <a id="b15-1207"></a>
 
@@ -4341,10 +4626,6 @@ Y4: dashboard with percentages, cards and charts at the top; readable without th
 <a id="b15-1209"></a>
 
 Y5: file finder like Mac or Windows folders; familiar.
-
-<a id="b15-1210"></a>
-
-&#91;image: Reference Y6: clean, balanced spacing, good-quality diagrams\]
 
 <a id="b15-1211"></a>
 
@@ -4374,17 +4655,9 @@ Y8: the font and the drawn arrows; learning from annotated screenshots.
 
 Y9: no note from me; it shows a dense, colourful sketchnote of an Alan Kay talk (Melinda Walker): bold marker lettering, doodles, bright colours.
 
-<a id="b15-1218"></a>
-
-&#91;image: Reference Y10: font and objects that read like a visual story, a book vibe. Loved\]
-
 <a id="b15-1219"></a>
 
 Y10: font and objects that read like a visual story, a book vibe. Loved.
-
-<a id="b15-1220"></a>
-
-&#91;image: Reference Y11: centred story path (good for build stages), text over diagrams\]
 
 <a id="b15-1221"></a>
 
@@ -4413,10 +4686,6 @@ Y13: no note from me; it shows a KPI dashboard advert: dark navy, glossy blue 3D
 <a id="b15-1227"></a>
 
 Y14: no note from me; it shows a CRM dashboard: white page, blue number tiles, line charts and donuts.
-
-<a id="b15-1228"></a>
-
-&#91;image: Reference Y15: graph view that is visually appealing, synced with the image, translucent. Loved\]
 
 <a id="b15-1229"></a>
 
@@ -4454,10 +4723,6 @@ Y18: no note from me; it shows my own vault notebook page in dark mode: stat til
 
 Y19: no note from me; it shows the same notebook page with more stat tiles (pages, review cards, due, learned).
 
-<a id="b15-1238"></a>
-
-&#91;image: Reference Y20: few words, deep meaning through diagrams and flowcharts, sections forming a dashboard\]
-
 <a id="b15-1239"></a>
 
 Y20: few words, deep meaning through diagrams and flowcharts, sections forming a dashboard. "Awesome".
@@ -4480,54 +4745,6 @@ Y21: Brandy Agerbeck's site: the watercolour paint dots. "Look so realistic, but
 <a id="b15-1243"></a>
 
 #### Design notes from my other projects
-
-<a id="b15-1244"></a>
-
-ARIA (dating coach) and the Indo-Western clothing outreach have no design decisions yet.
-
-<a id="b15-1245"></a>
-
-**Urban Nursery plant shop website (my friend's business)**
-
-<a id="b15-1246"></a>
-
-- **My picks:** Bloomscape is the reference I like most; The Sill screenshot for its quote slider. A rotating quote and review slider with dots; a Google reviews pop-up card that slides in after 2 to 3 screens of scrolling, with a close button; it should feel like a real app running on the phone.
-
-<a id="b15-1247"></a>
-
-- **Proposed, not yet confirmed by my friend:** photos lead (big, bright plant photos, little text); calm colours (forest green and cream, terracotta only for buttons); lots of space (a few products per row); soft rounded cards with light shadows and a gentle zoom on hover; mobile first (big buttons, a bottom navigation bar).
-
-<a id="b15-1248"></a>
-
-- **The first mock-up's look:** small green labels above each section, big headings with one italic green word, soft mint cards, calm cream space, Fraunces for headings and DM Sans for text.
-
-<a id="b15-1249"></a>
-
-**Notion-like app (first idea of the Learning Notes App)**
-
-<a id="b15-1250"></a>
-
-- Minimal, simple to use and professional, focused on learning. Three themes: Day, Night and a soothing yellowish tint (this later became Sepia, which I removed).
-
-<a id="b15-1251"></a>
-
-**Instagram photo editing**
-
-<a id="b15-1252"></a>
-
-- **The feel:** wholesome, colourful, genuine and classy, with quiet confidence; an "Intellectual Traveler" editorial look.
-
-<a id="b15-1253"></a>
-
-- **The grade:** warm brown base tones, cinematic colour grading, 35mm film grain, 4:5 vertical framing.
-
-<a id="b15-1254"></a>
-
-- **Framing:** show the full group or context, never an isolated crop.
-
-<a id="b15-1255"></a>
-
-- **Visual study notes from video transcripts:** emoji section markers, icon anchors, and picture placeholders that show the full screen for context.
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 5. Versions</sub>
@@ -4562,6 +4779,33 @@ One fixed piece of content is redrawn in every version, so each new diagram skil
 <a id="b15-1262"></a>
 
 - **Compare** versions side by side to judge whether a skill made the picture better and more to our liking.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 5. Versions › How we got here</sub>
+
+<a id="b15-1264"></a>
+
+1. Asked what "graph engineering" is; three meanings came up (knowledge graphs, AI agent workflows, graph databases).
+
+<a id="b15-1265"></a>
+
+2. Looked at pictures of each; my YouTube slide matched AI agent workflows.
+
+<a id="b15-1266"></a>
+
+3. Lesson from the slide: draw the steps first, so weak steps become visible and can be fixed.
+
+<a id="b15-1267"></a>
+
+4. Tried examples from our app: mind map (too complex), note to flashcard (no loop), flashcard review (had a guessing step that rarely applies).
+
+<a id="b15-1268"></a>
+
+5. Settled on making a skill in Claude Code: it has a real loop and its source is fixed, so it works as a test subject.
+
+<a id="b15-1269"></a>
+
+6. Drew it, checked it, showed me, added it here.
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 5. Versions › Working rules</sub>
@@ -4689,6 +4933,61 @@ Paste this prompt, with the next diagram skill loaded:
 - Version 2: redraw the same guide with a diagram skill I share (candidates from GitHub: skill-flowchart, diagram-design, graph-engineering). Record it the same way and compare with Version 1.
 
 
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work</sub>
+
+<a id="b15-1310"></a>
+
+How we make design decisions together: how we decide, which rule wins, the clash log, the checklist, recording, tools and cost, and research.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work › Same product, new look</sub>
+
+<a id="b15-1312"></a>
+
+- A new look changes only the style; every feature stays.
+
+<a id="b15-1313"></a>
+
+- New screens show only what the app really has or plans to have.
+
+<a id="b15-1314"></a>
+
+- No invented tabs, areas, buttons or panels. A new idea is written down as a suggestion and waits for my yes.
+
+<a id="b15-1315"></a>
+
+- Before drawing a screen, take a picture of the real one and keep every part in the same spot.
+
+<a id="b15-1316"></a>
+
+- Inside that, the designer can still make it look nicer, and can show a better idea next to the faithful version, marked "new idea".
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work › How design briefs are shown to me</sub>
+
+<a id="b15-1323"></a>
+
+- A design brief puts each picture right next to my note about it, grouped by screen, never "see Image 1"; a markdown-only brief was "too complicated".
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work › Adding new work to the doc</sub>
+
+<a id="b15-1325"></a>
+
+- Explain first, show the picture, then add it to the doc only after I confirm.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work › How design work is done</sub>
+
+<a id="b15-1361"></a>
+
+- Show only what changed, each with a fresh comment box.
+
+<a id="b15-1362"></a>
+
+- Pages for me are Artifacts, so I can comment on them.
+
+
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work › Making and checking pictures</sub>
 
 <a id="b15-1369"></a>
@@ -4723,6 +5022,10 @@ Paste this prompt, with the next diagram skill loaded:
 
 - "New idea" proposals: a yellow label next to the faithful version, at most 3 per round.
 
+<a id="b15-1377"></a>
+
+- Self-review before showing (Nielsen's ten, short): visible status; real-world words; undo and escape; consistency with the system; error prevention; recognition over recall; shortcuts for experts; minimal design; clear errors; help where needed. Plus: does it match the approved picture and the rules?
+
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work › Tools and cost</sub>
 
@@ -4737,17 +5040,3 @@ Paste this prompt, with the next diagram skill loaded:
 <a id="b15-1385"></a>
 
 - Figma writing needs a paid seat: ask me before any account or money.
-
-
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › App behaviour notes</sub>
-
-<a id="b15-1570"></a>
-
-- **How the drawings are built (all free; nothing calls a paid service):**
-  - Sketch look: a drawing is a Markdown file (Name.excalidraw.md) holding the scene as JSON; the Obsidian Excalidraw plugin opens and re-saves it. Two ways to make one: a Node script that writes the file (default; best for batches, Obsidian need not be open), or ExcalidrawAutomate scripts run inside Obsidian (for drawings edited in place). A custom font is set in the plugin. Verify the saved file format once with a hand-saved sample before generating in bulk; write minimal elements and let the plugin tidy them.
-  - Mind map structure references: Excalidraw's mind-map guide (spider and tree maps), the Excalidraw Mindmap plugin (colour per branch, collapsible), sketchnote guides (borders, doodles, dividers).
-  - Doodle sources: Excalidraw libraries (MIT): storytelling figures, stick figures, speech bubbles, post-its, software architecture, technology logos, lo-fi wireframing kit; a script can copy a library item into any drawing, keeping its group so it moves as one. SVG sets: Doodle Icons by Khushmeen (400+, CC0), Open Doodles by Pablo Stanley (people, CC0), Smashing's 100 doodle icons (credit requested). Keep our own doodle library and reuse it everywhere.
-  - Clean look: Obsidian Canvas (JSON Canvas): text, file, link and group nodes; preset or hex colours; labelled groups; edges with sides, arrows and labels. Build the JSON properly, never by gluing strings, and check every edge points to a real node. Limits: no per-node fonts or shapes; slows above a few hundred nodes. For big sets, use a Bases table or cards view instead.
-  - Dashboards in Obsidian: Dataview JS tiles in a grid, small inline SVG sparklines, bars and donuts, or a Charts plugin; give your own output a class so the styles reach it.
-  - Study bases: each study page carries cover, subject, status, due and progress; a Bases cards view shows covers grouped by subject; a table view tracks with summaries. Covers are made locally, never from a paid image service.
-  - Risks to remember: file formats can drift between plugin versions; text widths are estimates, so boxes may need padding; the first approved sample becomes the reference, since no ready warm-paper sketch gallery exists.

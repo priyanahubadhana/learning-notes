@@ -40,7 +40,7 @@
 
 <sub>Note from ticket T8.</sub>
 
-## Our workflow, word for word (V3) · 333 blocks
+## Our workflow, word for word (V3) · 343 blocks
 
 
 <sub>From V3: Principles › Design</sub>
@@ -136,6 +136,42 @@ The original Design Rulebook, kept as a record only, is the sub-tab under this o
 - First draft of area colours (partly superseded by the final palette): Personal red #e2574c, Knowledge blue #3fa9e0, Projects purple #8a5cc9, Archive yellow #f2b632, Done green #7fb342, Due orange #f08a3c. Ink #1d1b18, paper #fbf8f1, muted #6d665b.
 
 
+<sub>From V3: Design › 2. Theme › The Sketchbook look › Spacing, corners and layers</sub>
+
+<a id="b09-0082"></a>
+
+Radii. Decided: mixed; menus take B ("this one looks better"), everything else A (cards 20, inputs 8, sheets 24).
+
+
+<sub>From V3: Design › 2. Theme › The Sketchbook look › Motion</sub>
+
+<a id="b09-0091"></a>
+
+Motion scale. Decided: A, one motion scale.
+
+
+<sub>From V3: Design › 2. Theme › The Sketchbook look › Density</sub>
+
+<a id="b09-0109"></a>
+
+Compact density. Decided: A, targets stay 44; only spacing tightens.
+
+
+<sub>From V3: Design › 3. App screens › The frame</sub>
+
+<a id="b10-0017"></a>
+
+&#91;image: Reference: top bar controls, Back and Forward or Undo and Redo\]
+
+<a id="b10-0018"></a>
+
+Top bar controls. Decided: A, Undo and Redo at the top left, no Back and Forward. Later replaced by Undo and Redo per device (above).
+
+<a id="b10-0025"></a>
+
+Side list width. Decided: A, 288 ("a bit bigger, easier to tap").
+
+
 <sub>From V3: Design › 3. App screens › The frame › Bars</sub>
 
 <a id="b10-0051"></a>
@@ -169,6 +205,40 @@ Names. Decided: A, one set of names everywhere.
 <a id="b10-0058"></a>
 
 Names on hold. Decided: A, hover shows the name with a pen or mouse; a held finger shows nothing for now.
+
+<a id="b10-0077"></a>
+
+&#91;image: Reference: tool bar height 64 or 52\]
+
+<a id="b10-0078"></a>
+
+Tool bar height. Decided: A, 64.
+
+<a id="b10-0113"></a>
+
+Circle corner. Decided: A, the right corner (the right thumb reaches it; most iPhone apps put a round button there).
+
+
+<sub>From V3: Design › 3. App screens › The frame › More, sheets, dialogs and menus</sub>
+
+<a id="b10-0200"></a>
+
+&#91;image: Reference: More first and dots last, or one control\]
+
+<a id="b10-0201"></a>
+
+More and the three dots. Decided: B plus an arrow, one control, last ("cleaner like this").
+
+
+<sub>From V3: Design › 3. App screens › The frame › Toasts and messages</sub>
+
+<a id="b10-0243"></a>
+
+&#91;image: Reference: toast as a pill at the bottom centre or a box at the bottom right\]
+
+<a id="b10-0244"></a>
+
+Toasts. Decided: a pill, but at the bottom right on every device, with ✕ and Undo.
 
 
 <sub>From V3: Design › 3. App screens › The frame › What the products already have</sub>
@@ -791,25 +861,29 @@ Wasp, dark, page.
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 1. Principles › The core principles</sub>
 
-<a id="b15-0102"></a>
+<a id="b15-0054"></a>
 
-**10. Plain words, the same everywhere.**
+**3. One job, one part, one name.**
 
-<a id="b15-0103"></a>
+<a id="b15-0055"></a>
 
-- One-line explanations in everyday language.
+- A thing is built once, used everywhere, and called the same everywhere: in the app, in Settings and in the specs.
 
-<a id="b15-0104"></a>
+<a id="b15-0056"></a>
 
-- Sentence case: "Time range", not "Time Range".
+- One name per option. The same words for beginners and experts.
 
-<a id="b15-0105"></a>
+<a id="b15-0057"></a>
 
-- A rule is about twelve words.
+- No duplicates: one way to reach each thing. For example, view-switch boxes that repeated the tab bar were removed, and so was a drawn graph that the real graph already covered.
 
-<a id="b15-0106"></a>
+<a id="b15-0058"></a>
 
-- Specific names: "Fountain pen", not "Pen"; "Time range", not "Period".
+- Labels are names only, with no small type words after them (like "app", "sketch", "clean"): "I like the clean UI".
+
+<a id="b15-0059"></a>
+
+- A new look applies everywhere at once, not in one place only.
 
 <a id="b15-0107"></a>
 
@@ -867,49 +941,7 @@ Wasp, dark, page.
 - First draft of area colours (partly superseded by the final palette): Personal red #e2574c, Knowledge blue #3fa9e0, Projects purple #8a5cc9, Archive yellow #f2b632, Done green #7fb342, Due orange #f08a3c. Ink #1d1b18, paper #fbf8f1, muted #6d665b.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › Letters and fonts</sub>
-
-<a id="b15-0334"></a>
-
-&#91;image: Reference: Nunito against Atkinson Hyperlegible, side by side\]
-
-<a id="b15-0335"></a>
-
-Reading letters: Nunito (left) against Atkinson Hyperlegible (right). Picked: Atkinson, "easy to read".
-
-<a id="b15-0337"></a>
-
-&#91;image: Reference: which three quick fonts are offered first\]
-
-<a id="b15-0338"></a>
-
-Quick fonts. Decided: A, Easy to read, Classic, Handwritten.
-
-
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › Icons</sub>
-
-<a id="b15-0349"></a>
-
-&#91;image: Reference: icon stroke 1.6 or 1.75\]
-
-<a id="b15-0350"></a>
-
-Icon stroke. Decided: B, 1.75 (the picture won over the newer document).
-
-<a id="b15-0351"></a>
-
-&#91;image: Reference: rail icons for Notebooks and Review\]
-
-<a id="b15-0352"></a>
-
-Rail icons. Decided: A, ruled notebook and repeat arrows around a card.
-
-
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › Spacing, corners and layers</sub>
-
-<a id="b15-0359"></a>
-
-&#91;image: Reference: how round are menus, cards, panels and toasts\]
 
 <a id="b15-0360"></a>
 
@@ -918,20 +950,12 @@ Radii. Decided: mixed; menus take B ("this one looks better"), everything else A
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › Motion</sub>
 
-<a id="b15-0368"></a>
-
-&#91;image: Reference: one set of motion times or a loose 150 ms\]
-
 <a id="b15-0369"></a>
 
 Motion scale. Decided: A, one motion scale.
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › Density</sub>
-
-<a id="b15-0386"></a>
-
-&#91;image: Reference: can Compact mode shrink targets\]
 
 <a id="b15-0387"></a>
 
@@ -948,16 +972,28 @@ Compact density. Decided: A, targets stay 44; only spacing tightens.
 
 Top bar controls. Decided: A, Undo and Redo at the top left, no Back and Forward. Later replaced by Undo and Redo per device (above).
 
-<a id="b15-0415"></a>
-
-&#91;image: Reference: side list width 288 or 264\]
-
 <a id="b15-0416"></a>
 
 Side list width. Decided: A, 288 ("a bit bigger, easier to tap").
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Bars</sub>
+
+<a id="b15-0442"></a>
+
+**Five names, used everywhere**
+
+<a id="b15-0443"></a>
+
+- Tool bar, Action bar, Selection bar, Hold menu, Mini circle bar (a bar folded into a small circle). ("Pickers" are now called Selection bar.)
+
+<a id="b15-0444"></a>
+
+- The same tool never appears in two bars; the second bar holds only what the first does not.
+
+<a id="b15-0445"></a>
+
+- "Every change must be applied everywhere the thing is used."
 
 <a id="b15-0446"></a>
 
@@ -983,13 +1019,53 @@ Names on hold. Decided: A, hover shows the name with a pen or mouse; a held fing
 
 Tool bar height. Decided: A, 64.
 
-<a id="b15-0502"></a>
-
-&#91;image: Picture: which bottom corner holds the circle, right or left\]
-
 <a id="b15-0503"></a>
 
 Circle corner. Decided: A, the right corner (the right thumb reaches it; most iPhone apps put a round button there).
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › More, sheets, dialogs and menus</sub>
+
+<a id="b15-0588"></a>
+
+&#91;image: Reference: More first and dots last, or one control\]
+
+<a id="b15-0589"></a>
+
+More and the three dots. Decided: B plus an arrow, one control, last ("cleaner like this").
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Toasts and messages</sub>
+
+<a id="b15-0631"></a>
+
+&#91;image: Reference: toast as a pill at the bottom centre or a box at the bottom right\]
+
+<a id="b15-0632"></a>
+
+Toasts. Decided: a pill, but at the bottom right on every device, with ✕ and Undo.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Sizes</sub>
+
+<a id="b15-0651"></a>
+
+&#91;image: Reference: tool bar height 64 or 52\]
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › What the products already have</sub>
+
+<a id="b15-0722"></a>
+
+A redesign only re-skins these; nothing is dropped or invented.
+
+<a id="b15-0723"></a>
+
+- **Vault plugin:** rail (Home, Library, Notebooks, Review, Projects, Assistant, AI, theme toggle, trash); Home dashboards (reviews per day, cards by state, streak, continue reading, projects, notebooks, open tasks, board, maps, recently changed; cockpit with today's tasks, due cards, habits); notebook front page (continue reading, review this notebook, chapters table, progress, maps and drawings, cover picture); study tabs (Dashboard, Summary, Mind map, Notes, Database, Review); review session and stats; calendar month view; Library with PDF highlights; study timer; favourites; clickable sketch maps.
+
+<a id="b15-0724"></a>
+
+- **Learning Notes app:** rail and phone tab bar; side bar (Today, Search, Review, Quick access, notebook tree, Tags, Templates, Saved searches); Home with arrangeable cards (Top 3, task matrix, time blocks, focus timer, routines, briefing, cards due, day record, evening review, daily highlight, streaks, heatmaps); notebook overview; database views (Table, Board, Calendar, Gallery, List); Library and reader; Review (Again, Hard, Good, Easy); search with Ctrl K; Settings v5; Journal; Templates.
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 6. Approved mock-ups: what was approved and why</sub>
@@ -1588,15 +1664,3 @@ Wasp, dark, page.
 <a id="b15-1566"></a>
 
 #### App behaviour notes
-
-<a id="b15-1567"></a>
-
-Not part of the design rulebook. Extras about how the app works, found while building this doc, kept here for when I build the app.
-
-<a id="b15-1568"></a>
-
-- **Liked and folders:** "Liked doesn't make sense" as a feature of its own. Liked is just one page property, like tags and the other properties Obsidian and the Learning Notes app already have; it sorts and filters like any other property. A folder is where a page lives: "Move to…" changes its place, like a file manager on a computer.
-
-<a id="b15-1569"></a>
-
-- **Mind maps:** one of my three daily tools. The layout is automatic, left to right; rearranging means dragging a branch onto another (it becomes the last child) or Alt + arrows; Escape keeps the typed text; "Save as picture" adds a picture below while the map stays editable.

@@ -11,14 +11,7 @@
 
 <sub>Note from ticket T1.</sub>
 
-## Our workflow, word for word (V3) · 4 blocks
-
-
-<sub>From V3: Workflow › 8. Feedback Loop</sub>
-
-<a id="b01-0065"></a>
-
-- One-way or two-way door: if installing can't be undone, test before Install. If it can be rolled back, you can install first and test after.
+## Our workflow, word for word (V3) · 3 blocks
 
 
 <sub>From V3: Workflow › 10. Install</sub>

@@ -21,7 +21,7 @@
 
 <sub>Note from ticket T8.</sub>
 
-## Our workflow, word for word (V3) · 81 blocks
+## Our workflow, word for word (V3) · 75 blocks
 
 
 <sub>From V3: Design › 6. How we work on design › Same product, new look › Research behind the method</sub>
@@ -228,30 +228,6 @@ Left out on purpose: rejected looks (Classic Notes, Classic Review tab, the Read
 <a id="b15-1263"></a>
 
 #### How we got here
-
-<a id="b15-1264"></a>
-
-1. Asked what "graph engineering" is; three meanings came up (knowledge graphs, AI agent workflows, graph databases).
-
-<a id="b15-1265"></a>
-
-2. Looked at pictures of each; my YouTube slide matched AI agent workflows.
-
-<a id="b15-1266"></a>
-
-3. Lesson from the slide: draw the steps first, so weak steps become visible and can be fixed.
-
-<a id="b15-1267"></a>
-
-4. Tried examples from our app: mind map (too complex), note to flashcard (no loop), flashcard review (had a guessing step that rarely applies).
-
-<a id="b15-1268"></a>
-
-5. Settled on making a skill in Claude Code: it has a real loop and its source is fixed, so it works as a test subject.
-
-<a id="b15-1269"></a>
-
-6. Drew it, checked it, showed me, added it here.
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work › Research behind the method</sub>

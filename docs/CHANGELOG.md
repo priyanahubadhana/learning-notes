@@ -2,6 +2,12 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 9 Dec 2026: Matt Pocock's skill pack installed (own branch, not merged)
+
+- **What:** 40 skills from github.com/mattpocock/skills (commit 1fffdf0c) copied into `.claude/skills/` (engineering, productivity, misc, in-progress; no Codex `agents/openai.yaml`). Every file was read first (three read-only checks: no hidden instructions, no data sent out). `code-review` renamed `mp-code-review` (clash with the built-in `/code-review`) and its callers updated; a guard against its known runaway sub-agent loop added. His README (skill map and workflow), GLOSSARY, LICENSE (MIT), docs/ and bucket readmes in `docs/tools/matt-pocock-skills/`; local changes and watch-outs in its LOCAL-CHANGES.md.
+- **Why:** the owner asked to learn his workflow (/teach first) and later compare it with docs/METHOD-v2.md. Merging the two methods is a rule change and waits for the owner's OK.
+- **Files:** .claude/skills/ (40 new folders), docs/tools/matt-pocock-skills/, docs/DECISIONS.md, docs/CHANGELOG.md.
+
 ### 27 Nov 2026: G1, two rare reds of run 46013460259 (r8a)
 
 - **What:** `e2e/pagesBarFade.spec.ts` (test fault): it counted frames drawn in a fixed 600 ms and wanted more than 3; the iPad engine on the hosted machine draws a frame of this glass bar in 230-350 ms, so it saw 2-3. Now the bar's fade is held the moment the bar appears and checked at 11 points from start to end (no move, fades 0 to 1, same bar), then let finish (waited for, not timed). Turning the slide back on makes it fail. 20/20 on ipad-webkit. `e2e/reading.spec.ts` "always open in Reading mode": the Aa button was not found for 20 s once (passed on retry); no recording was kept and it does not happen here (80 runs, also with the processor slowed 6x and 15x), so the cause is not known yet. Two checks now say which state was wrong next time. CI keeps the recordings of a test that passed only on retry, and the timed-taps run no longer empties the shard's recordings folder.

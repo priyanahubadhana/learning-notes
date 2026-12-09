@@ -6,52 +6,64 @@
 
 ## How our workflow fits here
 
-Fit: V3 Explore finds ideas; V3 Grill runs /grill-with-docs on finished, validated specs.
-Plain: first brainstorm, then a strict quiz on the finished plan.
-Clash: `01-0033` V3 says Grill runs after Validation, on finished specs / Matt's /ask-matt says "/grill-with-docs sharpens the idea" first, before /to-spec → the combined workflow follows V3; owner decides.
+- **Fit:** V3 Explore finds ideas; V3 Grill runs /grill-with-docs on finished, validated specs.
+- **Plain:** first brainstorm, then a strict quiz on the finished plan.
+- **Clash:** [01-0033](S02-grill-with-docs.md#b01-0033) V3 says Grill runs after Validation, on finished specs / Matt's /ask-matt says "/grill-with-docs sharpens the idea" first, before /to-spec → the combined workflow follows V3; owner decides.
 
-<sub>Placed by ticket T1.</sub>
+<sub>Note from ticket T1.</sub>
 
 ## Our workflow, word for word (V3) · 12 blocks
 
 
-<sub>From V3: Workflow › Workflow › 1. Explore</sub>
+<sub>From V3: Workflow › 1. Explore</sub>
 
-<!-- 01-0008 -->
+<a id="b01-0008"></a>
+
 #### 1. Explore
 
-<!-- 01-0009 -->
+<a id="b01-0009"></a>
+
 - Start with /in-your-own-words so the AI restates the goal before generating ideas.
 
-<!-- 01-0010 -->
+<a id="b01-0010"></a>
+
 - Find ideas.
 
-<!-- 01-0011 -->
+<a id="b01-0011"></a>
+
 - Turn them into reference images, specs and documents.
 
-<!-- 01-0012 -->
+<a id="b01-0012"></a>
+
 - Done when everything related to planning has been explored.
 
-<!-- 01-0013 -->
+<a id="b01-0013"></a>
+
 - When changes come back from the Feedback Loop, start by finding the root cause of each bug before exploring fixes.
 
-<!-- 01-0014 -->
+<a id="b01-0014"></a>
+
 Skill: /in-your-own-words. Principles: Change in batches; Planning rules.
 
 
-<sub>From V3: Workflow › Workflow › 4. Grill</sub>
+<sub>From V3: Workflow › 4. Grill</sub>
 
-<!-- 01-0030 -->
+<a id="b01-0030"></a>
+
 #### 4. Grill
 
-<!-- 01-0031 -->
+<a id="b01-0031"></a>
+
 - Stress-test the ideas and documents with a "grill me with docs" style skill.
 
-<!-- 01-0032 -->
+<a id="b01-0032"></a>
+
 - Done when the questions it raises have answers.
 
-<!-- 01-0033 -->
+<a id="b01-0033"></a>
+
 - Runs after Validation, on the finished specs. If grilling turns up changes, loop back through Explore, Spec-first prep and Validation until everything is final. Only then does Plan mode start.
 
-<!-- 01-0034 -->
+<a id="b01-0034"></a>
+
 Skill: /grill-with-docs.

@@ -6,11 +6,11 @@
 
 ## How our workflow fits here
 
-Fit: V3 has no use for /software-factory yet. It is a word list for agents that run on remote servers from tickets, PRs and schedules. V3 runs one chat at a time with the owner's yes before live changes. Use it only if the owner asks for always-on agents, and it needs the owner's yes for money and live changes.
-Plain: A plan for a robot factory that runs by itself. We still have a small workshop where the owner checks each step.
-Also: 04-0012, 04-0044, 04-0047
+- **Fit:** V3 has no use for /software-factory yet. It is a word list for agents that run on remote servers from tickets, PRs and schedules. V3 runs one chat at a time with the owner's yes before live changes. Use it only if the owner asks for always-on agents, and it needs the owner's yes for money and live changes.
+- **Plain:** A plan for a robot factory that runs by itself. We still have a small workshop where the owner checks each step.
+- **Also:** [04-0012](S01-ask-matt.md#b04-0012), [04-0044](S01-ask-matt.md#b04-0044), [04-0047](S01-ask-matt.md#b04-0047)
 
-<sub>Placed by ticket T9.</sub>
+<sub>Note from ticket T9.</sub>
 
 ## Our workflow, word for word (V3) · 0 blocks
 

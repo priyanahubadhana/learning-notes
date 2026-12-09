@@ -6,27 +6,31 @@
 
 ## How our workflow fits here
 
-Fit: V3 one-way/two-way door and Install match the PR door call: test before if it cannot be undone.
-Plain: if you can undo it, ship first; if not, check first.
+- **Fit:** V3 one-way/two-way door and Install match the PR door call: test before if it cannot be undone.
+- **Plain:** if you can undo it, ship first; if not, check first.
 
-<sub>Placed by ticket T1.</sub>
+<sub>Note from ticket T1.</sub>
 
 ## Our workflow, word for word (V3) · 4 blocks
 
 
-<sub>From V3: Workflow › Workflow › 8. Feedback Loop</sub>
+<sub>From V3: Workflow › 8. Feedback Loop</sub>
 
-<!-- 01-0065 -->
+<a id="b01-0065"></a>
+
 - One-way or two-way door: if installing can't be undone, test before Install. If it can be rolled back, you can install first and test after.
 
 
-<sub>From V3: Workflow › Workflow › 10. Install</sub>
+<sub>From V3: Workflow › 10. Install</sub>
 
-<!-- 01-0080 -->
+<a id="b01-0080"></a>
+
 #### 10. Install
 
-<!-- 01-0081 -->
+<a id="b01-0081"></a>
+
 - The finished build is installed.
 
-<!-- 01-0082 -->
+<a id="b01-0082"></a>
+
 - If the install can be rolled back (a two-way door), testing can continue after it.

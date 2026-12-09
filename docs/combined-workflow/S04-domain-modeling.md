@@ -6,166 +6,202 @@
 
 ## How our workflow fits here
 
-Fit: Approved mock-ups, the clash log and "which rule wins" are our decision records; log each override with the reason against.
-Plain: A notebook of past rulings, so nobody argues the same case twice.
-Also: `13-0031`, `13-0032` hold the universal decisions of 9 Dec.
+- **Fit:** Approved mock-ups, the clash log and "which rule wins" are our decision records; log each override with the reason against.
+- **Plain:** A notebook of past rulings, so nobody argues the same case twice.
+- **Also:** [13-0031](S04-domain-modeling.md#b13-0031), [13-0032](S04-domain-modeling.md#b13-0032) hold the universal decisions of 9 Dec.
 
-<sub>Placed by ticket T2.</sub>
+<sub>Note from ticket T2.</sub>
 
-Fit: Put shared design words in the glossary: one name per option, the same words at every level. Record the palette picks and their reasons as decision records (ADRs).
-Plain: One dictionary for the team, plus a diary of why each colour was chosen.
-Clash: `09-0018..09-0029` V3 lists many small colour picks as decisions / Matt's /domain-modeling says "Only offer to create an ADR when all three are true" → the combined workflow follows V3 (keep each pick with its reason); owner decides.
+- **Fit:** Put shared design words in the glossary: one name per option, the same words at every level. Record the palette picks and their reasons as decision records (ADRs).
+- **Plain:** One dictionary for the team, plus a diary of why each colour was chosen.
+- **Clash:** [09-0018](S04-domain-modeling.md#b09-0018)..[09-0029](S04-domain-modeling.md#b09-0029) V3 lists many small colour picks as decisions / Matt's /domain-modeling says "Only offer to create an ADR when all three are true" → the combined workflow follows V3 (keep each pick with its reason); owner decides.
 
-<sub>Placed by ticket T3.</sub>
+<sub>Note from ticket T3.</sub>
 
-Fit: Use the V3 bar names (Tool bar, Action bar, Selection bar, Hold menu, Mini circle bar) as the shared glossary; one name for one thing, everywhere.
-Plain: Like a shared dictionary: everyone calls the same part by the same word.
-Also: `10-0333`..`10-0336` list the names of what the products already have.
+- **Fit:** Use the V3 bar names (Tool bar, Action bar, Selection bar, Hold menu, Mini circle bar) as the shared glossary; one name for one thing, everywhere.
+- **Plain:** Like a shared dictionary: everyone calls the same part by the same word.
+- **Also:** [10-0333](S04-domain-modeling.md#b10-0333)..[10-0336](S04-domain-modeling.md#b10-0336) list the names of what the products already have.
 
-<sub>Placed by ticket T4.</sub>
+<sub>Note from ticket T4.</sub>
 
-Fit: When a design rule or look is replaced, Claude keeps the old one in History with the reason. It does not delete it.
-Plain: Like a diary of changed minds: old pages stay, so nobody asks the same question twice.
-Clash: `14-0012` V3 keeps replaced items in History, never deleted / Matt's domain-modeling says "delete the old ADR" → the combined workflow follows V3; owner decides.
+- **Fit:** When a design rule or look is replaced, Claude keeps the old one in History with the reason. It does not delete it.
+- **Plain:** Like a diary of changed minds: old pages stay, so nobody asks the same question twice.
+- **Clash:** [14-0012](S04-domain-modeling.md#b14-0012) V3 keeps replaced items in History, never deleted / Matt's domain-modeling says "delete the old ADR" → the combined workflow follows V3; owner decides.
 
-<sub>Placed by ticket T5.</sub>
+<sub>Note from ticket T5.</sub>
 
-Fit: The V2 record holds two kinds of shared words: plain-word naming rules and "Decided" picks with reasons. Treat each pick as a decision record; use one name per thing.
-Plain: These are the agreed words and the choices we made, with why.
+- **Fit:** The V2 record holds two kinds of shared words: plain-word naming rules and "Decided" picks with reasons. Treat each pick as a decision record; use one name per thing.
+- **Plain:** These are the agreed words and the choices we made, with why.
 
-<sub>Placed by ticket T6.</sub>
+<sub>Note from ticket T6.</sub>
 
-Fit: The V2 record keeps the approved mock-ups with their reasons, the clash log (which rule wins), decision status words, the History of removed rules, past looks and app domain notes. Use it as the decision record for design.
-Plain: Why each look was chosen or dropped, and which rule wins when two disagree.
+- **Fit:** The V2 record keeps the approved mock-ups with their reasons, the clash log (which rule wins), decision status words, the History of removed rules, past looks and app domain notes. Use it as the decision record for design.
+- **Plain:** Why each look was chosen or dropped, and which rule wins when two disagree.
 
-<sub>Placed by ticket T8.</sub>
+<sub>Note from ticket T8.</sub>
 
 ## Our workflow, word for word (V3) · 333 blocks
 
 
-<sub>From V3: Principles › Design › Design</sub>
+<sub>From V3: Principles › Design</sub>
 
-<!-- 07-0008 -->
+<a id="b07-0008"></a>
+
 **Design lives here, in full.** The Design sub-tabs 1 to 7 and Spec › App behaviour hold the whole Design Rulebook Version 2, word for word with every picture. This doc is the one source for how my apps look and behave, and for how we plan, build and check. The original rulebook tab is kept as a record only: new design rules go into the sub-tabs, never into the record. The Sketchbook Modular Architecture Specification is the plan to turn these Design tabs into design skills. /design-check becomes part of its last skill and checks the full 17-point checklist (in Design › 6. How we work on design). Until the merge is finished, use only these sources: this doc, the Design Rulebook Version 2 (the Claude Doc and its Word copy in Google Drive), and the Sketchbook Modular Architecture Specification, for how the design skills are split up. Once the merge is done and audited, this doc is the only source for design and workflow, and the Sketchbook spec is kept only as the skills plan. Every other design file is for reference only. Used in: Explore, Spec-first preparation, Validation, Final Audit Check (Polish), /design-check.
 
-<!-- 07-0009 -->
+<a id="b07-0009"></a>
+
 The original Design Rulebook, kept as a record only, is the sub-tab under this one: Design Rulebook Version 2 (original, kept as record)
 
 
 <sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › The core principles</sub>
 
-<!-- 08-0054 -->
+<a id="b08-0054"></a>
+
 **3. One job, one part, one name.**
 
-<!-- 08-0055 -->
+<a id="b08-0055"></a>
+
 - A thing is built once, used everywhere, and called the same everywhere: in the app, in Settings and in the specs.
 
-<!-- 08-0056 -->
+<a id="b08-0056"></a>
+
 - One name per option. The same words for beginners and experts.
 
-<!-- 08-0057 -->
+<a id="b08-0057"></a>
+
 - No duplicates: one way to reach each thing. For example, view-switch boxes that repeated the tab bar were removed, and so was a drawn graph that the real graph already covered.
 
-<!-- 08-0058 -->
+<a id="b08-0058"></a>
+
 - Labels are names only, with no small type words after them (like "app", "sketch", "clean"): "I like the clean UI".
 
-<!-- 08-0059 -->
+<a id="b08-0059"></a>
+
 - A new look applies everywhere at once, not in one place only.
 
-<!-- 08-0107 -->
+<a id="b08-0107"></a>
+
 - Plain words for hard words: a "Words" pop-up explains Database, View, Chart, Formula, Rollup and Block in everyday words.
 
 
-<sub>From V3: Design › 2. Theme › 2. Theme › The Sketchbook look › Colours</sub>
+<sub>From V3: Design › 2. Theme › The Sketchbook look › Colours</sub>
 
-<!-- 09-0018 -->
+<a id="b09-0018"></a>
+
 **Picks behind the palette** (merged into one final palette)
 
-<!-- 09-0019 -->
+<a id="b09-0019"></a>
+
 - Night paper: Hokusai indigo's warm dark paper ("I liked only Night paper").
 
-<!-- 09-0020 -->
+<a id="b09-0020"></a>
+
 - Day paper: Moonlit's light day paper ("I liked only Day paper, not the side bar").
 
-<!-- 09-0021 -->
+<a id="b09-0021"></a>
+
 - Side bar: Sunset's side bar; by day the side bar is Mist #e3e7eb.
 
-<!-- 09-0022 -->
+<a id="b09-0022"></a>
+
 - Database tab: Moonlit night and Sunset day both liked; database colours unchanged.
 
-<!-- 09-0023 -->
+<a id="b09-0023"></a>
+
 - Open-page highlight: hand-drawn ink outline by day; the old night highlight #2d3441 at night.
 
-<!-- 09-0024 -->
+<a id="b09-0024"></a>
+
 - Accent: not yellow, violet or area-only; derived from my picture references (indigo wave, moonlit blues, sunset teal-peach). The accent (blue) is for main buttons and focus only.
 
-<!-- 09-0025 -->
+<a id="b09-0025"></a>
+
 - Danger: one wine red with an icon and a word, for Delete, "Again" and problems. The Personal red is never a danger colour.
 
-<!-- 09-0026 -->
+<a id="b09-0026"></a>
+
 - Selection: quiet ink grey.
 
-<!-- 09-0027 -->
+<a id="b09-0027"></a>
+
 - Area colours (Personal, Knowledge, Projects) keep their meaning in both themes.
 
-<!-- 09-0028 -->
+<a id="b09-0028"></a>
+
 - Control edges (line-strong, 3:1 or more): day #7c818a, night #77736c.
 
-<!-- 09-0029 -->
+<a id="b09-0029"></a>
+
 - First draft of area colours (partly superseded by the final palette): Personal red #e2574c, Knowledge blue #3fa9e0, Projects purple #8a5cc9, Archive yellow #f2b632, Done green #7fb342, Due orange #f08a3c. Ink #1d1b18, paper #fbf8f1, muted #6d665b.
 
 
-<sub>From V3: Design › 3. App screens › 3. App screens › The frame › Bars</sub>
+<sub>From V3: Design › 3. App screens › The frame › Bars</sub>
 
-<!-- 10-0051 -->
+<a id="b10-0051"></a>
+
 **Five names, used everywhere**
 
-<!-- 10-0052 -->
+<a id="b10-0052"></a>
+
 - Tool bar, Action bar, Selection bar, Hold menu, Mini circle bar (a bar folded into a small circle). ("Pickers" are now called Selection bar.)
 
-<!-- 10-0053 -->
+<a id="b10-0053"></a>
+
 - The same tool never appears in two bars; the second bar holds only what the first does not.
 
-<!-- 10-0054 -->
+<a id="b10-0054"></a>
+
 - "Every change must be applied everywhere the thing is used."
 
-<!-- 10-0055 -->
+<a id="b10-0055"></a>
+
 &#91;image: Reference: one set of names for bars\]
 
-<!-- 10-0056 -->
+<a id="b10-0056"></a>
+
 Names. Decided: A, one set of names everywhere.
 
-<!-- 10-0057 -->
+<a id="b10-0057"></a>
+
 &#91;image: Reference: does a held button show its name\]
 
-<!-- 10-0058 -->
+<a id="b10-0058"></a>
+
 Names on hold. Decided: A, hover shows the name with a pen or mouse; a held finger shows nothing for now.
 
 
-<sub>From V3: Design › 3. App screens › 3. App screens › The frame › What the products already have</sub>
+<sub>From V3: Design › 3. App screens › The frame › What the products already have</sub>
 
-<!-- 10-0333 -->
+<a id="b10-0333"></a>
+
 #### What the products already have
 
-<!-- 10-0334 -->
+<a id="b10-0334"></a>
+
 A redesign only re-skins these; nothing is dropped or invented.
 
-<!-- 10-0335 -->
+<a id="b10-0335"></a>
+
 - **Vault plugin:** rail (Home, Library, Notebooks, Review, Projects, Assistant, AI, theme toggle, trash); Home dashboards (reviews per day, cards by state, streak, continue reading, projects, notebooks, open tasks, board, maps, recently changed; cockpit with today's tasks, due cards, habits); notebook front page (continue reading, review this notebook, chapters table, progress, maps and drawings, cover picture); study tabs (Dashboard, Summary, Mind map, Notes, Database, Review); review session and stats; calendar month view; Library with PDF highlights; study timer; favourites; clickable sketch maps.
 
-<!-- 10-0336 -->
+<a id="b10-0336"></a>
+
 - **Learning Notes app:** rail and phone tab bar; side bar (Today, Search, Review, Quick access, notebook tree, Tags, Templates, Saved searches); Home with arrangeable cards (Top 3, task matrix, time blocks, focus timer, routines, briefing, cards due, day record, evening review, daily highlight, streaks, heatmaps); notebook overview; database views (Table, Board, Calendar, Gallery, List); Library and reader; Review (Again, Hard, Good, Easy); search with Ctrl K; Settings v5; Journal; Templates.
 
 
-<sub>From V3: Design › 5. Versions and approved mock-ups › 5. Versions › 5b. Approved mock-ups: what was approved and why</sub>
+<sub>From V3: Design › 5. Versions and approved mock-ups › 5b. Approved mock-ups: what was approved and why</sub>
 
-<!-- 12-0044 -->
+<a id="b12-0044"></a>
+
 #### 5b. Approved mock-ups: what was approved and why
 
-<!-- 12-0045 -->
+<a id="b12-0045"></a>
+
 Each row: what I approved, the conditions I set, and why I likely approved it: Claude's reading of the reason, written so I can correct it later. Where a "why" is wrong, edit it; the corrected reason becomes a rule. Where a later rule in Parts 1 to 3 differs (for example where Undo and Redo sit, or glow), that later rule wins most of the time; the old approvals stay as a record. When planning, or whenever I could confirm it better, ask me first.
 
-<!-- 12-0046 -->
+<a id="b12-0046"></a>
+
 | Mock-up | What was approved, with conditions | Why it was likely approved (Claude's reading, to edit) |
 | --- | --- | --- |
 | Search and Review | "Okay to pass"; fix overlapping image and text in Review's More; the reader bar and drawing bar minimise separately; Listen: hold opens settings only | It kept every function, used familiar patterns, and the flaws were small layout issues, so passing now and fixing in the build was cheaper |
@@ -191,67 +227,85 @@ Each row: what I approved, the conditions I set, and why I likely approved it: C
 | One smart selection bar | One bar that changes with the selection (text, ink, mixed, pictures), based on the GoodNotes-style box bar; presets Edit and Study; Auto by default, a setting for one fixed bar; every old button still reachable | Fewer bars to learn, my favourite bar as the base, and nothing dropped |
 | Action bar, PC picture | The selection bar named Action bar; Size shows the number; Font shows "Aa"; Colour a filled circle; Paste a split button; Delete the only red | Clear, honest controls whose look shows what they do |
 
-<!-- 12-0047 -->
+<a id="b12-0047"></a>
+
 **Patterns behind the approvals (Claude's reading)**
 
-<!-- 12-0048 -->
+<a id="b12-0048"></a>
+
 - I approve when every old function is kept and something gets simpler.
 
-<!-- 12-0049 -->
+<a id="b12-0049"></a>
+
 - I approve familiar models (GoodNotes, Kindle, Notion) improved with my own wishes, never copied.
 
-<!-- 12-0050 -->
+<a id="b12-0050"></a>
+
 - I approve calm: no loud previews, no repeated hints, no surprise moves.
 
-<!-- 12-0051 -->
+<a id="b12-0051"></a>
+
 - I approve control I can see and undo: live previews, glow, Undo, Reset.
 
-<!-- 12-0052 -->
+<a id="b12-0052"></a>
+
 - I reject too many changes at once (Settings v4).
 
-<!-- 12-0053 -->
+<a id="b12-0053"></a>
+
 - I approve with conditions: small fixes go into the build rather than blocking the picture.
 
 
-<sub>From V3: Design › 6. How we work on design › 6. How we work › Same product, new look › Old ideas, new touch</sub>
+<sub>From V3: Design › 6. How we work on design › Same product, new look › Old ideas, new touch</sub>
 
-<!-- 13-0009 -->
+<a id="b13-0009"></a>
+
 #### Old ideas, new touch
 
-<!-- 13-0010 -->
+<a id="b13-0010"></a>
+
 "Please do not lose the new feature you added. I loved them. They had a touch of Obsidian that I liked."
 
-<!-- 13-0011 -->
+<a id="b13-0011"></a>
+
 - The old app gives ideas, not a copy.
 
-<!-- 13-0012 -->
+<a id="b13-0012"></a>
+
 - When the old app and a newer design differ, which one wins is decided case by case: ask me each time it comes up.
 
-<!-- 13-0013 -->
+<a id="b13-0013"></a>
+
 - New features I liked are never lost when going back to old ideas.
 
 
-<sub>From V3: Design › 6. How we work on design › 6. How we work › Same product, new look › Which rule wins</sub>
+<sub>From V3: Design › 6. How we work on design › Same product, new look › Which rule wins</sub>
 
-<!-- 13-0025 -->
+<a id="b13-0025"></a>
+
 #### Which rule wins
 
-<!-- 13-0026 -->
+<a id="b13-0026"></a>
+
 - The new design (Sketchbook system, its tokens and the approved pictures) wins on a clash.
 
-<!-- 13-0027 -->
+<a id="b13-0027"></a>
+
 - Where the new design is silent, the old app rules apply (principles, quality standard, UI patterns, owner decisions, the old system table).
 
-<!-- 13-0028 -->
+<a id="b13-0028"></a>
+
 - My own newer word always wins over an older document.
 
 
-<sub>From V3: Design › 6. How we work on design › 6. How we work › Same product, new look › Clash log (which side won)</sub>
+<sub>From V3: Design › 6. How we work on design › Same product, new look › Clash log (which side won)</sub>
 
-<!-- 13-0029 -->
+<a id="b13-0029"></a>
+
 #### Clash log (which side won)
 
-<!-- 13-0030 -->
+<a id="b13-0030"></a>
+
 | # | Clash | Won |
 | --- | --- | --- |
 | 1 | violet accent and violet-tinted neutrals vs blue accent and warm paper | new |
@@ -273,208 +327,272 @@ Each row: what I approved, the conditions I set, and why I likely approved it: C
 | 17 | Level starter vs always Professional | dropped |
 | 18 | never delete a look vs Sepia removed | my word |
 
-<!-- 13-0031 -->
+<a id="b13-0031"></a>
+
 **Universal decisions (confirmed 9 Dec 2026):** rows 2 (no glass, solid parts), 16 (icon stroke 1.75), 6 (Delete in wine red with icon and word; brick red only for Personal) and 15 (More last, with ▾) hold for every app built from this rulebook. They are not asked again per app.
 
-<!-- 13-0032 -->
+<a id="b13-0032"></a>
+
 **Toast rule (row 9, universal, confirmed 9 Dec 2026):** Toasts only for Undo and problems. Things that happen quietly, like saving, show no toast. This keeps the screen calm, so the toasts that matter get noticed. Same rule in every app.
 
 
-<sub>From V3: Design › 6. How we work on design › 6. How we work › Same product, new look › Recording</sub>
+<sub>From V3: Design › 6. How we work on design › Same product, new look › Recording</sub>
 
-<!-- 13-0033 -->
+<a id="b13-0033"></a>
+
 #### Recording
 
-<!-- 13-0034 -->
+<a id="b13-0034"></a>
+
 - Every decision goes into the design system with its status: settled (decided and locked; build it this way), liked (I liked it, but it is not locked and may still change) or open (not decided yet; needs my answer). My feedback is kept in my own words. Never lose a pick.
 
 
 <sub>From V3: Design › 7. History and sources › 7. Sources and audit › History</sub>
 
-<!-- 14-0012 -->
+<a id="b14-0012"></a>
+
 #### History
 
-<!-- 14-0013 -->
+<a id="b14-0013"></a>
+
 Looks and rules tried, then removed or replaced.
 
-<!-- 14-0014 -->
+<a id="b14-0014"></a>
+
 - **"Changed by me" markers** on customised settings: removed from principle 11.
 
-<!-- 14-0015 -->
+<a id="b14-0015"></a>
+
 - **"You can undo this."** as the big-delete dialog text: replaced by "Are you sure you want to delete this?"
 
-<!-- 14-0016 -->
+<a id="b14-0016"></a>
+
 - **Pure black in dark mode:** looked at (pure black, black papyrus, black night paper); chose two charcoals instead.
 
-<!-- 14-0017 -->
+<a id="b14-0017"></a>
+
 * **Every old look kept as a theme automatically:** replaced; an old look becomes a theme only on request, otherwise it goes to History.
 
-<!-- 14-0018 -->
+<a id="b14-0018"></a>
+
 * **Touch targets "44 px or more on iPad":** replaced by "44 pt or more", one unit everywhere, matching principle 5. On an iPad both are the same size.
 
-<!-- 14-0019 -->
+<a id="b14-0019"></a>
+
 * **Sepia theme:** removed (my own removal); only Day and Night remain, and a saved "sepia" opens as Day.
 
-<!-- 14-0020 -->
+<a id="b14-0020"></a>
+
 * **Older type scale** (replaced by the Sketchbook scale): display 40/48 700 (greetings, onboarding); title 32/40 700 (page titles); h1 24/32 650 (in-page headings); h2 20/28 600 (sections); h3 17/24 600 (card titles); body 15/24, 16/26 on the page, 400; small 13/20 500 (meta, labels); micro 11/16 600 (group labels, shortcuts).
 
-<!-- 14-0021 -->
+<a id="b14-0021"></a>
+
 * **Older radius table** (replaced by the Sketchbook radius line): inputs, menus and menu rows, small buttons 8; chips inside rows, shortcut keys 6; wells inside cards 14; sidebar, command palette 16; cards, selection bars, panels 20; sheets, dialogs, hero cards 24; buttons, chips, segmented controls pill; toast pill on one line, 14 on two.
 
-<!-- 14-0022 -->
+<a id="b14-0022"></a>
+
 * **Changed control glows once, 700 ms:** replaced by a short ink tick under the control, because Sketchbook has no glow.
 
-<!-- 14-0023 -->
+<a id="b14-0023"></a>
+
 * **App scroll bar with a 22 px gutter and arrows:** replaced by a thin pill on a track, with no arrows, for the Obsidian look.
 
-<!-- 14-0024 -->
+<a id="b14-0024"></a>
+
 * **Undo message for 6 s:** replaced by 8 s for every Undo message, with an Undo icon (more time to tap Undo; Google's Material guide allows 4 to 10 s).
 
-<!-- 14-0025 -->
+<a id="b14-0025"></a>
+
 * **Small dialogs at most 480 wide:** replaced by 420, from the app's own spec; 480 only added empty space on each side.
 
-<!-- 14-0026 -->
+<a id="b14-0026"></a>
+
 * **Two layer lists:** replaced by one numbered list with the pop menu above the dialog. Old Part 2 list: base 0, sticky 10, rail 20, menu 30, modal 40, status bar 50, pills 55, toast 60 (menu below dialog). Old Part 3 list: tab bar, floating bar, drawers, sheet, dialog, pop menu, toast.
 
-<!-- 14-0027 -->
+<a id="b14-0027"></a>
+
 * **Small dialogs, "You can undo this.":** the destructive-action line said a delete shows in danger red with "You can undo this." Replaced by the one wording everywhere, "Are you sure you want to delete \[name\]?"
 
-<!-- 14-0028 -->
+<a id="b14-0028"></a>
+
 - **Sepia in the screen check:** "Every screen is checked in Day, Night and Sepia" became Day and Night, because Sepia was removed from the theme.
 
-<!-- 14-0029 -->
+<a id="b14-0029"></a>
+
 * **One Undo and Redo pair at the top left, hidden by a setting on the PC:** replaced by Undo and Redo per device (iPhone and iPad the same; the PC uses keys only). The brief "Redo beside Undo on the iPhone" change and the split "Undo on the iPhone tool row, Redo in ⋯" are replaced too.
 
-<!-- 14-0030 -->
+<a id="b14-0030"></a>
+
 * **Top bar order with Undo and Redo** ("side bar toggle, panel toggle, Undo and Redo (no Back or Forward), breadcrumbs, …"): Undo and Redo taken out of the top bar order, to match Undo and Redo per device.
 
-<!-- 14-0031 -->
+<a id="b14-0031"></a>
+
 * **Search result "glows when opened":** replaced by a short hand-drawn ink outline that fades after about a second; glow only on themes where it fits. Also offered: no mark at all, and glow everywhere.
 
-<!-- 14-0032 -->
+<a id="b14-0032"></a>
+
 * **Undo and Redo both on the tool bar on the iPhone:** replaced by Undo on the iPhone tool row and Redo in ⋯, which can be added to the row with Customise bar…. The iPad keeps both on the tool bar.
 
-<!-- 14-0033 -->
+<a id="b14-0033"></a>
+
 * **Pinned Action bar with nothing selected shows only ⋯ and ✕ (✕ unpins and hides it):** replaced: the pinned bar stays open, and a separate » button folds it into a small circle (a tap opens it again). Also replaced: "Pinned, it folds into a round pin button when nothing is selected", because the pin and the fold are separate buttons.
 
-<!-- 14-0034 -->
+<a id="b14-0034"></a>
+
 * **Small dialogs with corner radius 24 (from the app spec):** replaced by 20, the same as cards, to match the theme's radius scale (card and dialog 20, sheet 24).
 
-<!-- 14-0035 -->
+<a id="b14-0035"></a>
+
 * **Folded circle "with the pen icon":** replaced by the Mini circle bar showing the icon of the active tool (the pen at first).
 
-<!-- 14-0036 -->
+<a id="b14-0036"></a>
+
 - **"Changed by me" on the customisation screen:** a dot on changed rows; tap it for the default and Reset; a page lists every change. Removed, to match principle 11.
 
-<!-- 14-0037 -->
+<a id="b14-0037"></a>
+
 * Text lines "at most 72 characters wide": replaced by "about 72 characters by default", changing automatically with text size and other reading settings.
 
-<!-- 14-0038 -->
+<a id="b14-0038"></a>
+
 - Overflow "never a sideways scroll": replaced by "prefer a layout with no sideways scroll; use one only when it is really needed".
 
-<!-- 14-0039 -->
+<a id="b14-0039"></a>
+
 * Sketchbook rule 8, "No clouds, no glow, no neon, no AI gloss": replaced by "clouds yes; glow, neon and gloss only where the theme fits" (clouds allowed, glow only where the theme fits such as the galaxy graph at night, never neon, no AI gloss anywhere).
 
-<!-- 14-0040 -->
+<a id="b14-0040"></a>
+
 * Mind map, "Never clouds": replaced by "Clouds are not the default, but there is no rule against them: add them whenever they make a map more interactive and appealing."
 
-<!-- 14-0041 -->
+<a id="b14-0041"></a>
+
 * Mind map recipe, "Paper background; a dark export for Night": replaced by "Drawings follow the theme" (Part 2, Colours).
 
-<!-- 14-0042 -->
+<a id="b14-0042"></a>
+
 * Part 2, Colours, "Sketch drawings stay cream at night. In Night, a sketch drawing keeps its cream paper, like a sheet on a dark desk; no separate dark export unless I ask.": replaced by "Drawings follow the theme": cream by day, the Night theme's colours at night, for every drawing.
 
-<!-- 14-0043 -->
+<a id="b14-0043"></a>
+
 * Part 4, "Where every other picture lives" (a table of picture folders with full paths): folded into one line, "Where pictures live"; the full table stays in Version 1.
 
-<!-- 14-0044 -->
+<a id="b14-0044"></a>
+
 * Journey path drafts turned down: a thin single line with stops crowding together; stops sitting on top of the road with a filled glow over it; small, off-centre icons; pale grey detail text; a name and note in the same colour; soft, blurry crayon swipes behind notes; a left-leaning heading; notes touching the faded road; a road with broken, hatched edges and pencil ticks; green rings for done stops; rough home-drawn icons; a white strip down the middle of the road; an unneeded cloud at the top.
 
-<!-- 14-0045 -->
+<a id="b14-0045"></a>
+
 * Part 2, "Drawings follow the theme": "cream paper and dark ink by day" and "Never a cream day sheet on the Night screen" replaced by "a light paper (the AI's choice from the paper references)" and "Never a light day sheet"; the exact paper is now the AI's choice (cool grey, sketchbook cream, Database warm papers all kept as references).
 
-<!-- 14-0046 -->
+<a id="b14-0046"></a>
+
 * Part 2, Final palette, Night column (warm brown): paper #1f1c19, card #2a2622, side bar #181614, lines #3b352e. Replaced by charcoal, chosen side by side on the night journey drawing: paper #1E1E1E, card #252525, side bar #2A2A2A (a little lighter, as Part 1 says), lines #3A3A3A.
 
-<!-- 14-0047 -->
+<a id="b14-0047"></a>
+
 * Part 4, More visual rules, "Highlight meanings (sample, not approved yet)": approved; "not approved yet" removed.
 
-<!-- 14-0048 -->
+<a id="b14-0048"></a>
+
 - "Where the old app and Obsidian differ, the Obsidian touch wins": replaced by "which one wins is decided case by case, when it comes up".
 
-<!-- 14-0049 -->
+<a id="b14-0049"></a>
+
 * Changed control marked by a short ink tick under it (and before that, a one-time glow): replaced by nothing extra; the control's own change (a switch flipping, a new value) is the proof. Also tried: a "✓ Saved" beside it and a warm paper wash; both turned down as too much.
 
-<!-- 14-0050 -->
+<a id="b14-0050"></a>
+
 - "Scrolling and drawing stay smooth (60 fps)": replaced by up to 120 frames per second where the screen supports it, otherwise 60.
 
-<!-- 14-0051 -->
+<a id="b14-0051"></a>
+
 * Switch knob slides in 280 ms: replaced by about 380 ms, Apple-smooth, with a small stretch while pressed and a soft click, because 280 ms felt too instant.
 
-<!-- 14-0052 -->
+<a id="b14-0052"></a>
+
 - Drop landing "settles calmly, with no snap or jump" (no squeeze), and a bigger squash with a spring-back (about 360 ms): both replaced by a gentle glide plus a small, soft squeeze as it lands (about 300 ms).
 
-<!-- 14-0053 -->
+<a id="b14-0053"></a>
+
 * Text box lifts slightly (scale 1.02) when grabbed: replaced by the same satisfying drop feel as cards, with a smaller lift of 1.05.
 
-<!-- 14-0054 -->
+<a id="b14-0054"></a>
+
 - Drops on fixed timings (a glide of about 280 to 460 ms, then a separate squeeze of 300 to 520 ms) and an ink ripple on landing: replaced by real springs that keep the finger's speed, in one continuous motion, with a squeeze that matches the arrival speed and no ripple, because fixed timings never felt fully smooth. Lists with only a drop line: now both a drop line and a see-through copy.
 
-<!-- 14-0055 -->
+<a id="b14-0055"></a>
+
 * Part 7, Recording, old wording: "Every decision goes into the design system with its date and status (settled, liked or open)." Replaced: status only, with what each status means; no dates, to match Version 2's rule.
 
-<!-- 14-0056 -->
+<a id="b14-0056"></a>
+
 - Part 8, Sources and audit, old wording: Version 1's audit table named each source by its folder path, and its heading and notes carried dates (audit, chat sweep and picture sort, all 7 Dec 2026; the design system file, 28 to 29 Nov). Replaced: sources named in plain words, no paths or dates, to match Version 2's rule. The old paths, in table order: C:\\claude\\obsidian\\docs\\design; C:\\claude\\obsidian\\docs\\DECISIONS.md; C:\\claude\\obsidian\\docs\\owner; C:\\claude\\obsidian\\docs\\design\\validation; C:\\claude\\obsidian\\docs\\design\\app-audit; C:\\claude\\obsidian\\docs\\design\\research\_notes and theme research; C:\\claude\\obsidian\\docs\\design-refs; Downloads\\Priyanshu Test (the vault); Downloads\\learning-notes\\docs\\design; Downloads\\learning-notes\\docs\\plans; Downloads\\learning-notes\\docs\\features. Old file names: DESIGN-SYSTEM.md, round4.html and the Round 4 pick files, CLAUDE.md, design CSS. Picture folders: learning-notes/screenshots, docs/reviews (live-r1 to r7), \*-build-shots, e2e, docs/design/frames, learning-notes/docs/mockups.
 
-<!-- 14-0057 -->
+<a id="b14-0057"></a>
+
 - Version 1's old handoff, "Learning Notes design is complete": its list of sources read and not yet read, and its prompt asking the next AI to sweep the vault and my other projects. Done: that sweep is the audit in Part 8, and the sources it listed as not yet read are all in the table.
 
 
 <sub>From V3: Design › 7. History and sources › 7. Sources and audit › History › Past looks kept for reference</sub>
 
-<!-- 14-0058 -->
+<a id="b14-0058"></a>
+
 #### Past looks kept for reference
 
-<!-- 14-0059 -->
+<a id="b14-0059"></a>
+
 Looks I used before and moved out of the rulebook. Kept here so nothing is lost; any of them can come back later as a theme, on request.
 
 
 <sub>From V3: Design › 7. History and sources › 7. Sources and audit › History › Past looks kept for reference › Violet and glass (View A, Learning Notes app)</sub>
 
-<!-- 14-0060 -->
+<a id="b14-0060"></a>
+
 #### Violet and glass (View A, Learning Notes app)
 
-<!-- 14-0061 -->
+<a id="b14-0061"></a>
+
 **Decided:** Sketchbook (View B) is the theme. "View A I used in the past; there are many things I liked in it too. But the purple and glass theme I did not like in comparison to the sketch one." Only the violet and glass parts moved here; View A's other rules (fonts, icons, spacing and corners, motion, component looks, density, 44 pt targets) stay in the rulebook as shared rules.
 
-<!-- 14-0062 -->
+<a id="b14-0062"></a>
+
 &#91;image: Reference: View A violet and glass next to View B Sketchbook\]
 
-<!-- 14-0063 -->
+<a id="b14-0063"></a>
+
 The comparison that led to the decision.
 
-<!-- 14-0064 -->
+<a id="b14-0064"></a>
+
 **Colour (violet)**
 
-<!-- 14-0065 -->
+<a id="b14-0065"></a>
+
 - **Accent:** violet, only for main buttons, selection and focus. Light #6941E0, dark #A08CFF, sepia #5F37D4.
 
-<!-- 14-0066 -->
+<a id="b14-0066"></a>
+
 - **Neutrals:** a faint violet tint (hue about 285) so the whole palette reads as one. Written as oklch with hex fallbacks.
 
-<!-- 14-0067 -->
+<a id="b14-0067"></a>
+
 - **Background wash:** a soft violet-to-blue gradient behind the frame, fixed, never scrolling; plain under reduced transparency.
 
-<!-- 14-0068 -->
+<a id="b14-0068"></a>
+
 - **Meaning colours:** green for good and saved; amber for "hard" and "due soon"; red for Delete and the Review's "Again"; orange for copy selection. Soft fills = the colour at 10 % (light) or 16 % (dark).
 
-<!-- 14-0069 -->
+<a id="b14-0069"></a>
+
 - **Themes:** Day, Night and Sepia; Day the default for everyone. Text selection a soft purple fill with round handles.
 
-<!-- 14-0070 -->
+<a id="b14-0070"></a>
+
 - **Charts:** six colours, chart 1 the accent; heatmaps in five shades of the accent.
 
-<!-- 14-0071 -->
+<a id="b14-0071"></a>
+
 | Token | Use | Light | Dark |
 | --- | --- | --- | --- |
 | canvas | behind everything | #F4F3F8 | #0F0E13 |
@@ -493,310 +611,399 @@ The comparison that led to the decision.
 | danger | Delete, "Again" | #C0352B | #FF7A6B |
 | select | copy selection | #C2410C | #FFB454 |
 
-<!-- 14-0072 -->
+<a id="b14-0072"></a>
+
 &#91;image: Reference: default theme, follow the device or Night\]
 
-<!-- 14-0073 -->
+<a id="b14-0073"></a>
+
 Default theme. Decided then: Day for everyone, Night set on my own devices.
 
-<!-- 14-0074 -->
+<a id="b14-0074"></a>
+
 &#91;image: Reference: is Again in Review red, or only Delete\]
 
-<!-- 14-0075 -->
+<a id="b14-0075"></a>
+
 Red. Decided then: B, red for Delete and for the Review's "Again".
 
-<!-- 14-0076 -->
+<a id="b14-0076"></a>
+
 **Glass and depth**
 
-<!-- 14-0077 -->
+<a id="b14-0077"></a>
+
 - **Two glasses:** frame glass (bars, sidebar, menus): 72 % light / 70 % dark fill, blur 16 bars, 20 sidebar, 24 menus. Card glass (cards, selection bars, panels): 88 to 92 % fill, blur 28, with a 1 px top highlight.
 
-<!-- 14-0078 -->
+<a id="b14-0078"></a>
+
 - **Rules:** at most three blurred things on screen; blur never animates; the page is always solid; a "Reduce glass" switch (Automatic / Solid), switching itself when the device slows down.
 
-<!-- 14-0079 -->
+<a id="b14-0079"></a>
+
 - **Glass in other rules:** glass only on the frame, never on the content; menus in frame glass; toasts solid, never glass.
 
-<!-- 14-0080 -->
+<a id="b14-0080"></a>
+
 - **Depth:** level 0 the page; level 1 cards and tiles; level 2 menus and floating sidebar; level 3 dialogs and the command palette.
 
-<!-- 14-0081 -->
+<a id="b14-0081"></a>
+
 - **Liked style at the time:** glassmorphism (frosted, translucent, layered).
 
-<!-- 14-0082 -->
+<a id="b14-0082"></a>
+
 &#91;image: Reference: two glasses, frame and card, or one glass\]
 
-<!-- 14-0083 -->
+<a id="b14-0083"></a>
+
 Glass. Decided then: A, two glasses on purpose.
 
-<!-- 14-0084 -->
+<a id="b14-0084"></a>
+
 **Mixing Sketchbook with glass (tried, not chosen)**
 
-<!-- 14-0085 -->
+<a id="b14-0085"></a>
+
 &#91;image: Reference: Mix 1, glass frame and sketchbook page\]
 
-<!-- 14-0086 -->
+<a id="b14-0086"></a>
+
 Mix 1: glass frame, sketchbook page.
 
-<!-- 14-0087 -->
+<a id="b14-0087"></a>
+
 &#91;image: Reference: Mix 2, solid paper frame, glass only on floating bars\]
 
-<!-- 14-0088 -->
+<a id="b14-0088"></a>
+
 Mix 2: solid paper frame, glass only on floating bars. Decision: no glass at all; Sketchbook only.
 
 
 <sub>From V3: Design › 7. History and sources › 7. Sources and audit › History › Past looks kept for reference › Other looks tried and set aside</sub>
 
-<!-- 14-0089 -->
+<a id="b14-0089"></a>
+
 #### Other looks tried and set aside
 
-<!-- 14-0090 -->
+<a id="b14-0090"></a>
+
 - **Three switchable themes (first draft):** A, watercolour sketchbook (cream paper, black ink, watercolour strokes behind titles); B, coloured-pencil workshop (pencil-texture paper, bold marker, clouds and journey roads); C, night studio (dark, glass cards over a faint painted graph). Night studio was rejected; the Sketchbook look carried on.
 
-<!-- 14-0091 -->
+<a id="b14-0091"></a>
+
 - **Glass dashboards:** a Power BI style look with dark glass tiles and soft gradients for Home and trackers (liked at the time). Replaced by clean, calm dashboards on paper.
 
-<!-- 14-0092 -->
+<a id="b14-0092"></a>
+
 - **Wasp yellow accent** and the **violet accent** were both dropped for a blue accent taken from my picture references.
 
-<!-- 14-0093 -->
+<a id="b14-0093"></a>
+
 - **Sepia theme:** removed by me; only Day and Night remain (also listed above).
 
 
 <sub>From V3: Design › 7. History and sources › 7. Sources and audit › History › Past looks kept for reference › Early sketch palette for drawings (replaced)</sub>
 
-<!-- 14-0094 -->
+<a id="b14-0094"></a>
+
 #### Early sketch palette for drawings (replaced)
 
-<!-- 14-0095 -->
+<a id="b14-0095"></a>
+
 The first Excalidraw sketch kit used cream paper #fdf6e3 and ink #1e1e1e, with accents orange #e8590c, green #2f9e44, blue #1971c2 and an amber highlight #f08c00; the app's violet only as an accent, and red kept for danger. Replaced by the final palette. It came from the plugin's UI/UX designer skill.
 
 
 <sub>From V3: Design › 7. History and sources › 7. Sources and audit › History › Past looks kept for reference › Obsidian base themes I tried (set aside)</sub>
 
-<!-- 14-0096 -->
+<a id="b14-0096"></a>
+
 #### Obsidian base themes I tried (set aside)
 
-<!-- 14-0097 -->
+<a id="b14-0097"></a>
+
 Liked at first: Wasp (yellow), AnuPpuccin (picture banners), Oat Latte (warm paper); later none of them as a base.
 
-<!-- 14-0098 -->
+<a id="b14-0098"></a>
+
 &#91;image: Theme tried: AnuPpuccin, dark, home\]
 
-<!-- 14-0099 -->
+<a id="b14-0099"></a>
+
 AnuPpuccin, dark, home.
 
-<!-- 14-0100 -->
+<a id="b14-0100"></a>
+
 &#91;image: Theme tried: AnuPpuccin, dark, page\]
 
-<!-- 14-0101 -->
+<a id="b14-0101"></a>
+
 AnuPpuccin, dark, page.
 
-<!-- 14-0102 -->
+<a id="b14-0102"></a>
+
 &#91;image: Theme tried: AnuPpuccin, light, home\]
 
-<!-- 14-0103 -->
+<a id="b14-0103"></a>
+
 AnuPpuccin, light, home.
 
-<!-- 14-0104 -->
+<a id="b14-0104"></a>
+
 &#91;image: Theme tried: AnuPpuccin, light, page\]
 
-<!-- 14-0105 -->
+<a id="b14-0105"></a>
+
 AnuPpuccin, light, page.
 
-<!-- 14-0106 -->
+<a id="b14-0106"></a>
+
 &#91;image: Theme tried: Oat Latte, light, home\]
 
-<!-- 14-0107 -->
+<a id="b14-0107"></a>
+
 Oat Latte, light, home.
 
-<!-- 14-0108 -->
+<a id="b14-0108"></a>
+
 &#91;image: Theme tried: Oat Latte, light, page\]
 
-<!-- 14-0109 -->
+<a id="b14-0109"></a>
+
 Oat Latte, light, page.
 
-<!-- 14-0110 -->
+<a id="b14-0110"></a>
+
 &#91;image: Theme tried: Wasp, dark, home\]
 
-<!-- 14-0111 -->
+<a id="b14-0111"></a>
+
 Wasp, dark, home.
 
-<!-- 14-0112 -->
+<a id="b14-0112"></a>
+
 &#91;image: Theme tried: Wasp, dark, page\]
 
-<!-- 14-0113 -->
+<a id="b14-0113"></a>
+
 Wasp, dark, page.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 1. Principles › The core principles</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 1. Principles › The core principles</sub>
 
-<!-- 15-0102 -->
+<a id="b15-0102"></a>
+
 **10. Plain words, the same everywhere.**
 
-<!-- 15-0103 -->
+<a id="b15-0103"></a>
+
 - One-line explanations in everyday language.
 
-<!-- 15-0104 -->
+<a id="b15-0104"></a>
+
 - Sentence case: "Time range", not "Time Range".
 
-<!-- 15-0105 -->
+<a id="b15-0105"></a>
+
 - A rule is about twelve words.
 
-<!-- 15-0106 -->
+<a id="b15-0106"></a>
+
 - Specific names: "Fountain pen", not "Pen"; "Time range", not "Period".
 
-<!-- 15-0107 -->
+<a id="b15-0107"></a>
+
 - Plain words for hard words: a "Words" pop-up explains Database, View, Chart, Formula, Rollup and Block in everyday words.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 2. Theme › Colours</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › Colours</sub>
 
-<!-- 15-0296 -->
+<a id="b15-0296"></a>
+
 **Picks behind the palette** (merged into one final palette)
 
-<!-- 15-0297 -->
+<a id="b15-0297"></a>
+
 - Night paper: Hokusai indigo's warm dark paper ("I liked only Night paper").
 
-<!-- 15-0298 -->
+<a id="b15-0298"></a>
+
 - Day paper: Moonlit's light day paper ("I liked only Day paper, not the side bar").
 
-<!-- 15-0299 -->
+<a id="b15-0299"></a>
+
 - Side bar: Sunset's side bar; by day the side bar is Mist #e3e7eb.
 
-<!-- 15-0300 -->
+<a id="b15-0300"></a>
+
 - Database tab: Moonlit night and Sunset day both liked; database colours unchanged.
 
-<!-- 15-0301 -->
+<a id="b15-0301"></a>
+
 - Open-page highlight: hand-drawn ink outline by day; the old night highlight #2d3441 at night.
 
-<!-- 15-0302 -->
+<a id="b15-0302"></a>
+
 - Accent: not yellow, violet or area-only; derived from my picture references (indigo wave, moonlit blues, sunset teal-peach). The accent (blue) is for main buttons and focus only.
 
-<!-- 15-0303 -->
+<a id="b15-0303"></a>
+
 - Danger: one wine red with an icon and a word, for Delete, "Again" and problems. The Personal red is never a danger colour.
 
-<!-- 15-0304 -->
+<a id="b15-0304"></a>
+
 - Selection: quiet ink grey.
 
-<!-- 15-0305 -->
+<a id="b15-0305"></a>
+
 - Area colours (Personal, Knowledge, Projects) keep their meaning in both themes.
 
-<!-- 15-0306 -->
+<a id="b15-0306"></a>
+
 - Control edges (line-strong, 3:1 or more): day #7c818a, night #77736c.
 
-<!-- 15-0307 -->
+<a id="b15-0307"></a>
+
 - First draft of area colours (partly superseded by the final palette): Personal red #e2574c, Knowledge blue #3fa9e0, Projects purple #8a5cc9, Archive yellow #f2b632, Done green #7fb342, Due orange #f08a3c. Ink #1d1b18, paper #fbf8f1, muted #6d665b.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 2. Theme › Letters and fonts</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › Letters and fonts</sub>
 
-<!-- 15-0334 -->
+<a id="b15-0334"></a>
+
 &#91;image: Reference: Nunito against Atkinson Hyperlegible, side by side\]
 
-<!-- 15-0335 -->
+<a id="b15-0335"></a>
+
 Reading letters: Nunito (left) against Atkinson Hyperlegible (right). Picked: Atkinson, "easy to read".
 
-<!-- 15-0337 -->
+<a id="b15-0337"></a>
+
 &#91;image: Reference: which three quick fonts are offered first\]
 
-<!-- 15-0338 -->
+<a id="b15-0338"></a>
+
 Quick fonts. Decided: A, Easy to read, Classic, Handwritten.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 2. Theme › Icons</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › Icons</sub>
 
-<!-- 15-0349 -->
+<a id="b15-0349"></a>
+
 &#91;image: Reference: icon stroke 1.6 or 1.75\]
 
-<!-- 15-0350 -->
+<a id="b15-0350"></a>
+
 Icon stroke. Decided: B, 1.75 (the picture won over the newer document).
 
-<!-- 15-0351 -->
+<a id="b15-0351"></a>
+
 &#91;image: Reference: rail icons for Notebooks and Review\]
 
-<!-- 15-0352 -->
+<a id="b15-0352"></a>
+
 Rail icons. Decided: A, ruled notebook and repeat arrows around a card.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 2. Theme › Spacing, corners and layers</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › Spacing, corners and layers</sub>
 
-<!-- 15-0359 -->
+<a id="b15-0359"></a>
+
 &#91;image: Reference: how round are menus, cards, panels and toasts\]
 
-<!-- 15-0360 -->
+<a id="b15-0360"></a>
+
 Radii. Decided: mixed; menus take B ("this one looks better"), everything else A (cards 20, inputs 8, sheets 24).
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 2. Theme › Motion</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › Motion</sub>
 
-<!-- 15-0368 -->
+<a id="b15-0368"></a>
+
 &#91;image: Reference: one set of motion times or a loose 150 ms\]
 
-<!-- 15-0369 -->
+<a id="b15-0369"></a>
+
 Motion scale. Decided: A, one motion scale.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 2. Theme › Density</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 2. Theme › Density</sub>
 
-<!-- 15-0386 -->
+<a id="b15-0386"></a>
+
 &#91;image: Reference: can Compact mode shrink targets\]
 
-<!-- 15-0387 -->
+<a id="b15-0387"></a>
+
 Compact density. Decided: A, targets stay 44; only spacing tightens.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 3. App screens › The frame</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › The frame</sub>
 
-<!-- 15-0408 -->
+<a id="b15-0408"></a>
+
 &#91;image: Reference: top bar controls, Back and Forward or Undo and Redo\]
 
-<!-- 15-0409 -->
+<a id="b15-0409"></a>
+
 Top bar controls. Decided: A, Undo and Redo at the top left, no Back and Forward. Later replaced by Undo and Redo per device (above).
 
-<!-- 15-0415 -->
+<a id="b15-0415"></a>
+
 &#91;image: Reference: side list width 288 or 264\]
 
-<!-- 15-0416 -->
+<a id="b15-0416"></a>
+
 Side list width. Decided: A, 288 ("a bit bigger, easier to tap").
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 3. App screens › Bars</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 3. App screens › Bars</sub>
 
-<!-- 15-0446 -->
+<a id="b15-0446"></a>
+
 &#91;image: Reference: one set of names for bars\]
 
-<!-- 15-0447 -->
+<a id="b15-0447"></a>
+
 Names. Decided: A, one set of names everywhere.
 
-<!-- 15-0448 -->
+<a id="b15-0448"></a>
+
 &#91;image: Reference: does a held button show its name\]
 
-<!-- 15-0449 -->
+<a id="b15-0449"></a>
+
 Names on hold. Decided: A, hover shows the name with a pen or mouse; a held finger shows nothing for now.
 
-<!-- 15-0468 -->
+<a id="b15-0468"></a>
+
 &#91;image: Reference: tool bar height 64 or 52\]
 
-<!-- 15-0469 -->
+<a id="b15-0469"></a>
+
 Tool bar height. Decided: A, 64.
 
-<!-- 15-0502 -->
+<a id="b15-0502"></a>
+
 &#91;image: Picture: which bottom corner holds the circle, right or left\]
 
-<!-- 15-0503 -->
+<a id="b15-0503"></a>
+
 Circle corner. Decided: A, the right corner (the right thumb reaches it; most iPhone apps put a round button there).
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 6. Approved mock-ups: what was approved and why</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 6. Approved mock-ups: what was approved and why</sub>
 
-<!-- 15-1299 -->
+<a id="b15-1299"></a>
+
 #### 6. Approved mock-ups: what was approved and why
 
-<!-- 15-1300 -->
+<a id="b15-1300"></a>
+
 Each row: what I approved, the conditions I set, and why I likely approved it: Claude's reading of the reason, written so I can correct it later. Where a "why" is wrong, edit it; the corrected reason becomes a rule. Where a later rule in Parts 1 to 3 differs (for example where Undo and Redo sit, or glow), that later rule wins most of the time; the old approvals stay as a record. When planning, or whenever I could confirm it better, ask me first.
 
-<!-- 15-1301 -->
+<a id="b15-1301"></a>
+
 | Mock-up | What was approved, with conditions | Why it was likely approved (Claude's reading, to edit) |
 | --- | --- | --- |
 | Search and Review | "Okay to pass"; fix overlapping image and text in Review's More; the reader bar and drawing bar minimise separately; Listen: hold opens settings only | It kept every function, used familiar patterns, and the flaws were small layout issues, so passing now and fixing in the build was cheaper |
@@ -822,67 +1029,85 @@ Each row: what I approved, the conditions I set, and why I likely approved it: C
 | One smart selection bar | One bar that changes with the selection (text, ink, mixed, pictures), based on the GoodNotes-style box bar; presets Edit and Study; Auto by default, a setting for one fixed bar; every old button still reachable | Fewer bars to learn, my favourite bar as the base, and nothing dropped |
 | Action bar, PC picture | The selection bar named Action bar; Size shows the number; Font shows "Aa"; Colour a filled circle; Paste a split button; Delete the only red | Clear, honest controls whose look shows what they do |
 
-<!-- 15-1302 -->
+<a id="b15-1302"></a>
+
 **Patterns behind the approvals (Claude's reading)**
 
-<!-- 15-1303 -->
+<a id="b15-1303"></a>
+
 - I approve when every old function is kept and something gets simpler.
 
-<!-- 15-1304 -->
+<a id="b15-1304"></a>
+
 - I approve familiar models (GoodNotes, Kindle, Notion) improved with my own wishes, never copied.
 
-<!-- 15-1305 -->
+<a id="b15-1305"></a>
+
 - I approve calm: no loud previews, no repeated hints, no surprise moves.
 
-<!-- 15-1306 -->
+<a id="b15-1306"></a>
+
 - I approve control I can see and undo: live previews, glow, Undo, Reset.
 
-<!-- 15-1307 -->
+<a id="b15-1307"></a>
+
 - I reject too many changes at once (Settings v4).
 
-<!-- 15-1308 -->
+<a id="b15-1308"></a>
+
 - I approve with conditions: small fixes go into the build rather than blocking the picture.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work › Old ideas, new touch</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work › Old ideas, new touch</sub>
 
-<!-- 15-1317 -->
+<a id="b15-1317"></a>
+
 #### Old ideas, new touch
 
-<!-- 15-1318 -->
+<a id="b15-1318"></a>
+
 "Please do not lose the new feature you added. I loved them. They had a touch of Obsidian that I liked."
 
-<!-- 15-1319 -->
+<a id="b15-1319"></a>
+
 - The old app gives ideas, not a copy.
 
-<!-- 15-1320 -->
+<a id="b15-1320"></a>
+
 - When the old app and a newer design differ, which one wins is decided case by case: ask me each time it comes up.
 
-<!-- 15-1321 -->
+<a id="b15-1321"></a>
+
 - New features I liked are never lost when going back to old ideas.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work › Which rule wins</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work › Which rule wins</sub>
 
-<!-- 15-1333 -->
+<a id="b15-1333"></a>
+
 #### Which rule wins
 
-<!-- 15-1334 -->
+<a id="b15-1334"></a>
+
 - The new design (Sketchbook system, its tokens and the approved pictures) wins on a clash.
 
-<!-- 15-1335 -->
+<a id="b15-1335"></a>
+
 - Where the new design is silent, the old app rules apply (principles, quality standard, UI patterns, owner decisions, the old system table).
 
-<!-- 15-1336 -->
+<a id="b15-1336"></a>
+
 - My own newer word always wins over an older document.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work › Clash log (which side won)</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work › Clash log (which side won)</sub>
 
-<!-- 15-1337 -->
+<a id="b15-1337"></a>
+
 #### Clash log (which side won)
 
-<!-- 15-1338 -->
+<a id="b15-1338"></a>
+
 | # | Clash | Won |
 | --- | --- | --- |
 | 1 | violet accent and violet-tinted neutrals vs blue accent and warm paper | new |
@@ -905,201 +1130,263 @@ Each row: what I approved, the conditions I set, and why I likely approved it: C
 | 18 | never delete a look vs Sepia removed | my word |
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work › Recording</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 7. How we work › Recording</sub>
 
-<!-- 15-1339 -->
+<a id="b15-1339"></a>
+
 #### Recording
 
-<!-- 15-1340 -->
+<a id="b15-1340"></a>
+
 - Every decision goes into the design system with its status: settled (decided and locked; build it this way), liked (I liked it, but it is not locked and may still change) or open (not decided yet; needs my answer). My feedback is kept in my own words. Never lose a pick.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › History</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › History</sub>
 
-<!-- 15-1423 -->
+<a id="b15-1423"></a>
+
 #### History
 
-<!-- 15-1424 -->
+<a id="b15-1424"></a>
+
 Looks and rules tried, then removed or replaced.
 
-<!-- 15-1425 -->
+<a id="b15-1425"></a>
+
 - **"Changed by me" markers** on customised settings: removed from principle 11.
 
-<!-- 15-1426 -->
+<a id="b15-1426"></a>
+
 - **"You can undo this."** as the big-delete dialog text: replaced by "Are you sure you want to delete this?"
 
-<!-- 15-1427 -->
+<a id="b15-1427"></a>
+
 - **Pure black in dark mode:** looked at (pure black, black papyrus, black night paper); chose two charcoals instead.
 
-<!-- 15-1428 -->
+<a id="b15-1428"></a>
+
 * **Every old look kept as a theme automatically:** replaced; an old look becomes a theme only on request, otherwise it goes to History.
 
-<!-- 15-1429 -->
+<a id="b15-1429"></a>
+
 * **Touch targets "44 px or more on iPad":** replaced by "44 pt or more", one unit everywhere, matching principle 5. On an iPad both are the same size.
 
-<!-- 15-1430 -->
+<a id="b15-1430"></a>
+
 * **Sepia theme:** removed (my own removal); only Day and Night remain, and a saved "sepia" opens as Day.
 
-<!-- 15-1431 -->
+<a id="b15-1431"></a>
+
 * **Older type scale** (replaced by the Sketchbook scale): display 40/48 700 (greetings, onboarding); title 32/40 700 (page titles); h1 24/32 650 (in-page headings); h2 20/28 600 (sections); h3 17/24 600 (card titles); body 15/24, 16/26 on the page, 400; small 13/20 500 (meta, labels); micro 11/16 600 (group labels, shortcuts).
 
-<!-- 15-1432 -->
+<a id="b15-1432"></a>
+
 * **Older radius table** (replaced by the Sketchbook radius line): inputs, menus and menu rows, small buttons 8; chips inside rows, shortcut keys 6; wells inside cards 14; sidebar, command palette 16; cards, selection bars, panels 20; sheets, dialogs, hero cards 24; buttons, chips, segmented controls pill; toast pill on one line, 14 on two.
 
-<!-- 15-1433 -->
+<a id="b15-1433"></a>
+
 * **Changed control glows once, 700 ms:** replaced by a short ink tick under the control, because Sketchbook has no glow.
 
-<!-- 15-1434 -->
+<a id="b15-1434"></a>
+
 * **App scroll bar with a 22 px gutter and arrows:** replaced by a thin pill on a track, with no arrows, for the Obsidian look.
 
-<!-- 15-1435 -->
+<a id="b15-1435"></a>
+
 * **Undo message for 6 s:** replaced by 8 s for every Undo message, with an Undo icon (more time to tap Undo; Google's Material guide allows 4 to 10 s).
 
-<!-- 15-1436 -->
+<a id="b15-1436"></a>
+
 * **Small dialogs at most 480 wide:** replaced by 420, from the app's own spec; 480 only added empty space on each side.
 
-<!-- 15-1437 -->
+<a id="b15-1437"></a>
+
 * **Two layer lists:** replaced by one numbered list with the pop menu above the dialog. Old Part 2 list: base 0, sticky 10, rail 20, menu 30, modal 40, status bar 50, pills 55, toast 60 (menu below dialog). Old Part 3 list: tab bar, floating bar, drawers, sheet, dialog, pop menu, toast.
 
-<!-- 15-1438 -->
+<a id="b15-1438"></a>
+
 * **Small dialogs, "You can undo this.":** the destructive-action line said a delete shows in danger red with "You can undo this." Replaced by the one wording everywhere, "Are you sure you want to delete \[name\]?"
 
-<!-- 15-1439 -->
+<a id="b15-1439"></a>
+
 - **Sepia in the screen check:** "Every screen is checked in Day, Night and Sepia" became Day and Night, because Sepia was removed from the theme.
 
-<!-- 15-1440 -->
+<a id="b15-1440"></a>
+
 * **One Undo and Redo pair at the top left, hidden by a setting on the PC:** replaced by Undo and Redo per device (iPhone and iPad the same; the PC uses keys only). The brief "Redo beside Undo on the iPhone" change and the split "Undo on the iPhone tool row, Redo in ⋯" are replaced too.
 
-<!-- 15-1441 -->
+<a id="b15-1441"></a>
+
 * **Top bar order with Undo and Redo** ("side bar toggle, panel toggle, Undo and Redo (no Back or Forward), breadcrumbs, …"): Undo and Redo taken out of the top bar order, to match Undo and Redo per device.
 
-<!-- 15-1442 -->
+<a id="b15-1442"></a>
+
 * **Search result "glows when opened":** replaced by a short hand-drawn ink outline that fades after about a second; glow only on themes where it fits. Also offered: no mark at all, and glow everywhere.
 
-<!-- 15-1443 -->
+<a id="b15-1443"></a>
+
 * **Undo and Redo both on the tool bar on the iPhone:** replaced by Undo on the iPhone tool row and Redo in ⋯, which can be added to the row with Customise bar…. The iPad keeps both on the tool bar.
 
-<!-- 15-1444 -->
+<a id="b15-1444"></a>
+
 * **Pinned Action bar with nothing selected shows only ⋯ and ✕ (✕ unpins and hides it):** replaced: the pinned bar stays open, and a separate » button folds it into a small circle (a tap opens it again). Also replaced: "Pinned, it folds into a round pin button when nothing is selected", because the pin and the fold are separate buttons.
 
-<!-- 15-1445 -->
+<a id="b15-1445"></a>
+
 * **Small dialogs with corner radius 24 (from the app spec):** replaced by 20, the same as cards, to match the theme's radius scale (card and dialog 20, sheet 24).
 
-<!-- 15-1446 -->
+<a id="b15-1446"></a>
+
 * **Folded circle "with the pen icon":** replaced by the Mini circle bar showing the icon of the active tool (the pen at first).
 
-<!-- 15-1447 -->
+<a id="b15-1447"></a>
+
 - **"Changed by me" on the customisation screen:** a dot on changed rows; tap it for the default and Reset; a page lists every change. Removed, to match principle 11.
 
-<!-- 15-1448 -->
+<a id="b15-1448"></a>
+
 * Text lines "at most 72 characters wide": replaced by "about 72 characters by default", changing automatically with text size and other reading settings.
 
-<!-- 15-1449 -->
+<a id="b15-1449"></a>
+
 - Overflow "never a sideways scroll": replaced by "prefer a layout with no sideways scroll; use one only when it is really needed".
 
-<!-- 15-1450 -->
+<a id="b15-1450"></a>
+
 * Sketchbook rule 8, "No clouds, no glow, no neon, no AI gloss": replaced by "clouds yes; glow, neon and gloss only where the theme fits" (clouds allowed, glow only where the theme fits such as the galaxy graph at night, never neon, no AI gloss anywhere).
 
-<!-- 15-1451 -->
+<a id="b15-1451"></a>
+
 * Mind map, "Never clouds": replaced by "Clouds are not the default, but there is no rule against them: add them whenever they make a map more interactive and appealing."
 
-<!-- 15-1452 -->
+<a id="b15-1452"></a>
+
 * Mind map recipe, "Paper background; a dark export for Night": replaced by "Drawings follow the theme" (Part 2, Colours).
 
-<!-- 15-1453 -->
+<a id="b15-1453"></a>
+
 * Part 2, Colours, "Sketch drawings stay cream at night. In Night, a sketch drawing keeps its cream paper, like a sheet on a dark desk; no separate dark export unless I ask.": replaced by "Drawings follow the theme": cream by day, the Night theme's colours at night, for every drawing.
 
-<!-- 15-1454 -->
+<a id="b15-1454"></a>
+
 * Part 4, "Where every other picture lives" (a table of picture folders with full paths): folded into one line, "Where pictures live"; the full table stays in Version 1.
 
-<!-- 15-1455 -->
+<a id="b15-1455"></a>
+
 * Journey path drafts turned down: a thin single line with stops crowding together; stops sitting on top of the road with a filled glow over it; small, off-centre icons; pale grey detail text; a name and note in the same colour; soft, blurry crayon swipes behind notes; a left-leaning heading; notes touching the faded road; a road with broken, hatched edges and pencil ticks; green rings for done stops; rough home-drawn icons; a white strip down the middle of the road; an unneeded cloud at the top.
 
-<!-- 15-1456 -->
+<a id="b15-1456"></a>
+
 * Part 2, "Drawings follow the theme": "cream paper and dark ink by day" and "Never a cream day sheet on the Night screen" replaced by "a light paper (the AI's choice from the paper references)" and "Never a light day sheet"; the exact paper is now the AI's choice (cool grey, sketchbook cream, Database warm papers all kept as references).
 
-<!-- 15-1457 -->
+<a id="b15-1457"></a>
+
 * Part 2, Final palette, Night column (warm brown): paper #1f1c19, card #2a2622, side bar #181614, lines #3b352e. Replaced by charcoal, chosen side by side on the night journey drawing: paper #1E1E1E, card #252525, side bar #2A2A2A (a little lighter, as Part 1 says), lines #3A3A3A.
 
-<!-- 15-1458 -->
+<a id="b15-1458"></a>
+
 * Part 4, More visual rules, "Highlight meanings (sample, not approved yet)": approved; "not approved yet" removed.
 
-<!-- 15-1459 -->
+<a id="b15-1459"></a>
+
 - "Where the old app and Obsidian differ, the Obsidian touch wins": replaced by "which one wins is decided case by case, when it comes up".
 
-<!-- 15-1460 -->
+<a id="b15-1460"></a>
+
 * Changed control marked by a short ink tick under it (and before that, a one-time glow): replaced by nothing extra; the control's own change (a switch flipping, a new value) is the proof. Also tried: a "✓ Saved" beside it and a warm paper wash; both turned down as too much.
 
-<!-- 15-1461 -->
+<a id="b15-1461"></a>
+
 - "Scrolling and drawing stay smooth (60 fps)": replaced by up to 120 frames per second where the screen supports it, otherwise 60.
 
-<!-- 15-1462 -->
+<a id="b15-1462"></a>
+
 * Switch knob slides in 280 ms: replaced by about 380 ms, Apple-smooth, with a small stretch while pressed and a soft click, because 280 ms felt too instant.
 
-<!-- 15-1463 -->
+<a id="b15-1463"></a>
+
 - Drop landing "settles calmly, with no snap or jump" (no squeeze), and a bigger squash with a spring-back (about 360 ms): both replaced by a gentle glide plus a small, soft squeeze as it lands (about 300 ms).
 
-<!-- 15-1464 -->
+<a id="b15-1464"></a>
+
 * Text box lifts slightly (scale 1.02) when grabbed: replaced by the same satisfying drop feel as cards, with a smaller lift of 1.05.
 
-<!-- 15-1465 -->
+<a id="b15-1465"></a>
+
 - Drops on fixed timings (a glide of about 280 to 460 ms, then a separate squeeze of 300 to 520 ms) and an ink ripple on landing: replaced by real springs that keep the finger's speed, in one continuous motion, with a squeeze that matches the arrival speed and no ripple, because fixed timings never felt fully smooth. Lists with only a drop line: now both a drop line and a see-through copy.
 
-<!-- 15-1466 -->
+<a id="b15-1466"></a>
+
 * Part 7, Recording, old wording: "Every decision goes into the design system with its date and status (settled, liked or open)." Replaced: status only, with what each status means; no dates, to match Version 2's rule.
 
-<!-- 15-1467 -->
+<a id="b15-1467"></a>
+
 - Part 8, Sources and audit, old wording: Version 1's audit table named each source by its folder path, and its heading and notes carried dates (audit, chat sweep and picture sort, all 7 Dec 2026; the design system file, 28 to 29 Nov). Replaced: sources named in plain words, no paths or dates, to match Version 2's rule. The old paths, in table order: C:\\claude\\obsidian\\docs\\design; C:\\claude\\obsidian\\docs\\DECISIONS.md; C:\\claude\\obsidian\\docs\\owner; C:\\claude\\obsidian\\docs\\design\\validation; C:\\claude\\obsidian\\docs\\design\\app-audit; C:\\claude\\obsidian\\docs\\design\\research\_notes and theme research; C:\\claude\\obsidian\\docs\\design-refs; Downloads\\Priyanshu Test (the vault); Downloads\\learning-notes\\docs\\design; Downloads\\learning-notes\\docs\\plans; Downloads\\learning-notes\\docs\\features. Old file names: DESIGN-SYSTEM.md, round4.html and the Round 4 pick files, CLAUDE.md, design CSS. Picture folders: learning-notes/screenshots, docs/reviews (live-r1 to r7), \*-build-shots, e2e, docs/design/frames, learning-notes/docs/mockups.
 
-<!-- 15-1468 -->
+<a id="b15-1468"></a>
+
 - Version 1's old handoff, "Learning Notes design is complete": its list of sources read and not yet read, and its prompt asking the next AI to sweep the vault and my other projects. Done: that sweep is the audit in Part 8, and the sources it listed as not yet read are all in the table.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › History › Past looks kept for reference</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › History › Past looks kept for reference</sub>
 
-<!-- 15-1469 -->
+<a id="b15-1469"></a>
+
 #### Past looks kept for reference
 
-<!-- 15-1470 -->
+<a id="b15-1470"></a>
+
 Looks I used before and moved out of the rulebook. Kept here so nothing is lost; any of them can come back later as a theme, on request.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › History › Past looks kept for reference › Violet and glass (View A, Learning Notes app)</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › History › Past looks kept for reference › Violet and glass (View A, Learning Notes app)</sub>
 
-<!-- 15-1471 -->
+<a id="b15-1471"></a>
+
 #### Violet and glass (View A, Learning Notes app)
 
-<!-- 15-1472 -->
+<a id="b15-1472"></a>
+
 **Decided:** Sketchbook (View B) is the theme. "View A I used in the past; there are many things I liked in it too. But the purple and glass theme I did not like in comparison to the sketch one." Only the violet and glass parts moved here; View A's other rules (fonts, icons, spacing and corners, motion, component looks, density, 44 pt targets) stay in the rulebook as shared rules.
 
-<!-- 15-1473 -->
+<a id="b15-1473"></a>
+
 &#91;image: Reference: View A violet and glass next to View B Sketchbook\]
 
-<!-- 15-1474 -->
+<a id="b15-1474"></a>
+
 The comparison that led to the decision.
 
-<!-- 15-1475 -->
+<a id="b15-1475"></a>
+
 **Colour (violet)**
 
-<!-- 15-1476 -->
+<a id="b15-1476"></a>
+
 - **Accent:** violet, only for main buttons, selection and focus. Light #6941E0, dark #A08CFF, sepia #5F37D4.
 
-<!-- 15-1477 -->
+<a id="b15-1477"></a>
+
 - **Neutrals:** a faint violet tint (hue about 285) so the whole palette reads as one. Written as oklch with hex fallbacks.
 
-<!-- 15-1478 -->
+<a id="b15-1478"></a>
+
 - **Background wash:** a soft violet-to-blue gradient behind the frame, fixed, never scrolling; plain under reduced transparency.
 
-<!-- 15-1479 -->
+<a id="b15-1479"></a>
+
 - **Meaning colours:** green for good and saved; amber for "hard" and "due soon"; red for Delete and the Review's "Again"; orange for copy selection. Soft fills = the colour at 10 % (light) or 16 % (dark).
 
-<!-- 15-1480 -->
+<a id="b15-1480"></a>
+
 - **Themes:** Day, Night and Sepia; Day the default for everyone. Text selection a soft purple fill with round handles.
 
-<!-- 15-1481 -->
+<a id="b15-1481"></a>
+
 - **Charts:** six colours, chart 1 the accent; heatmaps in five shades of the accent.
 
-<!-- 15-1482 -->
+<a id="b15-1482"></a>
+
 | Token | Use | Light | Dark |
 | --- | --- | --- | --- |
 | canvas | behind everything | #F4F3F8 | #0F0E13 |
@@ -1118,152 +1405,198 @@ The comparison that led to the decision.
 | danger | Delete, "Again" | #C0352B | #FF7A6B |
 | select | copy selection | #C2410C | #FFB454 |
 
-<!-- 15-1483 -->
+<a id="b15-1483"></a>
+
 &#91;image: Reference: default theme, follow the device or Night\]
 
-<!-- 15-1484 -->
+<a id="b15-1484"></a>
+
 Default theme. Decided then: Day for everyone, Night set on my own devices.
 
-<!-- 15-1485 -->
+<a id="b15-1485"></a>
+
 &#91;image: Reference: is Again in Review red, or only Delete\]
 
-<!-- 15-1486 -->
+<a id="b15-1486"></a>
+
 Red. Decided then: B, red for Delete and for the Review's "Again".
 
-<!-- 15-1487 -->
+<a id="b15-1487"></a>
+
 **Glass and depth**
 
-<!-- 15-1488 -->
+<a id="b15-1488"></a>
+
 - **Two glasses:** frame glass (bars, sidebar, menus): 72 % light / 70 % dark fill, blur 16 bars, 20 sidebar, 24 menus. Card glass (cards, selection bars, panels): 88 to 92 % fill, blur 28, with a 1 px top highlight.
 
-<!-- 15-1489 -->
+<a id="b15-1489"></a>
+
 - **Rules:** at most three blurred things on screen; blur never animates; the page is always solid; a "Reduce glass" switch (Automatic / Solid), switching itself when the device slows down.
 
-<!-- 15-1490 -->
+<a id="b15-1490"></a>
+
 - **Glass in other rules:** glass only on the frame, never on the content; menus in frame glass; toasts solid, never glass.
 
-<!-- 15-1491 -->
+<a id="b15-1491"></a>
+
 - **Depth:** level 0 the page; level 1 cards and tiles; level 2 menus and floating sidebar; level 3 dialogs and the command palette.
 
-<!-- 15-1492 -->
+<a id="b15-1492"></a>
+
 - **Liked style at the time:** glassmorphism (frosted, translucent, layered).
 
-<!-- 15-1493 -->
+<a id="b15-1493"></a>
+
 &#91;image: Reference: two glasses, frame and card, or one glass\]
 
-<!-- 15-1494 -->
+<a id="b15-1494"></a>
+
 Glass. Decided then: A, two glasses on purpose.
 
-<!-- 15-1495 -->
+<a id="b15-1495"></a>
+
 **Mixing Sketchbook with glass (tried, not chosen)**
 
-<!-- 15-1496 -->
+<a id="b15-1496"></a>
+
 &#91;image: Reference: Mix 1, glass frame and sketchbook page\]
 
-<!-- 15-1497 -->
+<a id="b15-1497"></a>
+
 Mix 1: glass frame, sketchbook page.
 
-<!-- 15-1498 -->
+<a id="b15-1498"></a>
+
 &#91;image: Reference: Mix 2, solid paper frame, glass only on floating bars\]
 
-<!-- 15-1499 -->
+<a id="b15-1499"></a>
+
 Mix 2: solid paper frame, glass only on floating bars. Decision: no glass at all; Sketchbook only.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › History › Past looks kept for reference › Other looks tried and set aside</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › History › Past looks kept for reference › Other looks tried and set aside</sub>
 
-<!-- 15-1500 -->
+<a id="b15-1500"></a>
+
 #### Other looks tried and set aside
 
-<!-- 15-1501 -->
+<a id="b15-1501"></a>
+
 - **Three switchable themes (first draft):** A, watercolour sketchbook (cream paper, black ink, watercolour strokes behind titles); B, coloured-pencil workshop (pencil-texture paper, bold marker, clouds and journey roads); C, night studio (dark, glass cards over a faint painted graph). Night studio was rejected; the Sketchbook look carried on.
 
-<!-- 15-1502 -->
+<a id="b15-1502"></a>
+
 - **Glass dashboards:** a Power BI style look with dark glass tiles and soft gradients for Home and trackers (liked at the time). Replaced by clean, calm dashboards on paper.
 
-<!-- 15-1503 -->
+<a id="b15-1503"></a>
+
 - **Wasp yellow accent** and the **violet accent** were both dropped for a blue accent taken from my picture references.
 
-<!-- 15-1504 -->
+<a id="b15-1504"></a>
+
 - **Sepia theme:** removed by me; only Day and Night remain (also listed above).
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › History › Past looks kept for reference › Early sketch palette for drawings (replaced)</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › History › Past looks kept for reference › Early sketch palette for drawings (replaced)</sub>
 
-<!-- 15-1505 -->
+<a id="b15-1505"></a>
+
 #### Early sketch palette for drawings (replaced)
 
-<!-- 15-1506 -->
+<a id="b15-1506"></a>
+
 The first Excalidraw sketch kit used cream paper #fdf6e3 and ink #1e1e1e, with accents orange #e8590c, green #2f9e44, blue #1971c2 and an amber highlight #f08c00; the app's violet only as an accent, and red kept for danger. Replaced by the final palette. It came from the plugin's UI/UX designer skill.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › History › Past looks kept for reference › Obsidian base themes I tried (set aside)</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › History › Past looks kept for reference › Obsidian base themes I tried (set aside)</sub>
 
-<!-- 15-1507 -->
+<a id="b15-1507"></a>
+
 #### Obsidian base themes I tried (set aside)
 
-<!-- 15-1508 -->
+<a id="b15-1508"></a>
+
 Liked at first: Wasp (yellow), AnuPpuccin (picture banners), Oat Latte (warm paper); later none of them as a base.
 
-<!-- 15-1509 -->
+<a id="b15-1509"></a>
+
 &#91;image: Theme tried: AnuPpuccin, dark, home\]
 
-<!-- 15-1510 -->
+<a id="b15-1510"></a>
+
 AnuPpuccin, dark, home.
 
-<!-- 15-1511 -->
+<a id="b15-1511"></a>
+
 &#91;image: Theme tried: AnuPpuccin, dark, page\]
 
-<!-- 15-1512 -->
+<a id="b15-1512"></a>
+
 AnuPpuccin, dark, page.
 
-<!-- 15-1513 -->
+<a id="b15-1513"></a>
+
 &#91;image: Theme tried: AnuPpuccin, light, home\]
 
-<!-- 15-1514 -->
+<a id="b15-1514"></a>
+
 AnuPpuccin, light, home.
 
-<!-- 15-1515 -->
+<a id="b15-1515"></a>
+
 &#91;image: Theme tried: AnuPpuccin, light, page\]
 
-<!-- 15-1516 -->
+<a id="b15-1516"></a>
+
 AnuPpuccin, light, page.
 
-<!-- 15-1517 -->
+<a id="b15-1517"></a>
+
 &#91;image: Theme tried: Oat Latte, light, home\]
 
-<!-- 15-1518 -->
+<a id="b15-1518"></a>
+
 Oat Latte, light, home.
 
-<!-- 15-1519 -->
+<a id="b15-1519"></a>
+
 &#91;image: Theme tried: Oat Latte, light, page\]
 
-<!-- 15-1520 -->
+<a id="b15-1520"></a>
+
 Oat Latte, light, page.
 
-<!-- 15-1521 -->
+<a id="b15-1521"></a>
+
 &#91;image: Theme tried: Wasp, dark, home\]
 
-<!-- 15-1522 -->
+<a id="b15-1522"></a>
+
 Wasp, dark, home.
 
-<!-- 15-1523 -->
+<a id="b15-1523"></a>
+
 &#91;image: Theme tried: Wasp, dark, page\]
 
-<!-- 15-1524 -->
+<a id="b15-1524"></a>
+
 Wasp, dark, page.
 
 
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › App behaviour notes</sub>
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › App behaviour notes</sub>
 
-<!-- 15-1566 -->
+<a id="b15-1566"></a>
+
 #### App behaviour notes
 
-<!-- 15-1567 -->
+<a id="b15-1567"></a>
+
 Not part of the design rulebook. Extras about how the app works, found while building this doc, kept here for when I build the app.
 
-<!-- 15-1568 -->
+<a id="b15-1568"></a>
+
 - **Liked and folders:** "Liked doesn't make sense" as a feature of its own. Liked is just one page property, like tags and the other properties Obsidian and the Learning Notes app already have; it sorts and filters like any other property. A folder is where a page lives: "Move to…" changes its place, like a file manager on a computer.
 
-<!-- 15-1569 -->
+<a id="b15-1569"></a>
+
 - **Mind maps:** one of my three daily tools. The layout is automatic, left to right; rearranging means dragging a branch onto another (it becomes the last child) or Alt + arrows; Escape keeps the typed text; "Save as picture" adds a picture below while the map stays editable.

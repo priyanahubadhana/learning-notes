@@ -39,10 +39,25 @@ for f in sorted(glob.glob("notes/*.md")):
         if m: cur = m.group(1); notes.setdefault(cur, []).append((t, [])); continue
         if cur: notes[cur][-1][1].append(line)
 os.makedirs(OUT, exist_ok=True)
+def link_ids(line):
+    def rep(m):
+        i = m.group(1); s2 = place.get(i)
+        if not s2: return m.group(0)
+        nm = [x for x in sections if x[0] == s2][0]
+        return f"[{i}]({fname(*nm)}#b{i})"
+    return re.sub(r"`?\b(\d\d-\d{4})\b`?", rep, line)
+def fmt_note(txt):
+    out = []
+    for line in txt.split("\n"):
+        m = re.match(r"^\s*[-*]?\s*\**(Fit|Plain|Clash|Also|Reason)\**:\**\s*(.*)$", line)
+        if m: out.append(f"- **{m.group(1)}:** {link_ids(m.group(2))}")
+        elif line.strip(): out.append(link_ids(line))
+        else: out.append(line)
+    return "\n".join(out)
 def render(b):
     if b["kind"] == "heading": return "#### " + b["text"].lstrip("#").strip()
     return b["text"]
-fname = lambda sid, names, title: f"{sid}-{names[0]}.md"
+fname = lambda sid, names, title: f"{sid}-{'our-own' if names[0] == '(none)' else names[0]}.md"
 index = []
 for sid, names, title in sections:
     mine = sorted([i for i, s in place.items() if s == sid], key=order.get)
@@ -59,17 +74,19 @@ for sid, names, title in sections:
     body = []
     for t, ls in notes.get(sid, []):
         txt = "\n".join(ls).strip()
-        if txt: body.append(f"{txt}\n\n<sub>Placed by ticket {t}.</sub>")
+        if txt: body.append(f"{fmt_note(txt)}\n\n<sub>Note from ticket {t}.</sub>")
     L.append("\n\n".join(body) if body else "_No note yet._")
-    L += ["", f"## Our workflow, word for word (V3) · {len(mine)} blocks", ""]
+    L += ["", f"## Our workflow, word for word (V3) · {len(mine)} block{'s' if len(mine) != 1 else ''}", ""]
     if not mine: L.append("_No V3 block has this as its main place._")
     last = None
     for i in mine:
-        b = byid[i]; src = TABS[i[:2]] + (f" › {b['path']}" if b["path"] else "")
+        b = byid[i]; tab = TABS[i[:2]]; pth = b["path"].split(" › ") if b["path"] else []
+        if pth and tab.split(" › ")[-1].startswith(pth[0].split(" (")[0]): pth = pth[1:]
+        src = " › ".join([tab] + pth)
         if src != last:
             L += ["", f"<sub>From V3: {src}</sub>", ""]; last = src
         if sid == "S99" and why.get(i): pass
-        L += [f"<!-- {i} -->", render(b), ""]
+        L += [f'<a id="b{i}"></a>', "", render(b), ""]
     if sid == "S99":
         rs = sorted({why[i] for i in mine if why.get(i)})
         if rs: L += ["", "## Why these have no Matt home", ""] + [f"- {r}" for r in rs]

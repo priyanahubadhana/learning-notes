@@ -6,12 +6,12 @@
 
 ## How our workflow fits here
 
-Fit: Use /wait-what when the owner says a message did not land. V3 answers this with the first-grader style: plain words, everyday examples, one idea. V3 has no GLOSSARY.md yet. Re-explain with context, short sentences and the terms used earlier in the chat.
-Plain: Like saying "say that again, slowly" and getting a clear answer.
-Also: 16-0014, 16-0015, 16-0011, 16-0024
-Clash: `16-0011` V3 says replies to me are beginner-friendly, and strict STE is for Claude / Matt's /wait-what says "talk in ASD-STE100 Simplified Technical English" → the combined workflow follows V3; owner decides.
+- **Fit:** Use /wait-what when the owner says a message did not land. V3 answers this with the first-grader style: plain words, everyday examples, one idea. V3 has no GLOSSARY.md yet. Re-explain with context, short sentences and the terms used earlier in the chat.
+- **Plain:** Like saying "say that again, slowly" and getting a clear answer.
+- **Also:** [16-0014](S26-writing-for-agents.md#b16-0014), [16-0015](S26-writing-for-agents.md#b16-0015), [16-0011](S26-writing-for-agents.md#b16-0011), [16-0024](S26-writing-for-agents.md#b16-0024)
+- **Clash:** [16-0011](S26-writing-for-agents.md#b16-0011) V3 says replies to me are beginner-friendly, and strict STE is for Claude / Matt's /wait-what says "talk in ASD-STE100 Simplified Technical English" → the combined workflow follows V3; owner decides.
 
-<sub>Placed by ticket T9.</sub>
+<sub>Note from ticket T9.</sub>
 
 ## Our workflow, word for word (V3) · 0 blocks
 

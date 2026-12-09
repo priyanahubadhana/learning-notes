@@ -6,11 +6,11 @@
 
 ## How our workflow fits here
 
-Fit: V3 has no use for /migrate-to-shoehorn yet. It changes test files in TypeScript, and V3 sets no test library. Use it only if a TypeScript project has many `as` casts in its tests. V3 rules still hold: never weaken, skip or delete a test.
-Plain: A small fix-up tool for one language's tests. We have no such tests yet.
-Also: 04-0047, 01-0055
+- **Fit:** V3 has no use for /migrate-to-shoehorn yet. It changes test files in TypeScript, and V3 sets no test library. Use it only if a TypeScript project has many `as` casts in its tests. V3 rules still hold: never weaken, skip or delete a test.
+- **Plain:** A small fix-up tool for one language's tests. We have no such tests yet.
+- **Also:** [04-0047](S01-ask-matt.md#b04-0047), [01-0055](S11-tdd.md#b01-0055)
 
-<sub>Placed by ticket T9.</sub>
+<sub>Note from ticket T9.</sub>
 
 ## Our workflow, word for word (V3) · 0 blocks
 

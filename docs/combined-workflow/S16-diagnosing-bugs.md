@@ -6,16 +6,17 @@
 
 ## How our workflow fits here
 
-Fit: When a design fault appears, make it happen again on purpose, fix the root cause, then test again. This is the red-first loop.
-Plain: Catch the bug in the act before you fix it.
-Also: `08-0099` tricky-case tests (S11).
+- **Fit:** When a design fault appears, make it happen again on purpose, fix the root cause, then test again. This is the red-first loop.
+- **Plain:** Catch the bug in the act before you fix it.
+- **Also:** [08-0099](S11-tdd.md#b08-0099) tricky-case tests (S11).
 
-<sub>Placed by ticket T3.</sub>
+<sub>Note from ticket T3.</sub>
 
-## Our workflow, word for word (V3) · 1 blocks
+## Our workflow, word for word (V3) · 1 block
 
 
 <sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › The core principles</sub>
 
-<!-- 08-0098 -->
+<a id="b08-0098"></a>
+
 - A fault is made to happen again on purpose, fixed at its root, and tested again.

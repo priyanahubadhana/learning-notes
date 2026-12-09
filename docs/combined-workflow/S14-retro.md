@@ -6,55 +6,65 @@
 
 ## How our workflow fits here
 
-Fit: V3 Feedback Loop batches changes with root cause first; lessons, Toyota habits and "What we dropped" feed the retro.
-Plain: after a build, write down what to do better next time.
+- **Fit:** V3 Feedback Loop batches changes with root cause first; lessons, Toyota habits and "What we dropped" feed the retro.
+- **Plain:** after a build, write down what to do better next time.
 
-<sub>Placed by ticket T1.</sub>
+<sub>Note from ticket T1.</sub>
 
-Fit: After each finished task, add one task-log line (date, model, tokens, rounds, hours); /retro reads it.
-Plain: Ring up each sale on the till so the day's total is true.
+- **Fit:** After each finished task, add one task-log line (date, model, tokens, rounds, hours); /retro reads it.
+- **Plain:** Ring up each sale on the till so the day's total is true.
 
-<sub>Placed by ticket T2.</sub>
+<sub>Note from ticket T2.</sub>
 
 ## Our workflow, word for word (V3) · 22 blocks
 
 
-<sub>From V3: Workflow › Workflow › 8. Feedback Loop</sub>
+<sub>From V3: Workflow › 8. Feedback Loop</sub>
 
-<!-- 01-0060 -->
+<a id="b01-0060"></a>
+
 #### 8. Feedback Loop
 
-<!-- 01-0061 -->
+<a id="b01-0061"></a>
+
 - You test the build yourself and collect your changes.
 
-<!-- 01-0062 -->
+<a id="b01-0062"></a>
+
 - Once all the changes are final, they go back through the cycle as one batch.
 
-<!-- 01-0063 -->
+<a id="b01-0063"></a>
+
 - Start with /in-your-own-words: the AI restates your changes so you can correct them before the batch goes back.
 
-<!-- 01-0064 -->
+<a id="b01-0064"></a>
+
 - The batch re-enters at Explore, which starts by finding the root cause of each problem.
 
-<!-- 01-0066 -->
+<a id="b01-0066"></a>
+
 Skill: /in-your-own-words. Principles: Change in batches.
 
 
-<sub>From V3: Workflow › Workflow › Rules that apply throughout</sub>
+<sub>From V3: Workflow › Rules that apply throughout</sub>
 
-<!-- 01-0088 -->
+<a id="b01-0088"></a>
+
 - **Change in batches.** Feedback is collected and finalised before it re-enters the cycle, not fed in one item at a time.
 
 
-<sub>From V3: Workflow › Workflow › What we dropped</sub>
+<sub>From V3: Workflow › What we dropped</sub>
 
-<!-- 01-0120 -->
+<a id="b01-0120"></a>
+
 #### What we dropped
 
-<!-- 01-0121 -->
+<a id="b01-0121"></a>
+
 Ways of working we tried and stopped, with the reason, so nobody goes back to an old mistake. Design history is in Principles › Design › 7. History and sources.
 
-<!-- 01-0122 -->
+<a id="b01-0122"></a>
+
 | Old way | New way | Why |
 | --- | --- | --- |
 | A confirm sheet answered row by row | One confirm sheet, one yes | Row by row was slow and tiring. Questions are still asked one at a time while deciding; the sheet is only the final read-back. |
@@ -68,43 +78,55 @@ Ways of working we tried and stopped, with the reason, so nobody goes back to an
 | A Grill step inside Explore | Grill is its own phase, after Validation | Plans are questioned once they are finished and checked, and loop back if the questions find problems. |
 
 
-<sub>From V3: Principles › Principles › Toyota habits (for all work)</sub>
+<sub>From V3: Principles › Toyota habits (for all work)</sub>
 
-<!-- 03-0003 -->
+<a id="b03-0003"></a>
+
 #### Toyota habits (for all work)
 
-<!-- 03-0004 -->
+<a id="b03-0004"></a>
+
 These five habits hold for every piece of work, not only apps.
 
-<!-- 03-0005 -->
+<a id="b03-0005"></a>
+
 - **Stop the line when any test is red.** Fix the fault before any other work goes on.
 
-<!-- 03-0006 -->
+<a id="b03-0006"></a>
+
 - **Find the root cause (5 whys).** Ask "why?" until the real cause shows, then fix that cause, not only the symptom.
 
-<!-- 03-0007 -->
+<a id="b03-0007"></a>
+
 - **Small steady improvements (kaizen).**
 
-<!-- 03-0008 -->
+<a id="b03-0008"></a>
+
 - **Standard work for every builder.**
 
-<!-- 03-0009 -->
+<a id="b03-0009"></a>
+
 - **Go and see: the real iPad is the truth.**
 
-<!-- 03-0010 -->
+<a id="b03-0010"></a>
+
 From the learning-notes app's quality standard (owner-approved 11 Nov 2026). Added 9 Dec 2026. The Design tab's Brands list points here.
 
 
-<sub>From V3: Principles › Management › Management › Keep the task log</sub>
+<sub>From V3: Principles › Management › Keep the task log</sub>
 
-<!-- 04-0069 -->
+<a id="b04-0069"></a>
+
 #### Keep the task log
 
-<!-- 04-0070 -->
+<a id="b04-0070"></a>
+
 Keep the task log: one line per finished task, with the date, task, model, tokens, review rounds and hours. It is part of "Done when".
 
-<!-- 04-0071 -->
+<a id="b04-0071"></a>
+
 In plain words: like a café till, a sale only counts once it is rung up, so a task only counts as done once its log line is written.
 
-<!-- 04-0072 -->
+<a id="b04-0072"></a>
+
 From the notes app (docs/metrics/tasks.csv; its log stopped on 23 Nov while work went on to 28 Nov). Added 9 Dec 2026.

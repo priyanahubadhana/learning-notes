@@ -44,4 +44,4 @@ In plain words: Matt's skills are the rooms of a house; our V3 rules are the fur
 | [S34](S34-perfect-docs.md) | /perfect-docs | The target shape of a documentation site | 0 |
 | [S35](S35-software-factory.md) | /software-factory | Running agents as a software factory | 0 |
 | [S36](S36-writing-beats.md) | /writing-beats, /writing-fragments, /writing-shape | Writing prose: beats, fragments, shape | 7 |
-| [S99](S99-(none).md) | — | Our own: V3 material no Matt skill covers (reason required per block group) | 28 |
+| [S99](S99-our-own.md) | — | Our own: V3 material no Matt skill covers (reason required per block group) | 28 |

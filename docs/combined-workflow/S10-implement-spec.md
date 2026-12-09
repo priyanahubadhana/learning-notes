@@ -12,6 +12,11 @@ Also: `04-0019` (S01) holds the review-in-fresh-helper rule.
 
 <sub>Placed by ticket T2.</sub>
 
+Fit: The V2 record says: split design work into small parts, one worker per place, one adviser reviews each batch, then it returns to the owner.
+Plain: Many helpers each do one piece, then one checker reviews.
+
+<sub>Placed by ticket T8.</sub>
+
 ## Our workflow, word for word (V3) · 7 blocks
 
 

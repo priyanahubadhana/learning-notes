@@ -20,6 +20,11 @@ Also: `04-0006` (S08), `04-0036` (S06), `04-0058` (S03), `04-0025` (S26).
 
 <sub>Placed by ticket T2.</sub>
 
+Fit: The V2 record gives two small process rules here: one intro to how we work on design, and "tokens are scarce, say before a big step".
+Plain: A few lines about how we work together and saving tokens.
+
+<sub>Placed by ticket T8.</sub>
+
 ## Our workflow, word for word (V3) · 62 blocks
 
 

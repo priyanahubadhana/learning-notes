@@ -19,6 +19,11 @@ Clash: `05-0007` V3 says Opus writes the tests, Sonnet builds / /implement-spec 
 
 <sub>Placed by ticket T2.</sub>
 
+Fit: Always write tests for the tricky cases first: fast taps, pen versus finger, offline, reload.
+Plain: Test the awkward moments, not only the easy ones.
+
+<sub>Placed by ticket T3.</sub>
+
 Fit: Use the V3 test order (PC, then iPad, then iPhone) and its edge cases (fast taps, Pencil versus finger) as the cases for screen tests.
 Plain: The list of awkward ways a person might tap, so the tests try them.
 

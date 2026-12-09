@@ -18,6 +18,11 @@ Also: `04-0065` is the /plan step.
 
 <sub>Placed by ticket T2.</sub>
 
+Fit: One V2 rule: every task gets a short spec (goal, where, done when, do not touch, report).
+Plain: Each small job gets a short written brief.
+
+<sub>Placed by ticket T8.</sub>
+
 ## Our workflow, word for word (V3) · 13 blocks
 
 

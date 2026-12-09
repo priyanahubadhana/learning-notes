@@ -21,6 +21,11 @@ Also: `04-0061`, `04-0063` (S24); `13-0066` (S24).
 
 <sub>Placed by ticket T2.</sub>
 
+Fit: The V2 record says: ask one question at a time with options and a pick. Never ask "do you like it". Use 3 to 5 feeling words and rounds of 12 items.
+Plain: Ask the owner small, concrete questions, never "do you like it?".
+
+<sub>Placed by ticket T8.</sub>
+
 ## Our workflow, word for word (V3) · 21 blocks
 
 

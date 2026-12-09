@@ -18,6 +18,13 @@ Also: `04-0019` (S01) says the manager reviews once and checks design against th
 
 <sub>Placed by ticket T2.</sub>
 
+Fit: Treat the design rulebook and theme as the repo's documented design standards. The Standards axis checks each changed screen against them. The Spec axis checks the "old features ticked off" list.
+Plain: A checklist the inspector holds up against every new screen, like a building code.
+Clash: `08-0143..08-0162` V3 says every redesigned screen keeps all old functions, and a change is wrong otherwise / Matt's /mp-code-review says "Speculative Generality: ... delete it" and flags code beyond the spec → the combined workflow follows V3; owner decides.
+Also: `09-0030` palette table (S99); `08-0054` one name per thing (S04); `09-0112` feelings become numbers (S24).
+
+<sub>Placed by ticket T3.</sub>
+
 Fit: A reviewer checks every screen against these shared rules: same close button, one toast style, fixed sizes and layers, Day, Night and phone-width check.
 Plain: A checklist an inspector walks through on every screen.
 Also: `10-0451` Day, Night and phone-width check; `10-0291` distinct icons.
@@ -33,6 +40,11 @@ Fit: Check each screen against these V2 record standards: bars, sheets, dialogs,
 Plain: A reviewer uses this list to check that every screen follows the same look and behaviour rules.
 
 <sub>Placed by ticket T7.</sub>
+
+Fit: The V2 record gives the standards a reviewer checks screens against: the design checklist, chart rules, "same product, new look keeps every feature", and Nielsen's ten for self-review. Check the Spec axis with these.
+Plain: The list used to check that a screen looks right and loses nothing.
+
+<sub>Placed by ticket T8.</sub>
 
 ## Our workflow, word for word (V3) · 1042 blocks
 

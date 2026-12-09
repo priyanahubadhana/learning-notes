@@ -12,6 +12,11 @@ Also: `04-0067` reminders.
 
 <sub>Placed by ticket T2.</sub>
 
+Fit: The V2 record says how to show choices to the owner: picture next to the note, picker pages with hearts, pages made as private artifacts, add to the doc only after a yes.
+Plain: How we show the owner pictures to choose from and write down the answer.
+
+<sub>Placed by ticket T8.</sub>
+
 ## Our workflow, word for word (V3) · 28 blocks
 
 

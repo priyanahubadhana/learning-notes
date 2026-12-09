@@ -26,6 +26,11 @@ Clash: `14-0114` V3 keeps the handoff inside the design doc / Matt's /handoff sa
 
 <sub>Placed by ticket T5.</sub>
 
+Fit: The V2 handoff block lists what is done, what is next, the working rules for the doc and the start prompt for the next chat. It is the V2 record of a handoff.
+Plain: The note that told the next chat where to continue.
+
+<sub>Placed by ticket T8.</sub>
+
 ## Our workflow, word for word (V3) · 83 blocks
 
 

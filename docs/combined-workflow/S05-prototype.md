@@ -13,6 +13,13 @@ Also: `12-0044` (S04), `13-0035` (S12).
 
 <sub>Placed by ticket T2.</sub>
 
+Fit: Use these blocks as input when a UI prototype explores looks. Give each variant the Sketchbook look, the "what to avoid" list and the liked references. Keep the variants structurally different.
+Plain: A mood board you hand to the designer before they sketch three options.
+Clash: `08-0149..08-0154` V3 says "Never delete a look": keep the old look as a theme or in History / Matt's /prototype says "throwaway code" and "throw the rest away" (UI.md) → the combined workflow follows V3; owner decides.
+Also: `08-0223..08-0231` quality bar (S12); `09-0030` palette (S99).
+
+<sub>Placed by ticket T3.</sub>
+
 Fit: Explore a screen look as pictures first; the owner picks, then V3 records the approved picture, the choice and its reason.
 Plain: Like trying paint swatches on the wall before you paint the room.
 Clash: `10-0355` V3 says "No picture, no build: every new screen part is drawn and approved" / Matt's /prototype says "Build a throwaway prototype" (code, not pictures) → the combined workflow follows V3: draw and approve first, then code; owner decides.
@@ -37,6 +44,12 @@ Fit: Use these V2 record rules when you explore a UI or visual. Show screens and
 Plain: Before building a screen, draw it and look. These pages remember which pictures the owner loved or rejected.
 
 <sub>Placed by ticket T7.</sub>
+
+Fit: The V2 record holds the look explorations: galaxy, banners, journey path, taste pictures, reference galleries, diagram version tests and drawing tools. Make each look as a sample the owner approves first. Keep today's look as a "Classic" view.
+Plain: The pictures and looks we tried before building a screen, and the tools for drawing them.
+Clash: `15-1375` V3 says today's look stays as the view "Classic", and new looks are added as views / Matt's /prototype says "The main branch keeps only the validated decision." → the combined workflow follows V3; owner decides.
+
+<sub>Placed by ticket T8.</sub>
 
 ## Our workflow, word for word (V3) · 1106 blocks
 

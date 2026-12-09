@@ -6,7 +6,11 @@
 
 ## How our workflow fits here
 
-_No note yet._
+Fit: When a design fault appears, make it happen again on purpose, fix the root cause, then test again. This is the red-first loop.
+Plain: Catch the bug in the act before you fix it.
+Also: `08-0099` tricky-case tests (S11).
+
+<sub>Placed by ticket T3.</sub>
 
 ## Our workflow, word for word (V3) · 1 blocks
 

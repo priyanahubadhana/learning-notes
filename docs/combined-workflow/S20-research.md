@@ -16,6 +16,11 @@ Plain: Like a footnote list at the end of a book: where each rule came from.
 
 <sub>Placed by ticket T5.</sub>
 
+Fit: The V2 record holds the research behind the design method, the table of sources checked and how the diagram version test began. Cite these as the primary record.
+Plain: Where the design rules came from and how well each source was checked.
+
+<sub>Placed by ticket T8.</sub>
+
 ## Our workflow, word for word (V3) · 81 blocks
 
 

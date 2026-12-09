@@ -16,6 +16,11 @@ Plain: One worker, one job card, one checker.
 
 <sub>Placed by ticket T2.</sub>
 
+Fit: The V2 record says how to build the look into a product: share tokens, not component code; new look behind an on/off switch.
+Plain: How to put the chosen look into the real app safely.
+
+<sub>Placed by ticket T8.</sub>
+
 ## Our workflow, word for word (V3) · 18 blocks
 
 

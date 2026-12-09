@@ -16,6 +16,11 @@ Plain: Short notes, pointing to the full file, like a sticky note on a folder.
 
 <sub>Placed by ticket T2.</sub>
 
+Fit: Write every text for the owner in plain words: sentence case, short rules of about twelve words, specific names. These rules also govern how Claude words skills and CLAUDE.md.
+Plain: Talk to the owner the way you would to a friend, not in jargon.
+
+<sub>Placed by ticket T3.</sub>
+
 Fit: Claude picks a diagram by the reader's main need, draws it in the approved style, and writes the doc by V3's working rules.
 Plain: Choose the picture that makes the reader understand fastest, then draw it neatly in our house style.
 Also: 11-0166..0167 (outside diagram skill) is in S27; 11-0291..0303 is in S99.

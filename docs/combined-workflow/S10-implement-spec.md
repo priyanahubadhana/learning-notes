@@ -8,6 +8,13 @@
 
 _No note yet._
 
-## Our workflow, word for word (V3) · 0 blocks
+## Our workflow, word for word (V3) · 2 blocks
 
-_No V3 block has this as its main place._
+
+<sub>From V3: Design › 6. How we work on design › 6. How we work › Same product, new look › How design work is done</sub>
+
+<!-- 13-0062 -->
+#### How design work is done
+
+<!-- 13-0063 -->
+- Divide the work into smaller parts; several strong worker agents, then an advisor agent reviews, then it comes back to me, so no context is lost.

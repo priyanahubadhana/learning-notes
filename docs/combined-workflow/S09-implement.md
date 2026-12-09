@@ -6,8 +6,63 @@
 
 ## How our workflow fits here
 
-_No note yet._
+Fit: V3 Execute builds per ticket, commits after each pass, and names any changed approach.
+Plain: build one piece, save, repeat.
 
-## Our workflow, word for word (V3) · 0 blocks
+<sub>Placed by ticket T1.</sub>
 
-_No V3 block has this as its main place._
+## Our workflow, word for word (V3) · 15 blocks
+
+
+<sub>From V3: Workflow › Workflow › 6. Execute</sub>
+
+<!-- 01-0041 -->
+#### 6. Execute
+
+<!-- 01-0042 -->
+- The AI builds, tests, reviews and fixes.
+
+<!-- 01-0043 -->
+- Microspecs fix what each behaviour does. Within those limits the AI chooses how to build it. Where an approach you've already tried and tested hasn't met your criteria, it picks what works best.
+
+<!-- 01-0044 -->
+- When the AI changes approach, it says so in its review, so surprises are easy to catch.
+
+<!-- 01-0045 -->
+- Review here means the AI verifying its own work as it builds. The Final Audit Check is separate.
+
+<!-- 01-0046 -->
+- After each ticket passes its tests, the AI saves a code commit with a short note, so any change can be rolled back to the last working version.
+
+<!-- 01-0047 -->
+Skill: /to-spec. Principles: Fresh chats at about 150,000 tokens; /to-spec tickets; Definitive on what, flexible on how; How Claude decides.
+
+
+<sub>From V3: Workflow › Workflow › Future</sub>
+
+<!-- 01-0094 -->
+#### Future
+
+<!-- 01-0095 -->
+Ideas to try later, not part of the workflow yet.
+
+<!-- 01-0096 -->
+- **Shortcut for trivial fixes.** A tiny fix, such as a typo, goes straight to Execute instead of round the whole loop.
+
+
+<sub>From V3: Design › 6. How we work on design › 6. How we work › Same product, new look › Building the look into a product</sub>
+
+<!-- 13-0081 -->
+#### Building the look into a product
+
+<!-- 13-0082 -->
+- Tokens to Obsidian: a CSS snippet mapping tokens onto Obsidian's variables for light and dark, no !important, with Style Settings switches; the new look behind an on/off switch, the old look one tap away.
+
+<!-- 13-0083 -->
+- Tokens to a web app: the same tokens file (or design-token JSON via Style Dictionary). Share tokens, not component code.
+
+<!-- 13-0084 -->
+- Each task: a short spec (goal, where, done when, do not touch, report); a builder builds; the manager reviews once against the spec and the approved picture.
+
+<!-- 13-0085 -->
+- One worker per place, one adviser per batch.

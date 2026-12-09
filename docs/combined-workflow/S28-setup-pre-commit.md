@@ -6,8 +6,15 @@
 
 ## How our workflow fits here
 
-_No note yet._
+Fit: V3 full checks on every save work like a pre-commit gate.
+Plain: a gatekeeper at every door.
 
-## Our workflow, word for word (V3) · 0 blocks
+<sub>Placed by ticket T1.</sub>
 
-_No V3 block has this as its main place._
+## Our workflow, word for word (V3) · 1 blocks
+
+
+<sub>From V3: Workflow › Workflow › Rules that apply throughout</sub>
+
+<!-- 01-0090 -->
+- **Full checks every time work is saved.** In the learning notes app the full checks ran only at night, so problems piled up for days and 26 failures turned up at once. Now they run on every save, in parallel.

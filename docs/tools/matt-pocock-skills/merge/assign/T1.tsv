@@ -1,0 +1,41 @@
+# T1 assignments
+01-0001..01-0007	S01	Cycle overview and goal: the map of phases and loops
+01-0008..01-0014	S02	Explore phase: idea finding and root-cause start
+01-0015..01-0020	S07	Spec-first goal, features, tests, images
+01-0021..01-0022	S08	Microspecs are small atomic tickets
+01-0023	S12	Done-when-proven is proof at verification
+01-0024..01-0029	S07	Spec skill line and Validation of specs
+01-0030..01-0034	S02	Grill phase is grill-with-docs
+01-0035..01-0040	S08	Plan commit before tickets are built
+01-0041..01-0047	S09	Execute builds ticket by ticket with commits
+01-0048..01-0054	S12	Verification checks and proof before done
+01-0055..01-0056	S11	Separate test writer and two check layers
+01-0057..01-0059	S12	Built/Passes labels, phase test, verify skill
+01-0060..01-0064	S14	Feedback loop batches changes, learning step
+01-0065	S13	One-way or two-way door call
+01-0066	S14	Feedback loop skill and principle line
+01-0067..01-0079	S12	Final Audit is the whole-build review
+01-0080..01-0082	S13	Install with door rule, like shipping a PR
+01-0083..01-0086	S01	AI management, fresh chats, phase boundaries
+01-0087	S07	Spec first rule
+01-0088	S14	Change in batches
+01-0089	S26	Checking skills before installing them
+01-0090	S28	Full checks on every save, like pre-commit
+01-0091	S01	Principles in every phase pointer
+01-0092..01-0093	S12	UI lessons are checked at Polish audit
+01-0094..01-0096	S09	Trivial fix shortcut goes straight to Execute
+01-0097..01-0098	S01	Open questions about cycle shape
+01-0099..01-0119	S26	How we build a skill
+01-0120..01-0122	S14	What we dropped is lessons learned
+02-0001..02-0003	S01	Skills table maps skills to phases
+02-0004..02-0006	S03	in-your-own-words restates the goal first
+02-0007	S26	Planned design skills are skill authoring
+03-0001..03-0002	S01	Principles overview of the cycle
+03-0003..03-0010	S14	Toyota habits: kaizen and root cause
+16-0001..16-0002	S26	How Claude talks to me intro
+16-0003..16-0008	S06	Status updates are handoffs to the owner
+16-0009..16-0016	S26	STE and two-layer writing rules
+16-0017..16-0023	S03	Question asking rules, one at a time
+16-0024..16-0035	S26	Visuals and copy-paste are writing rules
+16-0036..16-0037	S12	Owner test steps at Verification
+16-0038..16-0039	S01	Token budget and size check before big steps

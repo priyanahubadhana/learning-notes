@@ -1,0 +1,56 @@
+# T4 assignments, blocks 10-0001..10-0581
+10-0001..10-0003	S05	Title and intro of the screen set: look and layout
+10-0004..10-0016	S07	What rail and top bar must do
+10-0017..10-0018	S05	Picture and decided look choice
+10-0019..10-0023	S07	What side bar and panel must do
+10-0024..10-0047	S05	Side bar look, references, final pictures
+10-0048..10-0050	S07	Scroll rule and Bars heading
+10-0051..10-0058	S04	Bar names and name decisions
+10-0059..10-0076	S07	Tool bar behaviour the screen must have
+10-0077..10-0078	S05	Decided look: tool bar height
+10-0079..10-0083	S07	Tool bar editing and layout behaviour
+10-0084..10-0085	S05	Feature picture
+10-0086..10-0102	S07	Tool bar while writing; iPhone circle behaviour
+10-0103..10-0113	S05	Pictures and decided circle corner
+10-0114..10-0124	S07	Floating bar rulebook and Action bar behaviour
+10-0125..10-0132	S05	Close-up pictures of bars
+10-0133..10-0146	S07	Moving, docking, pinning behaviour
+10-0147..10-0154	S05	Screenshots of docking states
+10-0155..10-0180	S07	Customise bar, hold menu, selection bars behaviour
+10-0181..10-0189	S05	Reference apps to learn from, not copy
+10-0190..10-0199	S12	Closing and More: same-everywhere rules to check
+10-0200..10-0201	S05	Decided look: More control
+10-0202..10-0206	S12	More sheet fixed rules a reviewer checks
+10-0207..10-0214	S05	Decided sheet look and loved sheet screens
+10-0215..10-0217	S07	What the Page sheet must hold
+10-0218..10-0226	S12	Dialog and pop-up standards to check
+10-0227..10-0230	S05	Loved pop-up screens
+10-0231..10-0233	S07	What the slash list must do
+10-0234..10-0242	S12	Toast rules to check
+10-0243..10-0244	S05	Decided toast look
+10-0245..10-0249	S12	Calm message and recording pill rules
+10-0250..10-0254	S12	Fixed sizes, breakpoints, layers to check
+10-0255..10-0266	S05	Layer and size pictures with decided values
+10-0267..10-0268	S12	Customising pattern rule
+10-0269..10-0274	S05	Style preset references
+10-0275..10-0280	S12	Touch and layer rules to check
+10-0281..10-0285	S07	Device and Obsidian behaviour the screens must keep
+10-0286	S11	Test order and edge cases for tests
+10-0287..10-0288	S05	Picture of iPhone fold in Obsidian
+10-0289..10-0290	S07	Tools and menus section lead
+10-0291	S12	Icon distinctness rule to check
+10-0292..10-0306	S07	Menus, search, shortcuts, database behaviour
+10-0307..10-0323	S05	Inspiration patterns and verdicts on explored screens
+10-0324..10-0330	S07	Owner words on what each area must do
+10-0331..10-0332	S05	Paper look choice and disliked looks
+10-0333..10-0336	S04	Names of what products already have
+10-0337..10-0349	S07	Customisation screen and tabs behaviour
+10-0350..10-0351	S05	Screen looks table
+10-0352..10-0354	S07	View, streak, AI label rules
+10-0355	S05	Picture before build: explore look first
+10-0356..10-0370	S05	Screen reference ideas
+10-0371..10-0413	S07	Comments, boards, screens in detail, small details
+10-0414..10-0450	S07	Mock-up comments and chat wishes as screen needs
+10-0451	S12	Day, Night, phone-width check for every screen
+10-0452..10-0458	S99	Owner note-making style; no Matt skill covers it
+10-0459..10-0581	S05	Approved and loved screen pictures

@@ -8,6 +8,13 @@
 
 _No note yet._
 
-## Our workflow, word for word (V3) · 0 blocks
+## Our workflow, word for word (V3) · 2 blocks
 
-_No V3 block has this as its main place._
+
+<sub>From V3: Design › 4. Visuals › 4. Visuals › How the AI picks a diagram › My visual principle</sub>
+
+<!-- 11-0166 -->
+**Diagram skill: coleam00/excalidraw-diagram-skill (read 9 Dec 2026; safe to install).** Change three settings before use. Lines: use roughness 1 or 2 and Excalifont, not the skill's straight lines and code font. Paper: always draw on the default paper already chosen, warm cream by day and charcoal at night. Every app lets the user change the paper in Settings (for example dotted, lined, plain white, yellowish or dark), so drawings never pick their own paper. Colours: replace the skill's colour file with the final palette (Part 2).
+
+<!-- 11-0167 -->
+**Our own copy of the skill.** Do not install the original and edit it in place. Learn from everything the skill offers now, then make our own copy of it (a fork) that holds all our changes: lines, paper, colours and the box style. Use our copy in Claude Code and in our own apps. Keep the original's licence file in the copy. Updates to the original never change our copy; we check them by hand and take only what we want.

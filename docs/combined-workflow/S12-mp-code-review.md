@@ -6,6 +6,12 @@
 
 ## How our workflow fits here
 
+Fit: V3 Verification and the 10-check Final Audit are the review in a fresh chat; Built is set by program, Passes by owner.
+Plain: a fresh inspector checks the whole house, not the builder.
+Also: 01-0023 (done when proven), 16-0037 (test steps for owner).
+
+<sub>Placed by ticket T1.</sub>
+
 Fit: The V2 record lists design standards. Check each screen against them: 44 pt targets, one Undo, no lost feature, tokens, motion, bars. This is the V2 record; it feeds the Standards axis.
 Plain: These are the design rules a reviewer holds every screen up against.
 
@@ -16,7 +22,375 @@ Plain: A reviewer uses this list to check that every screen follows the same loo
 
 <sub>Placed by ticket T7.</sub>
 
-## Our workflow, word for word (V3) · 647 blocks
+## Our workflow, word for word (V3) · 755 blocks
+
+
+<sub>From V3: Workflow › Workflow › 2. Spec-first preparation</sub>
+
+<!-- 01-0023 -->
+**Done when proven.** A feature counts as done only when it is proven: it passes the AI's own technical tests, and the AI has used it the way a real person would. For the book reader, the AI opens a PDF or EPUB, reads through it and confirms reading is smooth. The proof is planned here, alongside the tests.
+
+
+<sub>From V3: Workflow › Workflow › 7. Verification</sub>
+
+<!-- 01-0048 -->
+#### 7. Verification
+
+<!-- 01-0049 -->
+A separate loop right after Execute. Nothing is called done without proof.
+
+<!-- 01-0050 -->
+- **Spec checks:** each spec feature works as the spec says.
+
+<!-- 01-0051 -->
+- **The AI's own tests:** the technical tests the AI decides on all pass.
+
+<!-- 01-0052 -->
+- **User testing:** the AI uses the build the way a real person would, such as opening a book and reading through it.
+
+<!-- 01-0053 -->
+- Anything that fails goes back to Execute.
+
+<!-- 01-0054 -->
+- Skill: /verify, which makes the AI run the checks and show proof before saying "done".
+
+<!-- 01-0057 -->
+- **Two labels.** "Built" is set by a program, once the work is merged and every check passes. "Passes" is set only by you, after your own test.
+
+<!-- 01-0058 -->
+- **Your test at the end of each phase.** One big-picture test on the real device per phase, not per task. The user-based tests in each spec cover most of it before you get there.
+
+<!-- 01-0059 -->
+Skill: /verify. Principles: User-based tests; Done when proven.
+
+
+<sub>From V3: Workflow › Workflow › 9. Final Audit Check</sub>
+
+<!-- 01-0067 -->
+#### 9. Final Audit Check
+
+<!-- 01-0068 -->
+The last check once the feedback loops are finished. It checks the finished build as a whole, in a fresh chat that didn't build it, so the AI isn't marking its own homework. Ten checks, run by the AI in one fresh chat. It ends with a short report, pass or fail for each check with proof, and you decide whether to install.
+
+<!-- 01-0069 -->
+1. **Every test together.** Re-run all spec, technical and user tests on the finished build, to catch anything a later ticket broke.
+
+<!-- 01-0070 -->
+2. **Against the goal.** Compare the result with the original goal and reference images, not only the specs.
+
+<!-- 01-0071 -->
+3. **Security.** Look for hardcoded passwords and API keys, scan outside packages for known problems, and confirm every screen or action that needs a login checks for one.
+
+<!-- 01-0072 -->
+4. **Privacy.** List what data the app stores and which permissions it asks for. For mobile apps, use the OWASP MASVS checklist. Privacy by default, secure inputs (from the notes app's quality standard, added 9 Dec 2026).
+
+<!-- 01-0073 -->
+5. **Speed and stability.** Check speed, memory over a long session and crashes, with no slowdown against the last version. Book reader example: leave the app for five minutes, come back and check it kept your page.
+
+<!-- 01-0074 -->
+6. **Accessibility.** Screen readers, larger text and good contrast.
+
+<!-- 01-0075 -->
+7. **Polish.** The UI lessons are applied everywhere.
+
+<!-- 01-0076 -->
+8. **A way back.** Know exactly how to return to the last working version before installing.
+
+<!-- 01-0077 -->
+9. **Fresh eyes.** Run the audit in a new chat that didn't build the app.
+
+<!-- 01-0078 -->
+10. **Lessons.** Add anything new to this workflow doc.
+
+<!-- 01-0079 -->
+Skills: /code-review, /security-review, /design-check (checks screens against a DESIGN.md holding the UI lessons; the existing /design makes new designs and doesn't do this). Each tool adds its own checks: for the video tool, export quality and file formats replace app store rules. The Polish check covers every Design principle.
+
+
+<sub>From V3: Workflow › Workflow › UI lessons for the app</sub>
+
+<!-- 01-0092 -->
+#### UI lessons for the app
+
+<!-- 01-0093 -->
+Empty states tell the user what to do next; labels are short and in sentence case; don't rely on browser pop-ups for confirmations. These are the Design principles (full text below).
+
+
+<sub>From V3: Design › 3. App screens › 3. App screens › The frame › More, sheets, dialogs and menus</sub>
+
+<!-- 10-0190 -->
+#### More, sheets, dialogs and menus
+
+<!-- 10-0191 -->
+**Closing, the same everywhere**
+
+<!-- 10-0192 -->
+- Every menu, pop-up and dialog has a ✕ to close it.
+
+<!-- 10-0193 -->
+- Pop-ups: one open at a time; the ✕ is 44 px; they close on choosing, on a tap outside, on Esc or on scroll.
+
+<!-- 10-0194 -->
+- Cards and sheets are a layer: taps inside never reach the page; the first tap outside only closes.
+
+<!-- 10-0195 -->
+- An edit or layout mode has ✓ to keep, ✕ to cancel and a Reset. Done and Delete must be easy to see; a Done with no purpose is removed.
+
+<!-- 10-0196 -->
+- Every typing field inside the app (search and the like, not the page itself) gets a ✕ to clear it, because Pencil typos are common.
+
+<!-- 10-0197 -->
+- Reminder boxes have a ✕ that offers "Remind me later" and "Don't remind me", both undoable.
+
+<!-- 10-0198 -->
+**More**
+
+<!-- 10-0199 -->
+- One control per screen, last, with ▾, ending in "Customise bar…".
+
+<!-- 10-0202 -->
+**More sheet**
+
+<!-- 10-0203 -->
+- A fixed box, 376 wide, whose size never depends on content.
+
+<!-- 10-0204 -->
+- ✕ top left, ✓ top right.
+
+<!-- 10-0205 -->
+- Pick on top, edit below. Nothing changes until ✓.
+
+<!-- 10-0206 -->
+- The page stays visible beside it for live previews.
+
+<!-- 10-0218 -->
+**Small dialogs**
+
+<!-- 10-0219 -->
+- Centred, at most 420 wide, corner radius 20 (the same as cards).
+
+<!-- 10-0220 -->
+- ✕ top right; title 17 px.
+
+<!-- 10-0221 -->
+- Footer: Cancel plus one action on the right.
+
+<!-- 10-0222 -->
+- A destructive action is in danger red and asks "Are you sure you want to delete \[name\]?", as in principle 7.
+
+<!-- 10-0223 -->
+- Enter confirms, Esc cancels.
+
+<!-- 10-0224 -->
+**Pop menus and pop-ups**
+
+<!-- 10-0225 -->
+- 44 px rows, icon and words; danger items last, after a divider.
+
+<!-- 10-0226 -->
+- An explanation (like "Built from") opens as a pop-up over the page, never by replacing the page, so I don't lose where I was.
+
+
+<sub>From V3: Design › 3. App screens › 3. App screens › The frame › Toasts and messages</sub>
+
+<!-- 10-0234 -->
+#### Toasts and messages
+
+<!-- 10-0235 -->
+**Toasts**
+
+<!-- 10-0236 -->
+- A pill at the bottom right, on every device, with ✕ and Undo. One at a time.
+
+<!-- 10-0237 -->
+- Only for Undo and problems, never a plain "done".
+
+<!-- 10-0238 -->
+- A plain message stays 2.6 s. A message with Undo stays 8 s, and every Undo message carries an Undo icon.
+
+<!-- 10-0239 -->
+- Map and graph-like views keep their side Undo and Redo buttons; everything else uses the 8-second Undo message.
+
+<!-- 10-0240 -->
+- A full pill on one line; corner 14 on two lines.
+
+<!-- 10-0241 -->
+- A toast never replaces an Undo toast, and never covers a title or a sheet footer.
+
+<!-- 10-0242 -->
+- Bottom-right stack, from low to high: status bar, then pills, then toast.
+
+<!-- 10-0245 -->
+**Calm problem messages**
+
+<!-- 10-0246 -->
+- A refused paste says "Couldn't paste. Try again." and nothing changes.
+
+<!-- 10-0247 -->
+- A refused camera shows one plain line, "Allow the camera in Settings", with how to do it.
+
+<!-- 10-0248 -->
+**The recording pill**
+
+<!-- 10-0249 -->
+- It can never be folded away or dismissed, because it is the proof the microphone is on.
+
+
+<sub>From V3: Design › 3. App screens › 3. App screens › The frame › Sizes</sub>
+
+<!-- 10-0250 -->
+#### Sizes
+
+<!-- 10-0251 -->
+The frame uses one small set of fixed sizes, all in px.
+
+<!-- 10-0252 -->
+| Part | Size (px) |
+| --- | --- |
+| Side rail | 56 wide |
+| Top bar | 52 high |
+| Side bar | 288 wide |
+| Panel | 264 wide |
+| Tool bar | 64 high |
+| Tab bar | 56 high |
+| Floating bar | 760 wide at most |
+| Sheet | 376 wide |
+| Small dialog | 420 wide at most |
+| Command palette | 640 wide |
+| Phone screen | built for 390 wide or wider |
+| Tap target | 44 at least |
+| Gap | 12 |
+
+<!-- 10-0253 -->
+**Breakpoints:** two only, 640 (phone) and 1180 (wide).
+
+<!-- 10-0254 -->
+**Layers, low to high:** base 0, sticky 10, rail and tab bar 20, floating bar 25, drawers 30, sheet 35, dialog 40, pop menu 45, status bar 50, pills 55, toast 60. A menu opened inside a dialog shows on top of it. While a dialog is open, the page behind it is dimmed and locked, so a stray tap selects nothing there; a tap outside an open menu closes only the menu.
+
+
+<sub>From V3: Design › 3. App screens › 3. App screens › The frame › Customising: one pattern everywhere</sub>
+
+<!-- 10-0267 -->
+#### Customising: one pattern everywhere
+
+<!-- 10-0268 -->
+Tap the thing, a ✎ or ⋯ appears, a 376 px card opens beside it, the card changes only that thing, one Undo. Used by boxes, pages, dashboard blocks, bars, views and Home.
+
+
+<sub>From V3: Design › 3. App screens › 3. App screens › The frame › Touch, layers and cards</sub>
+
+<!-- 10-0275 -->
+#### Touch, layers and cards
+
+<!-- 10-0276 -->
+- Every Pencil feature works with Scribble on; turning Scribble off is never the fix.
+
+<!-- 10-0277 -->
+- Resize handles sit outside the box; their hit area never covers the text.
+
+<!-- 10-0278 -->
+- Cards and sheets are a layer: taps inside never reach the page; the first outside tap only closes.
+
+<!-- 10-0279 -->
+- An overflow arrow gets its own slot, never over a control.
+
+<!-- 10-0280 -->
+Undo and Redo, the Action bar and the bottom-right stack have their rules under The frame, Bars, and Toasts and messages.
+
+
+<sub>From V3: Design › 3. App screens › 3. App screens › The frame › Tools and menus</sub>
+
+<!-- 10-0291 -->
+- Distinct icons for Pen, Pencil, Marker and Highlighter.
+
+
+<sub>From V3: Design › 3. App screens › 3. App screens › The frame › From my chats</sub>
+
+<!-- 10-0451 -->
+- Every screen is checked in Day and Night and at phone width; things I noticed then: the Night highlight was too faint, the settings were cramped, the jump chips were misaligned.
+
+
+<sub>From V3: Design › 6. How we work on design › 6. How we work › Same product, new look › Checklist for every design and review</sub>
+
+<!-- 13-0035 -->
+#### Checklist for every design and review
+
+<!-- 13-0036 -->
+- [ ] Every colour, size, radius, layer and motion value comes from the tokens; nothing typed by hand.
+
+<!-- 13-0037 -->
+- [ ] Every old function of this area has a place; none is dropped.
+
+<!-- 13-0038 -->
+- [ ] The picture for this screen is approved before the build.
+
+<!-- 13-0039 -->
+- [ ] The look matches the approved picture; where the picture is silent, the rules decide.
+
+<!-- 13-0040 -->
+- [ ] Nothing hover-only.
+
+<!-- 13-0041 -->
+- [ ] Every control is 44 pt or more and works by click, key, finger and Pencil (Scribble on).
+
+<!-- 13-0042 -->
+- [ ] Danger uses the wine red with an icon and a word; the Personal red is not danger.
+
+<!-- 13-0043 -->
+- [ ] Colour is never the only signal; every text pair passes WCAG AA.
+
+<!-- 13-0044 -->
+- [ ] Control edges use the strong line colour.
+
+<!-- 13-0045 -->
+- [ ] Motion uses the tokens; nothing animates while typing or drawing; reduced motion works.
+
+<!-- 13-0046 -->
+- [ ] Each change has one Undo; toasts only for Undo and problems.
+
+<!-- 13-0047 -->
+- [ ] Customising follows the one pattern: tap, ✎ or ⋯, a card beside it; one card at a time.
+
+<!-- 13-0048 -->
+- [ ] Nothing covers the words or the fixed frame.
+
+<!-- 13-0049 -->
+- [ ] Day and Night both checked; no glass, no pure black. Why: in the notes app's 80 tasks, the first review most often failed on the look, not the code; the repeat fault was dark-mode pictures that came out light. In plain words: the food was fine, but the plate went back to the kitchen. (Lesson added 9 Dec 2026.)
+
+<!-- 13-0050 -->
+- [ ] Edge cases tested: fast taps, Pencil versus finger, offline, reload, small screen.
+
+<!-- 13-0051 -->
+- [ ] Plain words, sentence case, one name per option.
+
+<!-- 13-0052 -->
+- [ ] No glow, no neon, no sparkle icon, no "AI gloss".
+
+<!-- 13-0053 -->
+- [ ] Accessible: keyboard path, labels, contrast, reduced motion. (Same rule as the Workflow tab's "Accessibility. Screen readers, larger text and good contrast.": one rule, not two.) (Contrast and reduced motion are also checked in the WCAG AA and Motion ticks above, on purpose: not a duplicate to fix.)
+
+<!-- 13-0054 -->
+- [ ] Every text through i18n keys, in every language.
+
+<!-- 13-0055 -->
+- [ ] Speed budget stated and tested. (Same rule as Principles › 8: "Each feature states its speed limit": one rule, not two.)
+
+<!-- 13-0056 -->
+- [ ] Flexible: what is customisable, and where in Settings (simple default, advanced ▾).
+
+<!-- 13-0057 -->
+- [ ] Also tested: app switch, a big notebook. No data loss. (From the notes app's quality standard, added 9 Dec 2026.)
+
+<!-- 13-0058 -->
+- [ ] Switches for on/off. Segmented controls for choices, sliders for amounts, swatches for colours. (From the notes app's owner UI patterns, added 9 Dec 2026.)
+
+<!-- 13-0059 -->
+- [ ] Live previews. Style, border, size and layout changes show immediately on the object. In plain words: like tasting a milkshake while you add sugar, you see each change at once, not after pressing Apply. (From the notes app's owner UI patterns, added 9 Dec 2026.)
+
+<!-- 13-0060 -->
+- [ ] Long-hold (with feedback) for moves. Hold-to-unlock rings for locks. In plain words: to move something, press and hold until it looks picked up, like lifting a cup before you carry it; to unlock, hold while a ring fills, like holding a gas-stove knob in before it lights, so a quick tap never does it by accident. (From the notes app's owner UI patterns, added 9 Dec 2026.)
+
+<!-- 13-0061 -->
+The checks from Accessible to Flexible come word for word from the learning-notes app's Design and quality check (spec template v2, owner, 22 Nov 2026). Added 9 Dec 2026.
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2</sub>
@@ -2159,3 +2533,12 @@ Design wishes I only said in chat.
 
 <!-- 15-0839 -->
 - Every screen is checked in Day and Night and at phone width; things I noticed then: the Night highlight was too faint, the settings were cramped, the jump chips were misaligned.
+
+
+<sub>From V3: Principles › Personal preference › Personal preference › Test steps</sub>
+
+<!-- 16-0036 -->
+#### Test steps
+
+<!-- 16-0037 -->
+When I need to test something, Claude gives at most three short lines, each with a gesture icon, and says where in the app to look. Used in: Verification, Feedback Loop.

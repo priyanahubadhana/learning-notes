@@ -1,0 +1,42 @@
+# T2 assignments: blocks 04-0001..07-0009 and 12-0001..13-0114
+04-0001..04-0005	S01	Management intro and fresh chats near 150K: context hygiene
+04-0006..04-0008	S08	Spec cut into small tickets, one chat each
+04-0009..04-0011	S01	Batch feedback before it re-enters the cycle
+04-0012..04-0024	S01	Who does what, review, and fix escalation ladder
+04-0025..04-0027	S26	Length caps for briefs and reports
+04-0028..04-0030	S01	Helpers start mid-way, no fresh chat needed
+04-0031..04-0035	S26	Read and fork community skills before use
+04-0036..04-0043	S06	Nothing lost: handoff, saving decisions, limit watch
+04-0044..04-0052	S01	How Claude decides: plan, then build, hard rules
+04-0053..04-0057	S01	Planning rules: look first, small tasks
+04-0058..04-0060	S03	Free talk, what I heard, before forms
+04-0061	S24	Questionnaire with options and recommended answers
+04-0062	S07	Spec drafted with goal, behaviour, tests, builds-on
+04-0063	S24	Confirm sheet: Yes, Explain again, Change to
+04-0064	S05	The picture comes after approved specs
+04-0065	S08	/plan turns approved items into final plan
+04-0066	S03	Honesty: case against each pick, attack chat
+04-0067..04-0068	S24	Reminders and Needs you list for the owner
+04-0069..04-0072	S14	Task log after each finished task
+05-0001..05-0004	S07	Spec first; definitive on what, flexible on how
+05-0005..05-0011	S11	User tests, proof, test writer, check layers
+05-0012	S07	Do not touch line ends each task spec
+05-0013	S26	Freedom matches risk, from Anthropic skill guide
+06-0001..06-0005	S07	App behaviour notes feed later app specs
+07-0001..07-0007	S05	UI lessons for what screens look like
+07-0008..07-0009	S04	Design source of truth, kept as record
+12-0001..12-0043	S05	Diagram versions test: look-and-feel exploration
+12-0044..12-0053	S04	Approved mock-ups: decisions with reasons
+13-0001..13-0008	S05	Same product, new look: rules for drawing screens
+13-0009..13-0013	S04	Old ideas versus new design: decision principles
+13-0014..13-0017	S05	How design briefs and pictures are shown
+13-0018..13-0024	S24	Picker pages and pages made for the owner
+13-0025..13-0034	S04	Which rule wins, clash log, recording status
+13-0035..13-0061	S12	Design checklist for every review
+13-0062..13-0063	S10	Several workers then an adviser reviews
+13-0064..13-0065	S05	Show only what changed, as Artifacts
+13-0066..13-0071	S24	Finding taste by picks, never "do you like it"
+13-0072..13-0080	S05	Making and checking pictures, New idea proposals
+13-0081..13-0085	S09	Per-task spec, builder, one manager review
+13-0086..13-0088	S05	Free design tools and cost limits
+13-0089..13-0114	S20	Research notes behind the design method

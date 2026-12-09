@@ -6,8 +6,17 @@
 > **Matt's /claude-handoff:** Hand the current conversation off to a fresh background agent that picks up the work immediately.  
 > Skill file: [.claude/skills/claude-handoff/SKILL.md](../../.claude/skills/claude-handoff/SKILL.md)
 
+> **pstack's /ketchup:** Catch the user up on what changed in this chat since their last message, in plain words and small visuals. List every item waiting on them with what they need to decide it from the reply alone. Use for /ketchup.  
+> Skill file: [.claude/skills/ketchup/SKILL.md](../../.claude/skills/ketchup/SKILL.md)
+
 
 ## How our workflow fits here
+
+- **Fit:** pstack's /ketchup catches the owner up after a stretch of work: what changed, in plain words, and every item waiting on them with what they need to decide it. Use it for the V3 full status ([16-0007](S06-handoff.md#b16-0007)).
+- **Plain:** The "while you were away" note on the fridge.
+- **Clash:** [16-0007](S06-handoff.md#b16-0007) V3 says every report starts with Status, Time left and Needs you / pstack's /ketchup says to open with one sentence (ketchup/SKILL.md) → the combined workflow follows V3: the three lines first, then the ketchup body; owner decides.
+
+<sub>Note from ticket P1.</sub>
 
 - **Fit:** V3 status updates (hourly check-in, full status, Needs you) are the handoff to the owner.
 - **Plain:** Short postcards while work runs, a full letter at the end.

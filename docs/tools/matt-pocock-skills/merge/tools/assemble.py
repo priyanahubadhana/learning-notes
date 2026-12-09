@@ -78,6 +78,8 @@ def fmt_note(txt):
 def render(b):
     if b["kind"] == "heading": return "#### " + b["text"].lstrip("#").strip()
     return b["text"]
+PSTACK = set(open(os.path.join(ROOT, "docs/tools/pstack/SKILLS.txt"), encoding="utf-8").read().split())
+who = lambda n: "pstack's" if n in PSTACK else "Matt's"
 fname = lambda sid, names, title: f"{sid}-{'our-own' if names[0] == '(none)' else names[0]}.md"
 def target(i):
     nm = [x for x in sections if x[0] == place[i]][0]; f = fname(*nm)
@@ -102,7 +104,7 @@ for sid, names, title in sections:
         d = re.search(r"^description:\s*(.*)$", sk, re.M).group(1).strip().strip('"')
         guide = [g for g in glob.glob(os.path.join(ROOT, "docs/tools/matt-pocock-skills/docs/*", n + ".md"))]
         gl = f" · his guide: [{n}.md](../tools/matt-pocock-skills/docs/{os.path.basename(os.path.dirname(guide[0]))}/{n}.md)" if guide else ""
-        L.append(f"> **Matt's /{n}:** {d}  \n> Skill file: [.claude/skills/{n}/SKILL.md](../../.claude/skills/{n}/SKILL.md){gl}")
+        L.append(f"> **{who(n)} /{n}:** {d}  \n> Skill file: [.claude/skills/{n}/SKILL.md](../../.claude/skills/{n}/SKILL.md){gl}")
         L.append("")
     L += ["", "## How our workflow fits here", ""]
     body = []
@@ -122,7 +124,7 @@ for sid, names, title in sections:
             ids = [i for i in mine if part_of.get(i) == q["slug"]]
             L.append(f"| [{k+1}. {q['title']}]({stem}/{q['slug']}.md) | {q['summary']} | {len(ids)} |")
             P = [f"# {sid} · part {k+1} of {len(ps)} · {q['title']}", "",
-                 f"Part of [{sid} · {title}](../{stem}.md) (contents, and how our workflow fits Matt's /{names[0]}). {q['summary']}", "",
+                 f"Part of [{sid} · {title}](../{stem}.md) (contents, and how our workflow fits {who(names[0])} /{names[0]}). {q['summary']}", "",
                  f"## Our workflow, word for word (V3) · {len(ids)} block{'s' if len(ids) != 1 else ''}"]
             P += body_lines(ids, sid)
             nav = [f"[← {k}. {ps[k-1]['title']}]({ps[k-1]['slug']}.md)" if k else None, f"[Contents](../{stem}.md)",
@@ -136,11 +138,11 @@ for sid, names, title in sections:
         if rs: L += ["", "## Why these have no Matt home", ""] + [f"- {r}" for r in rs]
     open(os.path.join(OUT, fname(sid, names, title)), "w", encoding="utf-8").write("\n".join(L).rstrip() + "\n")
     index.append((sid, names, title, len(mine)))
-R = ["# My Claude development workflow, combined with Matt Pocock's skills", "",
-     "Draft, built 9 Dec 2026. Not the live method until the owner says yes. Source: V3 version `1796811781-3ae6` (unchanged); Matt's skills commit `1fffdf0c`.", "",
-     "Every word of V3 is here, word for word, inside the Matt skill it fits. Every one of Matt's 40 skills has a section. How it was built: [merge/SPEC.md](../tools/matt-pocock-skills/merge/SPEC.md).", "",
+R = ["# My Claude development workflow, combined with Matt Pocock's skills and Lauren Tan's pstack", "",
+     "Draft, built 9 Dec 2026. Not the live method until the owner says yes. Source: V3 version `1796811781-3ae6` (unchanged); Matt's skills commit `1fffdf0c`; pstack (Claude Code port by Michael Denyer) commit `83e5ca3d`.", "",
+     f"Every word of V3 is here, word for word, inside the Matt skill it fits. Every one of Matt's 40 skills has a section, and so does every pstack skill we kept ({len(PSTACK)}; sections S37 to S45, plus /ketchup in S06 and /bro in S25; what was kept and left out: [pstack/LOCAL-CHANGES.md](../tools/pstack/LOCAL-CHANGES.md)). How it was built: [merge/SPEC.md](../tools/matt-pocock-skills/merge/SPEC.md).", "",
      "In plain words: Matt's skills are the rooms of a house; our V3 rules are the furniture, each carried into the room where it is used.", "",
-     "| Section | Matt skill(s) | What it is | V3 blocks |", "| --- | --- | --- | --- |"]
+     "| Section | Skill(s) (Matt's, or pstack's in S37 to S45) | What it is | V3 blocks |", "| --- | --- | --- | --- |"]
 for sid, names, title, k in index:
     sp = f" (in {len(parts[sid])} parts)" if sid in parts else ""
     R.append(f"| [{sid}]({fname(sid, names, title)}) | {', '.join('/'+n for n in names if n != '(none)') or '—'} | {title}{sp} | {k} |")

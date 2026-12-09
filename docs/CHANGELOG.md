@@ -2,6 +2,12 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 9 Dec 2026: Lauren Tan's pstack added to the skills and to the combined workflow (own branch, not merged)
+
+- **What:** 42 of pstack's 70 skills (Claude Code port by Michael Denyer, commit 83e5ca3d, MIT) copied into `.claude/skills/`, plus two Opus review agents in `.claude/agents/`. Every copied file was read first (two read-only helpers and a scan: no downloads, network sends, pushes or installs). Left out with reasons: poteto-mode and its hooks (a whole method of its own), tdd and teach (Matt's), interrogate, no-comments, two principles that delete tests or accept breakage, the many-agent, formal-proof and pull-request skills. Local changes: thermos pinned to Opus without the pstack model sheet; eight files got one "In this project" line that defers to CLAUDE.md. The combined workflow has 9 new sections (S37 to S45) plus /ketchup in S06 and /bro in S25, each with a fit note, a plain line and its clashes with V3. No V3 block moved. `check.py` PASS (82 skills mapped).
+- **Why:** the owner asked to add whatever is useful from pstack and combine it into the combined workflow.
+- **Files:** .claude/skills/ (42 new folders), .claude/agents/ (2), docs/tools/pstack/ (LICENCES, NOTICE-skills, SKILLS.txt, LOCAL-CHANGES.md), docs/combined-workflow/, merge/tools/ (sections.tsv, assemble.py), merge/notes/P1.md, docs/DECISIONS.md, docs/CHANGELOG.md.
+
 ### 9 Dec 2026: combined workflow, S05 and S12 split into parts (owner's B+C)
 
 - **What:** the two long sections are split by topic: S05 (about 20,000 words) into 11 parts (principles and inspiration, look and frame, screen pictures, galaxy graph and illustrations, versions and how we work, diagrams; current V3 first, then the V2-record copies), S12 (about 16,000 words) into 7 parts by its own headings. `S05-prototype.md` and `S12-mp-code-review.md` stay as first pages: fit note, then a clickable contents table with a one-line summary per part. Parts live in `S05-prototype/` and `S12-mp-code-review/`, each with back, contents and next links; the largest is about 3,100 words. Every link to a block now points at the part holding it (README and 7 sections updated by the build). The split is a rule file (`tools/parts.tsv`) read by `assemble.py`, so a rebuild keeps it. `check.py` now also checks every anchor appears exactly once in all files and every block link lands; it PASSes, and it was shown to fail on a duplicated block, a changed V3 word and a stale link.

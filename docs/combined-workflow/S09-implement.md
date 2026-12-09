@@ -11,7 +11,7 @@ Plain: build one piece, save, repeat.
 
 <sub>Placed by ticket T1.</sub>
 
-## Our workflow, word for word (V3) · 15 blocks
+## Our workflow, word for word (V3) · 18 blocks
 
 
 <sub>From V3: Workflow › Workflow › 6. Execute</sub>
@@ -66,3 +66,15 @@ Ideas to try later, not part of the workflow yet.
 
 <!-- 13-0085 -->
 - One worker per place, one adviser per batch.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work › Building the look into a product</sub>
+
+<!-- 15-1378 -->
+#### Building the look into a product
+
+<!-- 15-1379 -->
+- Tokens to Obsidian: a CSS snippet mapping tokens onto Obsidian's variables for light and dark, no !important, with Style Settings switches; the new look behind an on/off switch, the old look one tap away.
+
+<!-- 15-1380 -->
+- Tokens to a web app: the same tokens file (or design-token JSON via Style Dictionary). Share tokens, not component code.

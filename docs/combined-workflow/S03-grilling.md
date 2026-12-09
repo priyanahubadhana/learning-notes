@@ -15,7 +15,7 @@ Also: 16-0019 (several questions in a doc may fit S24).
 
 <sub>Placed by ticket T1.</sub>
 
-## Our workflow, word for word (V3) · 14 blocks
+## Our workflow, word for word (V3) · 21 blocks
 
 
 <sub>From V3: Skills › Skills</sub>
@@ -52,6 +52,33 @@ How it is built: the header between the two `---` lines is the part Claude reads
 
 <!-- 04-0066 -->
 **Honesty throughout:** each of Claude's picks comes with the case against it. When you overrule Claude, your choice and Claude's reason against are logged. A fresh Opus chat attacks each risky spec, looking only for what is wrong.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work › Finding my taste (never ask "do you like it?")</sub>
+
+<!-- 15-1363 -->
+#### Finding my taste (never ask "do you like it?")
+
+<!-- 15-1364 -->
+- Start from 3 to 5 target feeling words; show clearly different options; collect quick gut picks; check them against the words.
+
+<!-- 15-1365 -->
+- Methods, best first: this-or-that picture pairs (change ONE thing, random sides); pick 1 of 3 style tiles; pick up to 3 words it should feel like and 1 it must never (about 25 shuffled words, about 40 % negative); sliders only to confirm; thumbs on things I already know; optional text last.
+
+<!-- 15-1366 -->
+- Keep a round to 12 items or about 8 minutes. End with a "what we heard" summary to confirm.
+
+<!-- 15-1367 -->
+- Each answer maps to a token: airy or packed to spacing; round or sharp to radius; soft or bold to colour strength; hand-made or clean to heading font and box style; light or dark to theme. A "never" word becomes a hard rule.
+
+<!-- 15-1368 -->
+- Picks save to the PC by themselves; every picker page also has Save to PC and Copy buttons.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › Handoff for the next chat</sub>
+
+<!-- 15-1532 -->
+- Ask one question at a time, with options explained and a recommendation marked. I am a beginner.
 
 
 <sub>From V3: Principles › Personal preference › Personal preference › Questions</sub>

@@ -8,6 +8,10 @@
 
 _No note yet._
 
-## Our workflow, word for word (V3) · 0 blocks
+## Our workflow, word for word (V3) · 1 blocks
 
-_No V3 block has this as its main place._
+
+<sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › The core principles</sub>
+
+<!-- 08-0098 -->
+- A fault is made to happen again on purpose, fixed at its root, and tested again.

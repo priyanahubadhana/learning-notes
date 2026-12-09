@@ -4,9 +4,62 @@
 
 ## How our workflow fits here
 
-_No note yet._
+Fit: Keep the owner's visual note-taking style (keyword, flow, cycle notes) as our own rule for how study notes look.
+Plain: How the owner likes their own notes drawn; no Matt skill is about that.
+Reason: `10-0452`..`10-0458` is about the notes' own form, not a screen, spec or review.
 
-## Our workflow, word for word (V3) · 20 blocks
+<sub>Placed by ticket T4.</sub>
+
+Fit: These blocks hold design notes for other projects (plant shop, photo editing). They are not part of the Learning Notes workflow.
+Plain: Notes from the owner's other jobs, stored in the same drawer.
+Reason: `11-0291..11-0303` no Matt skill is about the look of other products.
+
+<sub>Placed by ticket T5.</sub>
+
+## Our workflow, word for word (V3) · 28 blocks
+
+
+<sub>From V3: Design › 2. Theme › 2. Theme › The Sketchbook look › Colours</sub>
+
+<!-- 09-0030 -->
+**Final palette** (every text pair checked at 4.5:1 or more)
+
+<!-- 09-0031 -->
+| Token | Use | Day | Night |
+| --- | --- | --- | --- |
+| paper | page background | #eceff1 | #1E1E1E |
+| card | card, panel | #f8f9fa | #252525 |
+| side | side bar | #e3e7eb | #2A2A2A |
+| line | thin lines | #d0d6dc | #3A3A3A |
+| ink | main text | #141c2b | #ece6da |
+| muted | secondary text | #525e70 | #b0a798 |
+| accent | links, active tab, main bar | #1d65a0 | #9cbbe3 |
+| soft | soft fill | #dae7f3 | #2d3441 |
+| bold | one bold fill per screen | #1f3d6b | #3e5884 |
+| paint | title dots, learning bars | #c8963e | #d9ab55 |
+| personal / knowledge / projects | area colours | #a8433a / #1d65a0 / #5f4a96 | #e3907e / #8db7e2 / #bba4d8 |
+| again | Again and wrong answers only | #8b2a4c | #f2a3bb |
+| due | due soon | #f08a3c | (same) |
+| level new / learning / review / mastered | one colour per study level, every tab | #6b7686 / #a8741c / #1d65a0 / #2e7d4f | #9a9387 / #d9ab55 / #8db7e2 / #8fca9e |
+| db paper / head / row / bar | Database tab | #fffaf3 / #f2e2cd / #fbdfca / #1d65a0 | #1f1c19 / #2a2622 / #26324a / #8ec0ea |
+
+<!-- 09-0041 -->
+&#91;image: Reference: final colours by day on the PC\]
+
+<!-- 09-0042 -->
+Final colours by day: Moonlit day paper, Mist side bar, ink outline on the open page.
+
+<!-- 09-0043 -->
+&#91;image: Reference: final colours by night on the PC\]
+
+<!-- 09-0044 -->
+Final colours by night: Hokusai warm dark paper, the old night highlight on the open page.
+
+<!-- 09-0045 -->
+&#91;image: Reference: the Database tab in the final colours\]
+
+<!-- 09-0046 -->
+Database tab, day and night.
 
 
 <sub>From V3: Design › 3. App screens › 3. App screens › The frame › My own note-making style</sub>
@@ -78,4 +131,6 @@ ARIA (dating coach) and the Indo-Western clothing outreach have no design decisi
 ## Why these have no Matt home
 
 - Design notes of other projects; no Matt skill covers them
+- Final palette hex table: pure tokens; no Matt skill holds values
 - Owner note-making style; no Matt skill covers it
+- Pictures of final colours: belong with the palette table

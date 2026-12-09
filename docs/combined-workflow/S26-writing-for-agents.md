@@ -11,7 +11,13 @@ Plain: the style guide for notes Claude reads.
 
 <sub>Placed by ticket T1.</sub>
 
-## Our workflow, word for word (V3) · 286 blocks
+Fit: Claude picks a diagram by the reader's main need, draws it in the approved style, and writes the doc by V3's working rules.
+Plain: Choose the picture that makes the reader understand fastest, then draw it neatly in our house style.
+Also: 11-0166..0167 (outside diagram skill) is in S27; 11-0291..0303 is in S99.
+
+<sub>Placed by ticket T5.</sub>
+
+## Our workflow, word for word (V3) · 291 blocks
 
 
 <sub>From V3: Workflow › Workflow › Rules that apply throughout</sub>
@@ -133,6 +139,24 @@ Used in: Skills.
 
 <!-- 05-0013 -->
 **Freedom matches risk.** Give Claude only as many limits as the task's risk needs. This rule comes from Anthropic's skill guide ("degrees of freedom"). Where many ways can work, give the goal and let Claude choose the way. Where a small mistake can break something, give the exact steps. Example: a new screen layout has many good answers, so the spec gives only the goal. A database change or an install has one safe way, so the spec gives the exact steps. Use this rule for specs, skills, plans and briefs. Used in: Spec-first preparation, Plan mode, Execute, Skill: how we build one.
+
+
+<sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › The core principles</sub>
+
+<!-- 08-0102 -->
+**10. Plain words, the same everywhere.**
+
+<!-- 08-0103 -->
+- One-line explanations in everyday language.
+
+<!-- 08-0104 -->
+- Sentence case: "Time range", not "Time Range".
+
+<!-- 08-0105 -->
+- A rule is about twelve words.
+
+<!-- 08-0106 -->
+- Specific names: "Fountain pen", not "Pen"; "Time range", not "Period".
 
 
 <sub>From V3: Design › 4. Visuals › 4. Visuals</sub>

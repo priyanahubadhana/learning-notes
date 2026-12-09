@@ -12,7 +12,7 @@ Clash: `01-0024`/`01-0047` V3 names /to-spec for tickets and Execute / Matt's /t
 
 <sub>Placed by ticket T1.</sub>
 
-## Our workflow, word for word (V3) · 12 blocks
+## Our workflow, word for word (V3) · 13 blocks
 
 
 <sub>From V3: Workflow › Workflow › 2. Spec-first preparation</sub>
@@ -61,3 +61,9 @@ Used in: Spec-first preparation, Execute.
 
 <!-- 04-0065 -->
 7. /plan turns what you approved into the final plan, which you approve before anything is built.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work › Building the look into a product</sub>
+
+<!-- 15-1381 -->
+- Each task: a short spec (goal, where, done when, do not touch, report); a builder builds; the manager reviews once against the spec and the approved picture.

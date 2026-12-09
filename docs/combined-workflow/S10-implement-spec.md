@@ -8,7 +8,7 @@
 
 _No note yet._
 
-## Our workflow, word for word (V3) · 2 blocks
+## Our workflow, word for word (V3) · 7 blocks
 
 
 <sub>From V3: Design › 6. How we work on design › 6. How we work › Same product, new look › How design work is done</sub>
@@ -18,3 +18,24 @@ _No note yet._
 
 <!-- 13-0063 -->
 - Divide the work into smaller parts; several strong worker agents, then an advisor agent reviews, then it comes back to me, so no context is lost.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work › How design work is done</sub>
+
+<!-- 15-1359 -->
+#### How design work is done
+
+<!-- 15-1360 -->
+- Divide the work into smaller parts; several strong worker agents, then an advisor agent reviews, then it comes back to me, so no context is lost.
+
+<!-- 15-1361 -->
+- Show only what changed, each with a fresh comment box.
+
+<!-- 15-1362 -->
+- Pages for me are Artifacts, so I can comment on them.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work › Building the look into a product</sub>
+
+<!-- 15-1382 -->
+- One worker per place, one adviser per batch.

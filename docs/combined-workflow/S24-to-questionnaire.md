@@ -8,7 +8,7 @@
 
 _No note yet._
 
-## Our workflow, word for word (V3) · 17 blocks
+## Our workflow, word for word (V3) · 28 blocks
 
 
 <sub>From V3: Principles › Management › Management › Planning rules</sub>
@@ -72,3 +72,48 @@ Used in: Explore, Spec-first preparation, Validation, Plan mode.
 
 <!-- 13-0071 -->
 - Picks save to the PC by themselves; every picker page also has Save to PC and Copy buttons.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work › How design briefs are shown to me</sub>
+
+<!-- 15-1322 -->
+#### How design briefs are shown to me
+
+<!-- 15-1323 -->
+- A design brief puts each picture right next to my note about it, grouped by screen, never "see Image 1"; a markdown-only brief was "too complicated".
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work › Adding new work to the doc</sub>
+
+<!-- 15-1324 -->
+#### Adding new work to the doc
+
+<!-- 15-1325 -->
+- Explain first, show the picture, then add it to the doc only after I confirm.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work › How we decide</sub>
+
+<!-- 15-1326 -->
+#### How we decide
+
+<!-- 15-1327 -->
+- Picker pages with ♡ for each choice; picks save to a file with my notes (for example colours, reading letters, mind map, side bar, graph background, moving banners).
+
+<!-- 15-1328 -->
+- My notes on a heart matter more than the heart itself ("I liked only the night paper").
+
+<!-- 15-1329 -->
+- Answers in feelings are turned into numbers and written back.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work › Pages made for me</sub>
+
+<!-- 15-1330 -->
+#### Pages made for me
+
+<!-- 15-1331 -->
+- Every page for me (a picture for a yes, a plan, a report) is a private Claude Artifact I can comment on.
+
+<!-- 15-1332 -->
+- Copy the liked sample: the conclusion first ("In short" box); PC and phone side by side at the same scale; orange numbered rings on what is new, with one short note per ring; "real" and "sample" badges on numbers; before and after pairs with an Undo message; plain short words, no ids; my theme and Atkinson Hyperlegible, Day with a Night button; the picks at the end, grouped, each with options and "my pick".

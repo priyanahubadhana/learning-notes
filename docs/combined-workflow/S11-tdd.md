@@ -13,12 +13,17 @@ Clash: `01-0056` V3 runs full checks on every save / Matt's /implement says "ful
 
 <sub>Placed by ticket T1.</sub>
 
+Fit: Use the V3 test order (PC, then iPad, then iPhone) and its edge cases (fast taps, Pencil versus finger) as the cases for screen tests.
+Plain: The list of awkward ways a person might tap, so the tests try them.
+
+<sub>Placed by ticket T4.</sub>
+
 Fit: The V2 record says to repeat each fault on purpose, fix the root cause, then test again. Always test fast taps, pen versus finger, offline and reload.
 Plain: Make a bug happen again first, fix it, then prove it with a test.
 
 <sub>Placed by ticket T6.</sub>
 
-## Our workflow, word for word (V3) · 15 blocks
+## Our workflow, word for word (V3) · 16 blocks
 
 
 <sub>From V3: Workflow › Workflow › 7. Verification</sub>
@@ -52,6 +57,12 @@ Plain: Make a bug happen again first, fix it, then prove it with a test.
 
 <!-- 05-0011 -->
 **Your test at the end of each phase.** One big-picture test on the real device per phase, not per task. The user-based tests in each spec cover most of it before you get there. Used in: Verification, Feedback Loop.
+
+
+<sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › The core principles</sub>
+
+<!-- 08-0099 -->
+- Tricky cases are always tested: fast taps, pen versus finger, offline, reload.
 
 
 <sub>From V3: Design › 3. App screens › 3. App screens › The frame › Devices and Obsidian</sub>

@@ -6,7 +6,10 @@
 
 ## How our workflow fits here
 
-_No note yet._
+Fit: Before Claude installs an outside skill, it reads it, then keeps its own changed copy (fork) with the licence file.
+Plain: Taste a guest chef's recipe first, then write it into our own cookbook.
+
+<sub>Placed by ticket T5.</sub>
 
 ## Our workflow, word for word (V3) · 2 blocks
 

@@ -1,0 +1,22 @@
+# T3: design rulebook (08) and theme (09)
+08-0001..08-0053	S12	Design principles: standards a reviewer checks screens against
+08-0054..08-0059	S04	One job, one part, one name: shared vocabulary rule
+08-0060..08-0096	S12	Motion, targets, feedback, speed: screen rules to check
+08-0097	S12	Heading of reliability principle; stays with its rules
+08-0098	S16	Reproduce a fault, fix the root: diagnosis loop
+08-0099	S11	Tricky cases always tested: tests-first seams
+08-0100..08-0101	S12	Never stuck, mistake-proof design: screen rules
+08-0102..08-0106	S26	Plain words, sentence case, twelve-word rules: writing rules
+08-0107	S04	Words pop-up explains hard words: glossary
+08-0108..08-0162	S12	Customisation, frame, close rules, keep-every-feature checklist
+08-0163..08-0222	S05	Sketchbook look, art, what to avoid: explore UI look
+08-0223..08-0238	S12	Quality bar, finish line, real content: review checks
+08-0239..08-0278	S05	Inspiration, liked references, app lessons: UI exploration input
+09-0001..09-0002	S12	Theme overview: standard every screen follows
+09-0003..09-0011	S05	Sketchbook look decisions and drawing kit: how UI looks
+09-0012..09-0017	S12	Day and Night theme rules checked in review
+09-0018..09-0029	S04	Palette picks with reasons: decision record
+09-0030..09-0031	S99	Final palette hex table: pure tokens; no Matt skill holds values
+09-0032..09-0040	S12	Palette rules: contrast, no hand-typed colour
+09-0041..09-0046	S99	Pictures of final colours: belong with the palette table
+09-0047..09-0113	S12	Fonts, icons, spacing, motion, components, density, tokens: standards

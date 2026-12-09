@@ -11,6 +11,12 @@ Plain: write the recipe and taste-check it before cooking.
 
 <sub>Placed by ticket T1.</sub>
 
+Fit: Write what each screen must do (bars, menus, sheets, database, boards, settings, owner wishes) as testable behaviour lines inside the spec.
+Plain: The "what it should do" list for each screen, written so a test can check each line.
+Also: `10-0286` (test order) goes to S11; `10-0190`..`10-0280` (shared rules) go to S12.
+
+<sub>Placed by ticket T4.</sub>
+
 ## Our workflow, word for word (V3) · 267 blocks
 
 

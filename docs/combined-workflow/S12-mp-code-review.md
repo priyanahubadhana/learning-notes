@@ -12,6 +12,12 @@ Also: 01-0023 (done when proven), 16-0037 (test steps for owner).
 
 <sub>Placed by ticket T1.</sub>
 
+Fit: A reviewer checks every screen against these shared rules: same close button, one toast style, fixed sizes and layers, Day, Night and phone-width check.
+Plain: A checklist an inspector walks through on every screen.
+Also: `10-0451` Day, Night and phone-width check; `10-0291` distinct icons.
+
+<sub>Placed by ticket T4.</sub>
+
 Fit: The V2 record lists design standards. Check each screen against them: 44 pt targets, one Undo, no lost feature, tokens, motion, bars. This is the V2 record; it feeds the Standards axis.
 Plain: These are the design rules a reviewer holds every screen up against.
 
@@ -22,7 +28,7 @@ Plain: A reviewer uses this list to check that every screen follows the same loo
 
 <sub>Placed by ticket T7.</sub>
 
-## Our workflow, word for word (V3) · 755 blocks
+## Our workflow, word for word (V3) · 1042 blocks
 
 
 <sub>From V3: Workflow › Workflow › 2. Spec-first preparation</sub>
@@ -113,6 +119,806 @@ Skills: /code-review, /security-review, /design-check (checks screens against a 
 
 <!-- 01-0093 -->
 Empty states tell the user what to do next; labels are short and in sentence case; don't rely on browser pop-ups for confirmations. These are the Design principles (full text below).
+
+
+<sub>From V3: Design › 1. Principles › Design Rulebook Version 2</sub>
+
+<!-- 08-0001 -->
+#### Design Rulebook Version 2
+
+<!-- 08-0002 -->
+Dec 7, 2026 · @PRIYANSHU
+
+<!-- 08-0003 -->
+Everything learned and liked in Design Testing Version 1, organised as one clean rulebook to turn into design skills. Each rule appears once, with its picture beside it.
+
+<!-- 08-0004 -->
+**Goal.** This rulebook is the one source of truth for how my apps look and behave, so any AI can design screens I would approve without asking again. It is a clean, reorganised copy of Design Testing Version 1: every rule, every quote in my own words and every fitting picture, with nothing lost. Each picture sits right beside the rule it shows. Replaced or removed rules live in History. The end goal is to turn this rulebook into design skills.
+
+
+<sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles</sub>
+
+<!-- 08-0005 -->
+#### 1. Principles
+
+<!-- 08-0006 -->
+Shared by everything.
+
+
+<sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › North star and feeling</sub>
+
+<!-- 08-0007 -->
+#### North star and feeling
+
+<!-- 08-0008 -->
+**North star**
+
+<!-- 08-0009 -->
+Deep capability that feels effortless, like Apple: a simple surface with complex features underneath.
+
+<!-- 08-0010 -->
+- Smart defaults; nothing to set up before you start.
+
+<!-- 08-0011 -->
+- Essentials first; more one tap deeper (progressive disclosure).
+
+<!-- 08-0012 -->
+- The same patterns on every device.
+
+<!-- 08-0013 -->
+- Pages are purpose driven, simple and uniform.
+
+<!-- 08-0014 -->
+- Calm visuals.
+
+<!-- 08-0015 -->
+**The main design rule: clean, tidy, elegant**
+
+<!-- 08-0016 -->
+Every screen feels calm, sorted into clear boxes, nothing crowded.
+
+<!-- 08-0017 -->
+&#91;image: Reference: a calm home page with a soft banner, thin dividers, three equal columns and one soft colour\]
+
+<!-- 08-0018 -->
+What makes it work:
+
+<!-- 08-0019 -->
+- A soft banner at the top, with a big icon and the page name.
+
+<!-- 08-0020 -->
+- Thin divider bars separate the page into sections.
+
+<!-- 08-0021 -->
+- Three equal columns: links on the left, a quote and a picture in the middle, lists on the right.
+
+<!-- 08-0022 -->
+- Small spaced-out capital headings on a pale strip.
+
+<!-- 08-0023 -->
+- Little pictures between sections make it feel warm, not empty.
+
+<!-- 08-0024 -->
+- Bottom part: Reminders and Quick notes side by side, each with "+ Add new".
+
+<!-- 08-0025 -->
+- One soft colour used everywhere, so it looks calm and elegant.
+
+<!-- 08-0026 -->
+The picture gives ideas only; colours and style come from the theme.
+
+<!-- 08-0027 -->
+**Brands we borrow from**
+
+<!-- 08-0028 -->
+- **Apple:** see North star.
+
+<!-- 08-0029 -->
+- **Toyota:** reliable, never stuck. Its five habits: see the Principles tab, "Toyota habits".
+
+<!-- 08-0030 -->
+- **Dieter Rams / Braun:** as little design as possible. Useful, understandable, unobtrusive, honest, thorough to the last detail.
+
+<!-- 08-0031 -->
+- **Muji:** quiet, no clutter. The content is the hero, not the frame around it.
+
+<!-- 08-0032 -->
+- **Leica / premium craft:** every control feels precise; motion is smooth; nothing jitters, flickers or jumps.
+
+<!-- 08-0033 -->
+- **Linear / Things 3:** speed is a feature. Instant response, keyboard and pen shortcuts, no spinners for local actions.
+
+<!-- 08-0034 -->
+- **Stripe docs / Notion onboarding:** plain words. Every setting says what it does in one line, with a preview where it helps.
+
+<!-- 08-0035 -->
+- **Samsung One UI and Apple:** the calm, even finish.
+
+<!-- 08-0036 -->
+**Feeling words**
+
+<!-- 08-0037 -->
+Premium, clear, inspiring; never AI-made.
+
+
+<sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › The core principles</sub>
+
+<!-- 08-0038 -->
+#### The core principles
+
+<!-- 08-0039 -->
+**1. The content is the hero.**
+
+<!-- 08-0040 -->
+- The page is the loudest thing on screen; bars, menus and cards are quiet and step aside.
+
+<!-- 08-0041 -->
+- Dark mode never uses pure black. Night uses two charcoals, like the Mac: the main area about #1E1E1E, the side bar a little lighter; the warm Sketchbook ink stays on top.
+
+<!-- 08-0042 -->
+- Both themes, Day and Night, designed with equal care.
+
+<!-- 08-0043 -->
+- Text lines are about 72 characters wide by default; text size and other reading settings change this automatically.
+
+<!-- 08-0044 -->
+**2. Simple by default, everything within reach.**
+
+<!-- 08-0045 -->
+- Essentials visible; everything else one tap away.
+
+<!-- 08-0046 -->
+- No feature is ever dropped to make a screen simpler.
+
+<!-- 08-0047 -->
+- Prefer a layout that needs no sideways scroll (overflow goes into "more"); use a sideways scroll only when it is really needed.
+
+<!-- 08-0048 -->
+- Only one card open at a time, and no card opens from a card.
+
+<!-- 08-0049 -->
+- Pick on top, manage below.
+
+<!-- 08-0050 -->
+- Quick pickers close themselves after a pick.
+
+<!-- 08-0051 -->
+- Starter presets only set starting values and never hide a setting; "Show all settings" reveals every advanced option.
+
+<!-- 08-0052 -->
+- Depth is folded, one tap away: a page keeps its clean look; the full story (what you get, why, how it works, plan, decisions, history) sits one tap away, folded, and must not spoil the look.
+
+<!-- 08-0053 -->
+- A card keeps its size and gets no extra line: its title itself says its true purpose.
+
+<!-- 08-0060 -->
+**4. Calm, precise motion.**
+
+<!-- 08-0061 -->
+- Things glide, never jump; nothing jitters or flickers.
+
+<!-- 08-0062 -->
+- Nothing animates while typing or drawing.
+
+<!-- 08-0063 -->
+- Reduced motion turns movement into fades or instant changes.
+
+<!-- 08-0064 -->
+- A changed control shows nothing extra: the control's own change (a switch flipping, a new value) is the proof.
+
+<!-- 08-0065 -->
+**5. Every tap has a target.**
+
+<!-- 08-0066 -->
+- Every control is at least 44 points, big enough to tap with a finger.
+
+<!-- 08-0067 -->
+- Controls that look small get a bigger, invisible tap area around them.
+
+<!-- 08-0068 -->
+- Content keeps clear space so nothing hides under a bar.
+
+<!-- 08-0069 -->
+- Everything works by click, keyboard, finger or pen.
+
+<!-- 08-0070 -->
+- Hover names are an extra, never the only way to find something.
+
+<!-- 08-0071 -->
+- Every icon-only button has a hidden name that screen readers say aloud (for example "Delete" on a trash icon).
+
+<!-- 08-0072 -->
+**6. Shape it as you like.**
+
+<!-- 08-0073 -->
+- Items go anywhere: columns, sticky notes, pictures beside their text, layouts you can save.
+
+<!-- 08-0074 -->
+- Bars can be arranged, pinned, docked on any side, or shrunk to a small chip.
+
+<!-- 08-0075 -->
+- Bars can be dragged, and they snap to the edges.
+
+<!-- 08-0076 -->
+- A bar never covers the selection.
+
+<!-- 08-0077 -->
+- While you drag, the page rearranges live so you see the result.
+
+<!-- 08-0078 -->
+**7. Honest feedback, one Undo.**
+
+<!-- 08-0079 -->
+- Every change shows at once: the changed part shows its new state, new items slide or fade in, a message offers Undo, rows show tiny live previews.
+
+<!-- 08-0080 -->
+- One Undo reverses any change.
+
+<!-- 08-0081 -->
+- Delete sits last in menus, in red, the only red button on a bar.
+
+<!-- 08-0082 -->
+- Before a big delete, a dialog asks: "Are you sure you want to delete this?", with the item's name (for example "Are you sure you want to delete the notebook Physics?").
+
+<!-- 08-0083 -->
+- Messages appear only for errors, for Undo, or for results not visible on screen.
+
+<!-- 08-0084 -->
+- AI changes are shown for approval first, with one-tap undo.
+
+<!-- 08-0085 -->
+- One problem message at a time: when several things go wrong, only the most important one shows; a bright banner for things that need me now, a calm banner for the rest.
+
+<!-- 08-0086 -->
+- Honest labels, no surprise costs: a free AI says "Free; Google may use data to improve products"; AI spends money only with my consent and within limits.
+
+<!-- 08-0087 -->
+- Anything the AI makes can be changed with the normal tools: a pen mark or highlight erased, a picture moved and resized, each shape, its text and each arrow changed, any text, card or mind map edited.
+
+<!-- 08-0088 -->
+**8. Fast is a feature.**
+
+<!-- 08-0089 -->
+- Local actions respond at once, with no spinners for things on the device.
+
+<!-- 08-0090 -->
+- New screens load only when opened, so the app starts fast.
+
+<!-- 08-0091 -->
+- While things move, up to 120 frames per second where the screen supports it, otherwise 60.
+
+<!-- 08-0092 -->
+- When nothing moves, the screen drops to a lower rate to save battery.
+
+<!-- 08-0093 -->
+- Movement uses spring animations: things keep their speed, then slow down and settle naturally.
+
+<!-- 08-0094 -->
+- When you drop a dragged item, a spring carries it into its place with the speed of your finger, and as it arrives it gives a light squeeze (bigger after a fast flick, barely visible after a slow drop): one smooth motion, never a snap or jump.
+
+<!-- 08-0095 -->
+- Anything can be grabbed mid-motion and follows the finger at once.
+
+<!-- 08-0096 -->
+- Each feature states its speed limit: the most time it may take.
+
+<!-- 08-0097 -->
+**9. Reliable, never stuck.**
+
+<!-- 08-0100 -->
+- Nothing waits without a message and a way out (like Cancel or Back).
+
+<!-- 08-0101 -->
+- Mistake-proof design: the wrong action is made impossible (poka-yoke), for example a Save button that cannot be pressed twice.
+
+<!-- 08-0108 -->
+**11. Customisation you can see.**
+
+<!-- 08-0109 -->
+- Everything is customisable, and customising has its own proper screen, not a hidden list of switches.
+
+<!-- 08-0110 -->
+- That screen shows pictures of each choice, live previews that change as you adjust, and starter presets that set many options in one tap.
+
+<!-- 08-0111 -->
+- A setting is never just a word and a switch when a picture can show what it does.
+
+<!-- 08-0112 -->
+**12. The frame stays intact.**
+
+<!-- 08-0113 -->
+- The main bars and the side panel are solid and fixed.
+
+<!-- 08-0114 -->
+- Nothing floats over them or hides them, because the tools on them are what the work needs.
+
+<!-- 08-0115 -->
+- Pop-ups, selection bars and messages live inside the content area, never across the frame.
+
+<!-- 08-0116 -->
+- A floating bar joins the frame only once pinned.
+
+<!-- 08-0117 -->
+**13. Everything that opens can be closed, the same way everywhere.**
+
+<!-- 08-0118 -->
+- Every menu, pop-up, sheet and dialog has a ✕ to close it.
+
+<!-- 08-0119 -->
+- The ✕ has a 44 px tap area, so it is easy to hit even when the icon looks small.
+
+<!-- 08-0120 -->
+- Where it sits: on sheets, ✕ top left and ✓ top right; on small dialogs, ✕ top right.
+
+<!-- 08-0121 -->
+- Other ways to close: choosing an item, a tap outside, Esc, or scrolling the page. Quick pickers close themselves after a pick.
+
+<!-- 08-0122 -->
+- The first tap outside only closes; it never also presses what is underneath. Taps inside never reach the page.
+
+<!-- 08-0123 -->
+- One pop-up open at a time.
+
+<!-- 08-0124 -->
+- Closing never loses work by surprise: on a sheet nothing changes until ✓, and ✕ cancels. An edit or layout mode has ✓ to keep, ✕ to cancel and a Reset.
+
+<!-- 08-0125 -->
+- Dialogs: Enter confirms, Esc cancels; the footer has Cancel plus one action on the right.
+
+<!-- 08-0126 -->
+- Typing fields in the app (search and the like) get a ✕ to clear them, because Pencil typos are common.
+
+<!-- 08-0127 -->
+- Toasts carry ✕ and Undo. A reminder box's ✕ offers "Remind me later" and "Don't remind me", both undoable.
+
+<!-- 08-0128 -->
+- A card closes faster than it opens: 130 ms out, 200 ms in.
+
+<!-- 08-0129 -->
+- Two exceptions: the Action bar has no ✕ (its pin folds it instead), and the recording pill can never be dismissed, because it is the proof the microphone is on.
+
+<!-- 08-0130 -->
+- Full details: Part 3, More, sheets, dialogs and menus.
+
+
+<sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › Simple, but nothing lost</sub>
+
+<!-- 08-0131 -->
+#### Simple, but nothing lost
+
+<!-- 08-0132 -->
+**Beginner and Professional**
+
+<!-- 08-0133 -->
+- Beginners see calm essentials.
+
+<!-- 08-0134 -->
+- Professionals get everything, grouped by task, most-used first, with rare options one tap deeper.
+
+<!-- 08-0135 -->
+- Both levels customise the same way: anyone can add a feature with one click, or remove one they do not need. A beginner can build up towards Professional; a professional can trim down to only what they use. For example, the Beginner tool bar shows 3 of 10 tools, with "+" and edit to add the rest.
+
+<!-- 08-0136 -->
+- Customising works in two places: right where the feature sits (one click) and in Settings. Users shape anything to their own needs: whatever they want, however they want.
+
+<!-- 08-0137 -->
+- No feature is lost at either level; a removed feature can always be added back.
+
+<!-- 08-0138 -->
+- The words are the same at both levels.
+
+<!-- 08-0139 -->
+**One owner, one design**
+
+<!-- 08-0140 -->
+- First ask who the build is for.
+
+<!-- 08-0141 -->
+- A personal build (like the vault): the defaults are my picks: it starts in Professional, with every tool there. No first-run guides, no general-user tuning, no extra languages.
+
+<!-- 08-0142 -->
+- An app for other people: Beginner and Professional levels apply, and a guided tour runs on first launch, matched to experience (New, Used a little, Experienced). It can be replayed from Help.
+
+<!-- 08-0143 -->
+**New look, old features: all of them**
+
+<!-- 08-0144 -->
+"The theme and the colours I loved the new ones, but the functionality and the features I loved the old one. We did not utilize all the features. They were there for a purpose."
+
+<!-- 08-0145 -->
+- Every redesigned screen keeps every function of the old one.
+
+<!-- 08-0146 -->
+- A picture that drops a button, count, view, filter, menu or panel is wrong, however nice it looks.
+
+<!-- 08-0147 -->
+- Before a new screen is shown, it gets a checklist of the old features, each ticked off in the new picture.
+
+<!-- 08-0148 -->
+- We make a plan first, then build, so losing a feature is unlikely; the checklist is the safety check.
+
+<!-- 08-0149 -->
+**Never delete a look**
+
+<!-- 08-0150 -->
+"Don't delete the old stuff. If there is something new, just add a theme out of it, maybe a theme view, so that we don't lose features."
+
+<!-- 08-0151 -->
+- When a screen gets a new design, its old look is never thrown away.
+
+<!-- 08-0152 -->
+- The old look becomes a theme you can pick only when I say so.
+
+<!-- 08-0153 -->
+- Otherwise it is saved in History, with its picture, as a record.
+
+<!-- 08-0154 -->
+- Either way, no feature is lost.
+
+<!-- 08-0155 -->
+**Keep, but don't crowd**
+
+<!-- 08-0156 -->
+"Many features have been lost in the name of simplicity." "Nothing should be left untouched. At the same time, nothing important should be ruined just for the sake of keeping everything."
+
+<!-- 08-0157 -->
+*When simplifying:*
+
+<!-- 08-0158 -->
+- Every feature must still have a place afterwards.
+
+<!-- 08-0159 -->
+- Each leftover item is kept, changed or dropped, with a reason.
+
+<!-- 08-0160 -->
+*When it gets crowded:*
+
+<!-- 08-0161 -->
+- A crowded screen is flagged.
+
+<!-- 08-0162 -->
+- What is important is never ruined just to keep everything.
+
+
+<sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › Not AI-made</sub>
+
+<!-- 08-0223 -->
+**Quality bar**
+
+<!-- 08-0224 -->
+- Text contrast 4.5:1 or more; large text 3:1 or more; icons and controls 3:1 or more.
+
+<!-- 08-0225 -->
+- Touch targets 44 pt or more.
+
+<!-- 08-0226 -->
+- No overlap, no cut-off text.
+
+<!-- 08-0227 -->
+- Paint covers whole words.
+
+<!-- 08-0228 -->
+- Light and dark (night paper) both done.
+
+<!-- 08-0229 -->
+- iPad first; the PC uses the same design.
+
+<!-- 08-0230 -->
+**The finish line**
+
+<!-- 08-0231 -->
+No bugs, looks like the approved pictures, works properly, reliable, and refined in the small things (hover, selected and drag states in natural tones): "a finished product".
+
+
+<sub>From V3: Design › 1. Principles › Design Rulebook Version 2 › 1. Principles › Real, meaningful content</sub>
+
+<!-- 08-0232 -->
+#### Real, meaningful content
+
+<!-- 08-0233 -->
+- **Tell the story, not just the count.** A view shows what went in, what came out, how long it took, how many rounds, the flow and what was learned. "Not I made a lot of pizzas, but this much flour was needed, this much is done, cooked this long, this many cycles."
+
+<!-- 08-0234 -->
+- **Real data, never generic.** Every chart, ring, board and flow shows our own real flow, read from our records. Visual quality now, no compromise.
+
+<!-- 08-0235 -->
+- **Stories must give an idea.** A summary story that tells nothing is a fault: "What do I get an idea from this story? It is meaningless."
+
+<!-- 08-0236 -->
+- **New parts look new and feel alive.** Cards that look like "the oldest kind of way" are rejected; every new part follows the new design rules and is visually interactive (tappable counts, live bars). A page format that is less interactive than earlier pages is sent back, even if its content passes.
+
+<!-- 08-0237 -->
+&#91;image: Reference: project cards with cover photos\]
+
+<!-- 08-0238 -->
+Project cards: cover photos make the page feel alive; clear order on each card (name, dates and category, progress, tasks left, days to deadline).
+
+
+<sub>From V3: Design › 2. Theme › 2. Theme</sub>
+
+<!-- 09-0001 -->
+#### 2. Theme
+
+<!-- 09-0002 -->
+The theme is Sketchbook: one base theme shared by everything, plus small tweaks per task, with two looks only, Day and Night. No violet, no glass. Where an older shared rule differs from Sketchbook, Sketchbook wins.
+
+
+<sub>From V3: Design › 2. Theme › 2. Theme › The Sketchbook look › Colours</sub>
+
+<!-- 09-0012 -->
+#### Colours
+
+<!-- 09-0013 -->
+**Day and Night**
+
+<!-- 09-0014 -->
+- Two themes only: Day and Night. Sepia is removed (my own removal); a saved "sepia" opens as Day. Day is the default.
+
+<!-- 09-0015 -->
+- Day and Night follow Obsidian. The theme follows Obsidian's own light or dark setting. Picking dark in Obsidian shows Night; tapping the Day card in the plugin's Settings switches Obsidian to light.
+
+<!-- 09-0016 -->
+- Drawings follow the theme. Every drawing (mind maps, summary boards, sketches, diagrams) uses a light paper (the AI's choice from the paper references) and dark ink by day, and the Night theme's own colours at night. Never a light day sheet on the Night screen.
+
+<!-- 09-0017 -->
+- Plain paper behind boards. No dotted background on canvas boards: a simple clean background in the theme's paper colour while the new look is on. With the new look off, Obsidian's default stays.
+
+<!-- 09-0032 -->
+- Card-type pills (concept, example, question, problem, fix, source, my take) each have a soft tint and an ink; a type pill always shows icon + word, never colour alone.
+
+<!-- 09-0033 -->
+- Graph phase colours 0 to 8 are never a status, accent or danger colour.
+
+<!-- 09-0034 -->
+- Never type a colour by hand; change the palette and rebuild the tokens.
+
+<!-- 09-0035 -->
+- Faded text uses the muted colour, never opacity, so it still passes 4.5:1 by day and night (for example past days in a calendar).
+
+<!-- 09-0036 -->
+- Bar colours match the theme. Progress bars that are too dark or too bright for the theme are wrong.
+
+<!-- 09-0037 -->
+- One named contrast exception: the Day muted text at 4.49:1 is accepted as a named exception to the 4.5:1 rule; buttons under 44 pt are fixed in the polish round.
+
+<!-- 09-0038 -->
+- Open check: the "Again" wine red next to the Personal brick red must be checked on the real iPad screen at night.
+
+<!-- 09-0039 -->
+- Detail text (Day): #2B3445, a darker ink than muted for small detail lines in drawings, so they are never pale or blurry. Night: #DDD6C8, a slightly dimmer cream than the main ink.
+
+<!-- 09-0040 -->
+- **Paper is the AI's choice.** The exact paper colour is not fixed: the AI picks the paper that suits each page or drawing, from these references, all kept: cool light grey (#eceff1, the palette's Day paper), sketchbook cream, and the Database tab's warm papers (#fffaf3 by day; #1f1c19 / #2a2622 at night). The Night theme itself stays charcoal.
+
+<!-- 09-0047 -->
+**Progress style**
+
+<!-- 09-0048 -->
+Bars for progress; a ring only for the Pomodoro clock; a donut only for parts of a whole; plain numbers for counts; the streak as plain text.
+
+
+<sub>From V3: Design › 2. Theme › 2. Theme › The Sketchbook look › Letters and fonts</sub>
+
+<!-- 09-0049 -->
+#### Letters and fonts
+
+<!-- 09-0050 -->
+- **Reading font:** Atkinson Hyperlegible ("easy to read"; picked over Nunito).
+
+<!-- 09-0051 -->
+- **UI font:** the system font first (SF on Apple devices), then Inter. Numbers in stats line up (tabular numbers); steady digits for timers.
+
+<!-- 09-0052 -->
+- **Headings** clean; handwriting only as small accents. Handwriting faces: Patrick Hand (titles), Kalam Bold (marker titles), Caveat (tiny notes and tags).
+
+<!-- 09-0053 -->
+- **Type scale:** display 40, h1 30, h2 24, h3 18, body 16, small 13, micro 11. Page text 15 px or more; text lines about 72 characters wide by default, changing automatically with text size and other reading settings.
+
+<!-- 09-0054 -->
+- **Frame sizes:** the frame uses only four sizes (h3, body, small, micro). Card and group labels are 12.5 px semibold, sentence case, no capitals or letter-spacing.
+
+<!-- 09-0055 -->
+- **No slashed zero.** Atkinson Hyperlegible's slashed zero ("Ø4") is turned off through font settings, or numbers use Nunito.
+
+<!-- 09-0056 -->
+&#91;image: Reference: Nunito against Atkinson Hyperlegible, side by side\]
+
+<!-- 09-0057 -->
+Reading letters: Nunito (left) against Atkinson Hyperlegible (right). Picked: Atkinson, "easy to read".
+
+<!-- 09-0058 -->
+**Quick fonts:** Easy to read (Atkinson Hyperlegible, the default), Classic (Literata), Handwritten (Patrick Hand).
+
+<!-- 09-0059 -->
+&#91;image: Reference: which three quick fonts are offered first\]
+
+<!-- 09-0060 -->
+Quick fonts. Decided: A, Easy to read, Classic, Handwritten.
+
+<!-- 09-0061 -->
+**More fonts:** Inter, Lexend, JetBrains Mono, Caveat, OpenDyslexic. A Bookerly-style reading face (Literata) is opt-in.
+
+<!-- 09-0062 -->
+**Fonts in more detail** (free, open licence, self-hosted): for long reading, Literata, Source Serif 4, Atkinson Hyperlegible and Lexend; for handwriting, Caveat, Kalam (also Devanagari, good for Hindi), Patrick Hand and Shantell Sans. Label the easy font "Easier reading", not "for dyslexia", and keep spacing sliders. Show each font in a live preview tile with my own sentence; cap the list. Fonts are self-hosted and load only when chosen or previewed.
+
+
+<sub>From V3: Design › 2. Theme › 2. Theme › The Sketchbook look › Icons</sub>
+
+<!-- 09-0063 -->
+#### Icons
+
+<!-- 09-0064 -->
+- **Style:** Lucide only, 1.75 stroke on a 24 grid, rounded ends, no fills, current text colour.
+
+<!-- 09-0065 -->
+- **Sizes:** 20 in the app, 16 in dense rows, 24 in the side rail.
+
+<!-- 09-0066 -->
+- **Icon tiles:** a 32 px square, radius 8, soft accent or grey fill.
+
+<!-- 09-0067 -->
+- **Levels:** Beginners see icons only; Professionals see icon and name.
+
+<!-- 09-0068 -->
+- **Labels:** every icon-only button has a screen-reader label and a tooltip.
+
+<!-- 09-0069 -->
+- **Picks:** Library = books on a shelf; Notebooks = ruled notebook; Review = repeat arrows around a card. Pen, pencil, marker and highlighter each get their own icon.
+
+<!-- 09-0070 -->
+- **Never:** arrow characters used as icons; a sparkle icon; old icons in a new picture.
+
+<!-- 09-0071 -->
+&#91;image: Reference: icon stroke 1.6 or 1.75\]
+
+<!-- 09-0072 -->
+Icon stroke. Decided: B, 1.75 (the picture won over the newer document).
+
+<!-- 09-0073 -->
+&#91;image: Reference: rail icons for Notebooks and Review\]
+
+<!-- 09-0074 -->
+Rail icons. Decided: A, ruled notebook and repeat arrows around a card.
+
+
+<sub>From V3: Design › 2. Theme › 2. Theme › The Sketchbook look › Spacing, corners and layers</sub>
+
+<!-- 09-0075 -->
+#### Spacing, corners and layers
+
+<!-- 09-0076 -->
+- **Spacing:** 4-point grid only: 2, 4, 8, 12, 16, 20, 24, 32, 40, 48 (48 is the normal top; 64 and 80 only when needed, for rare big page-level gaps such as around a large banner). Inside a control 8 to 12; related items 8; groups 16 to 24; sections 32 to 48. Page margins: 16 phone, 24 tablet, 32 desktop.
+
+<!-- 09-0077 -->
+- **Radius:** input 8, menu and well 14, card and dialog 20, sheet 24, chips pill, toast 14 (pill on one line). Buttons, chips and segmented controls are pills; chips inside rows and shortcut keys 6; sidebar and command palette 16.
+
+<!-- 09-0078 -->
+- **Nested corners:** inner radius = outer radius minus padding.
+
+<!-- 09-0079 -->
+- **Layers, low to high:** base 0, sticky 10, rail and tab bar 20, floating bar 25, drawers 30, sheet 35, dialog 40, pop menu 45, status bar 50, pills 55, toast 60. A menu opened inside a dialog shows on top of it, so every choice can be seen.
+
+<!-- 09-0080 -->
+- **Elevation:** resting card, menu, dialog; day shadows light and blue-ink tinted, night shadows black and deeper.
+
+<!-- 09-0081 -->
+&#91;image: Reference: how round are menus, cards, panels and toasts\]
+
+<!-- 09-0082 -->
+Radii. Decided: mixed; menus take B ("this one looks better"), everything else A (cards 20, inputs 8, sheets 24).
+
+
+<sub>From V3: Design › 2. Theme › 2. Theme › The Sketchbook look › Motion</sub>
+
+<!-- 09-0083 -->
+#### Motion
+
+<!-- 09-0084 -->
+| Name | Value | Used for |
+| --- | --- | --- |
+| fast | 120 ms | hover, press, colour |
+| medium | 180 ms | menus, tooltips, chips |
+| slow | 240 ms | dialogs, sidebar, card flip |
+| card open / close | 200 ms / 130 ms | fade, scale .96 to 1, rise 6 px |
+| new pick | .93 to 1 in 280 ms | a chosen option pops |
+| changed control | nothing extra | the control's own change shows it |
+| press | scale .97 | buttons |
+
+<!-- 09-0085 -->
+- Curve: cubic-bezier(0.22, 1, 0.36, 1), ease-out, no bounce (except the satisfying motion below). Exit takes about two thirds of the enter time (80 / 120 / 160). A gentle spring with no visible bounce for toggles and drops. A switch's knob (thumb) slides across in about 380 ms (see the satisfying motion below).
+
+<!-- 09-0086 -->
+- Satisfying motion: real springs, like Apple, with a little game feel, like dropping a troop in Clash Royale. Used for drag and drop, the main button presses and card decks; everything else stays calm. Everything that moves here uses a spring, not a fixed time: it keeps the finger's speed when let go, moves in one continuous motion (no stop and start), and can be grabbed again mid-motion. Spring: stiffness about 170, damping about 26 (no visible bounce). One feel, adjusted for size and distance so it feels the same: things that travel far, like a tool bar docking to a side, use a softer spring (about 110 and 21), carry only about half of the flick speed, and change shape smoothly (about 420 ms) when they turn upright; bigger things lift less (cards 1.1×, bars and decks about 1.06×, text boxes 1.05×, list rows 1.04×). The same feel everywhere something is dragged: cards, list rows, text boxes, bars (docking too) and card decks; text boxes lift a little less (1.05). Pick up: a quick wiggle (about 300 ms), a lift to 1.1× with a deeper shadow, a soft paper tap and a tiny vibration. Drag: the item sticks to the finger with no lag; a see-through copy shows where it will land (lists also show a drop line). The landing spot pops in the theme's own accent colour, so it is clear where the item will dock without breaking the calm: a soft accent fill with a dashed accent border, and the drop line and dock zones in the same accent. In any theme, take its accent; in Sketchbook that is blue (Day: fill #dae7f3, border and line #1d65a0; Night: fill #2d3441, border and line #9cbbe3), and the other items spring aside to make room. Drop: the spring carries the item into place; as it arrives it gives a light squeeze, bigger after a fast flick and barely visible after a slow drop, with a quiet wood tap and a tiny vibration. Let go without moving: it springs back into the same spot with the same gentle settle and squeeze. Tapping the pin gives the same light squeeze and a soft click. New items spring in. Sounds: short (30 to 150 ms), soft, low and warm, never sharp; paper and wood only; they can be turned off in Settings. Switches: the knob slides in about 380 ms, stretches a little while pressed, and makes a soft click. Main buttons: press in to about 0.93× in 60 ms with a paper tap, then spring back in about 300 ms; ordinary buttons keep the calm press (0.97×, about 120 ms). Card decks: flick the top card sideways to send it to the back; a small drag springs it back; the cards behind sit slightly smaller and lower. The wiggle plays the moment an item is picked up, after any hold that item needs. Sounds start only after the first tap, because phones block sound until then. Reduced motion: no wiggle, squeeze or spring; the item simply moves into place. The approved demo of all of this is the "Satisfying motion demo" page (https://claude.ai/artifact/Qhcp7ERoLJ4fbfo9CXzeZd): build it the same way in every app.
+
+<!-- 09-0087 -->
+- Nothing extra on a changed control: the control's own change is the proof, with no glow and no ink tick; each change is still one Undo.
+
+<!-- 09-0088 -->
+- Reduced motion: every movement becomes a 120 ms fade; lifting, gliding, sliding and card motion become instant, but the states still change.
+
+<!-- 09-0089 -->
+- Nothing animates while typing or drawing.
+
+<!-- 09-0090 -->
+&#91;image: Reference: one set of motion times or a loose 150 ms\]
+
+<!-- 09-0091 -->
+Motion scale. Decided: A, one motion scale.
+
+
+<sub>From V3: Design › 2. Theme › 2. Theme › The Sketchbook look › Component looks</sub>
+
+<!-- 09-0092 -->
+#### Component looks
+
+<!-- 09-0093 -->
+- **Buttons:** main (accent fill, pill), secondary (light fill, border), soft (soft accent fill), ghost (no fill), danger (wine red). Each has normal, hover, pressed (scale .97), focus ring, disabled (40 %), and loading (spinner replaces the icon, width stays).
+
+<!-- 09-0094 -->
+- **Inputs:** 44 high, radius 8, label above, hint below. Errors show a red border plus an icon and a message, never colour alone.
+
+<!-- 09-0095 -->
+- **Cards:** light surface, radius 20, padding 16; hover lifts; selected shows a 1.5 px accent ring; pressed scale .99; while dragged, a card lifts and tilts 2°, with the tilt off under reduced motion.
+
+<!-- 09-0096 -->
+- **Menus:** solid paper, rows radius 8, group labels small, shortcuts on the right, danger items last after a divider.
+
+<!-- 09-0097 -->
+- **Tabs and segmented controls:** a pill track; the selected pill slides. Tabs inside pages may use an underline.
+
+<!-- 09-0098 -->
+- **Active tool:** shows by more than colour: a short ink underline sits under the chosen tool, not only a colour tint.
+
+<!-- 09-0099 -->
+- **Chips:** pill, 28 high, optional × with a full-size tap area.
+
+<!-- 09-0100 -->
+- **Toasts:** solid; pause on hover.
+
+<!-- 09-0101 -->
+- **Dialogs:** at most 420 wide, main action last, Esc closes.
+
+<!-- 09-0102 -->
+- **Loading:** skeleton blocks at the content's real size, shown after 300 ms; no shimmer under reduced motion.
+
+<!-- 09-0103 -->
+- **Focus:** a 2 px accent ring with a 2 px gap on every control.
+
+<!-- 09-0104 -->
+- **Scroll bars:** one shared scroll bar for every list, never two side by side, with at least 3:1 contrast: a thin pill on a track, with no arrows.
+
+
+<sub>From V3: Design › 2. Theme › 2. Theme › The Sketchbook look › Density</sub>
+
+<!-- 09-0105 -->
+#### Density
+
+<!-- 09-0106 -->
+- **Comfortable** (default): 44 pt controls and rows.
+
+<!-- 09-0107 -->
+- **Compact:** tightens spacing only, one step down in lists. Targets stay 44 and text never shrinks.
+
+<!-- 09-0108 -->
+&#91;image: Reference: can Compact mode shrink targets\]
+
+<!-- 09-0109 -->
+Compact density. Decided: A, targets stay 44; only spacing tightens.
+
+
+<sub>From V3: Design › 2. Theme › 2. Theme › The Sketchbook look › How the theme works</sub>
+
+<!-- 09-0110 -->
+#### How the theme works
+
+<!-- 09-0111 -->
+- Everything uses named values (tokens): colours, spacing, radius, type, shadow and motion. No typed-in hex codes or arbitrary pixel values.
+
+<!-- 09-0112 -->
+- Feelings become numbers: an answer like "too heavy" or "too round" is turned into a number by the AI and written back into the theme, so nothing is guessed.
+
+<!-- 09-0113 -->
+- To use the look in another app: copy the tokens file and the fonts folder (free OFL fonts), use the variables for colours, paper, fonts, radii and spacing, build screens from the parts and follow the rules.
 
 
 <sub>From V3: Design › 3. App screens › 3. App screens › The frame › More, sheets, dialogs and menus</sub>
@@ -2533,6 +3339,138 @@ Design wishes I only said in chat.
 
 <!-- 15-0839 -->
 - Every screen is checked in Day and Night and at phone width; things I noticed then: the Night highlight was too faint, the settings were cramped, the jump chips were misaligned.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 4. Visuals › Charts and project visuals</sub>
+
+<!-- 15-1135 -->
+#### Charts and project visuals
+
+<!-- 15-1136 -->
+- **Clean bars, exact numbers on request.** Bars stay clean; a toggle under them shows the exact percent. "Show numbers" is closed by default and stays open on that device until I close it (not synced).
+
+<!-- 15-1137 -->
+- **Time shown by length, not clock.** Day plan blocks are sized by how long they take (2 h, 3 h), with no clock times.
+
+<!-- 15-1138 -->
+- **Charts I loved:** the plan-against-actual chart (keep it); a themed done and pending visual with an "at this pace" time; time and cost side by side, totals by default, with a date filter. Keep every purpose chart built before.
+
+<!-- 15-1139 -->
+- **Flow over time.** The Flow view is the journey over time with time and cost: simple on top, depth on tap. A flowchart view shows the whole flow in one easy picture beside the mind map.
+
+<!-- 15-1140 -->
+- **Hill chart and budget bar.** Each part shows a hill chart from "Finding out how" (left) to "Only doing it" (right), and a budget bar written as text, such as ▰▰▰▱▱▱ 1.5 of 3 days · then we cut, not add days. Status colours in plan maps: done green, building orange, to do grey.
+
+<!-- 15-1141 -->
+- **Board cards** have a picture on top; the dashboard sits at the top of the board.
+
+<!-- 15-1142 -->
+- **The graph is the real Obsidian graph,** never a drawn copy: coloured by life area (or by part, for a project), home pages (maps) shown in gold, archives hidden. My own graph settings are never changed.
+
+<!-- 15-1143 -->
+- **Canvas maps:** one colour per part, titled group frames, a readable default zoom and status chips; Excalidraw where it looks better.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 4. Visuals › More visual rules</sub>
+
+<!-- 15-1144 -->
+#### More visual rules
+
+<!-- 15-1145 -->
+- **Review stats:** a retention line with the target band shaded, due-forecast bars, a mastery bar per notebook and a heatmap, filtered by notebook and time range.
+
+<!-- 15-1146 -->
+- **Dashboard map:** loved the organisation; remove the "Remembered" review-card ring.
+
+<!-- 15-1147 -->
+- **Section labels (new idea):** a small ribbon label as a section label inside Notes, for sub-headings.
+
+<!-- 15-1148 -->
+- **Highlight meanings:** purple for a section heading, blue for a key term, pink for a limit, green for a rule, yellow for the key lines on a page (about one or two is recommended, not a hard limit: highlight more when the lines need it, but too much yellow stops meaning anything). Purple marks structure and yellow marks importance, so they never clash. Each colour has one job, so a page can be scanned for every limit or every rule at a glance. Soft highlighter tints taken from the final palette (Part 2).
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work › Same product, new look</sub>
+
+<!-- 15-1311 -->
+#### Same product, new look
+
+<!-- 15-1312 -->
+- A new look changes only the style; every feature stays.
+
+<!-- 15-1313 -->
+- New screens show only what the app really has or plans to have.
+
+<!-- 15-1314 -->
+- No invented tabs, areas, buttons or panels. A new idea is written down as a suggestion and waits for my yes.
+
+<!-- 15-1315 -->
+- Before drawing a screen, take a picture of the real one and keep every part in the same spot.
+
+<!-- 15-1316 -->
+- Inside that, the designer can still make it look nicer, and can show a better idea next to the faithful version, marked "new idea".
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work › Checklist for every design and review</sub>
+
+<!-- 15-1341 -->
+#### Checklist for every design and review
+
+<!-- 15-1342 -->
+- [ ] Every colour, size, radius, layer and motion value comes from the tokens; nothing typed by hand.
+
+<!-- 15-1343 -->
+- [ ] Every old function of this area has a place; none is dropped.
+
+<!-- 15-1344 -->
+- [ ] The picture for this screen is approved before the build.
+
+<!-- 15-1345 -->
+- [ ] The look matches the approved picture; where the picture is silent, the rules decide.
+
+<!-- 15-1346 -->
+- [ ] Nothing hover-only.
+
+<!-- 15-1347 -->
+- [ ] Every control is 44 pt or more and works by click, key, finger and Pencil (Scribble on).
+
+<!-- 15-1348 -->
+- [ ] Danger uses the wine red with an icon and a word; the Personal red is not danger.
+
+<!-- 15-1349 -->
+- [ ] Colour is never the only signal; every text pair passes WCAG AA.
+
+<!-- 15-1350 -->
+- [ ] Control edges use the strong line colour.
+
+<!-- 15-1351 -->
+- [ ] Motion uses the tokens; nothing animates while typing or drawing; reduced motion works.
+
+<!-- 15-1352 -->
+- [ ] Each change has one Undo; toasts only for Undo and problems.
+
+<!-- 15-1353 -->
+- [ ] Customising follows the one pattern: tap, ✎ or ⋯, a card beside it; one card at a time.
+
+<!-- 15-1354 -->
+- [ ] Nothing covers the words or the fixed frame.
+
+<!-- 15-1355 -->
+- [ ] Day and Night both checked; no glass, no pure black.
+
+<!-- 15-1356 -->
+- [ ] Edge cases tested: fast taps, Pencil versus finger, offline, reload, small screen.
+
+<!-- 15-1357 -->
+- [ ] Plain words, sentence case, one name per option.
+
+<!-- 15-1358 -->
+- [ ] No glow, no neon, no sparkle icon, no "AI gloss".
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work › Making and checking pictures</sub>
+
+<!-- 15-1377 -->
+- Self-review before showing (Nielsen's ten, short): visible status; real-world words; undo and escape; consistency with the system; error prevention; recognition over recall; shortcuts for experts; minimal design; clear errors; help where needed. Plus: does it match the approved picture and the rules?
 
 
 <sub>From V3: Principles › Personal preference › Personal preference › Test steps</sub>

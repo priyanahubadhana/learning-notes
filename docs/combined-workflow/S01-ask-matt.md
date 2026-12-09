@@ -13,7 +13,7 @@ Also: 01-0058 (S12), 16-0006 (S06).
 
 <sub>Placed by ticket T1.</sub>
 
-## Our workflow, word for word (V3) · 59 blocks
+## Our workflow, word for word (V3) · 62 blocks
 
 
 <sub>From V3: Workflow › Workflow</sub>
@@ -252,6 +252,21 @@ Work is planned in small steps, and nothing is built before you approve the spec
 
 <!-- 04-0057 -->
 - **Small, even tasks with a time guide:** when planning, Claude splits the work into small, even phases and tasks, so each one gets done in a small step. Each feature gets a time limit, set when it is planned, based on how big and how important it is. The limit is only a guide: if a feature runs over, Claude carries on and tells you. It never skips checks to stay on time; quality comes first.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › 7. How we work</sub>
+
+<!-- 15-1309 -->
+#### 7. How we work
+
+<!-- 15-1310 -->
+How we make design decisions together: how we decide, which rule wins, the clash log, the checklist, recording, tools and cost, and research.
+
+
+<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › Design Rulebook Version 2 › Handoff for the next chat</sub>
+
+<!-- 15-1535 -->
+- Tokens are scarce: say before any big step.
 
 
 <sub>From V3: Principles › Personal preference › Personal preference › Tokens are scarce</sub>

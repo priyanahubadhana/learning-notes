@@ -2,6 +2,12 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 9 Dec 2026: combined workflow, V3 inside Matt Pocock's skill map (own branch, not merged)
+
+- **What:** `docs/combined-workflow/` holds every word of the owner's "My Claude development workflow Version 3" (all 16 tabs, 3,445 blocks), each block placed in the Matt skill where it fits (36 sections for his 40 skills, plus S99 "our own"); every section has a fit note (STE line + plain line) and the clash lines. Built with Matt's own flow: spec, tickets, 9 parallel helpers, two-axis review, fix round, focused audit. Helpers chose places by block id; a script copied the text, so nothing was retyped. `tools/check.py` passes. V3 was only read (version 1796811781-3ae6 unchanged).
+- **Why:** the owner asked for the merge with full permission while away; a separate document, no change to V3.
+- **Files:** docs/combined-workflow/, docs/tools/matt-pocock-skills/merge/ (v3-source, tools, assign, notes, SPEC, TICKETS, PROGRESS, RETRO, HANDOFF), docs/DECISIONS.md, docs/CHANGELOG.md.
+
 ### 9 Dec 2026: Matt Pocock's skill pack installed (own branch, not merged)
 
 - **What:** 40 skills from github.com/mattpocock/skills (commit 1fffdf0c) copied into `.claude/skills/` (engineering, productivity, misc, in-progress; no Codex `agents/openai.yaml`). Every file was read first (three read-only checks: no hidden instructions, no data sent out). `code-review` renamed `mp-code-review` (clash with the built-in `/code-review`) and its callers updated; a guard against its known runaway sub-agent loop added. His README (skill map and workflow), GLOSSARY, LICENSE (MIT), docs/ and bucket readmes in `docs/tools/matt-pocock-skills/`; local changes and watch-outs in its LOCAL-CHANGES.md.

@@ -25,7 +25,7 @@
 
 <sub>Note from ticket T8.</sub>
 
-## Our workflow, word for word (V3) · 1173 blocks
+## Our workflow, word for word (V3) · 1172 blocks
 
 
 <sub>From V3: Principles › Design</sub>
@@ -4712,13 +4712,6 @@ Y21: Brandy Agerbeck's site: the watercolour paint dots. "Look so realistic, but
 <a id="b15-1242"></a>
 
 **Where pictures live:** every picture sits right beside the rule it belongs to, even when that means showing it twice. The thousands of other original pictures (redrawn screens, mock-ups, proof screenshots, galaxy versions, palettes, banners, app test shots) are listed with their folders in Version 1's picture index, for when an original is needed.
-
-
-<sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 4. Visuals › Design notes from my other projects</sub>
-
-<a id="b15-1243"></a>
-
-#### Design notes from my other projects
 
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 5. Versions</sub>

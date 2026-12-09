@@ -10,7 +10,7 @@
 
 <sub>Note from ticket T5.</sub>
 
-## Our workflow, word for word (V3) · 25 blocks
+## Our workflow, word for word (V3) · 26 blocks
 
 
 <sub>From V3: Design › 4. Visuals › How the AI picks a diagram › Design notes from my other projects</sub>
@@ -70,6 +70,10 @@ ARIA (dating coach) and the Indo-Western clothing outreach have no design decisi
 
 <sub>From V3: Design › Design Rulebook Version 2 (original, kept as record) › 4. Visuals › Design notes from my other projects</sub>
 
+<a id="b15-1243"></a>
+
+#### Design notes from my other projects
+
 <a id="b15-1244"></a>
 
 ARIA (dating coach) and the Indo-Western clothing outreach have no design decisions yet.
@@ -122,6 +126,7 @@ ARIA (dating coach) and the Indo-Western clothing outreach have no design decisi
 ## Why these have no Matt home
 
 - Design notes of other projects; no Matt skill covers them
+- Heading goes with its body 15-1244..15-1255 and its twin 11-0291
 - follows its twin 11-0292
 - follows its twin 11-0293
 - follows its twin 11-0294

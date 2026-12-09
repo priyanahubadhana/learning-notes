@@ -23,9 +23,9 @@
 
 - **Fit:** Claude picks a diagram by the reader's main need, draws it in the approved style, and writes the doc by the V3 working rules. Before Claude uses an outside skill, it reads it, then keeps its own changed copy (fork) with the licence file ([11-0166](S26-writing-for-agents.md#b11-0166)..[11-0167](S26-writing-for-agents.md#b11-0167), [04-0031](S26-writing-for-agents.md#b04-0031)..[04-0033](S26-writing-for-agents.md#b04-0033)).
 - **Plain:** Choose the picture that makes the reader understand fastest, and taste a guest chef's recipe before you copy it into our own cookbook.
-- **Fit:** The owner's note-making style ([10-0452](S26-writing-for-agents.md#b10-0452)..[10-0458](S26-writing-for-agents.md#b10-0458) and its V2 record twin [15-0841](S26-writing-for-agents.md#b15-0841)..[15-0846](S26-writing-for-agents.md#b15-0846)) sits here, with Visuals over words: keywords, flow arrows, cycle notes, 10 to 20 big lines a page.
+- **Fit:** The owner's note-making style ([10-0452](S26-writing-for-agents.md#b10-0452)..[10-0458](S26-writing-for-agents.md#b10-0458) and its V2 record twin [15-0840](S26-writing-for-agents.md#b15-0840)..[15-0846](S26-writing-for-agents.md#b15-0846)) sits here, with Visuals over words: keywords, flow arrows, cycle notes, 10 to 20 big lines a page.
 - **Plain:** How the owner likes notes drawn: few words, arrows and loops.
-- **Also:** [11-0291](S99-our-own.md#b11-0291)..[11-0303](S99-our-own.md#b11-0303) is in S99; the twin heading [15-0840](S26-writing-for-agents.md#b15-0840) is in S36.
+- **Also:** [11-0291](S99-our-own.md#b11-0291)..[11-0303](S99-our-own.md#b11-0303) (other projects) is in S99, with its V2 record [15-1243](S99-our-own.md#b15-1243)..[15-1255](S99-our-own.md#b15-1255).
 
 <sub>Note from ticket T5.</sub>
 

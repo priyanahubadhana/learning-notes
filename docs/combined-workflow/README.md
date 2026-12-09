@@ -12,7 +12,7 @@ In plain words: Matt's skills are the rooms of a house; our V3 rules are the fur
 | [S02](S02-grill-with-docs.md) | /grill-with-docs | Grilling with a paper trail (glossary, decision records) | 12 |
 | [S03](S03-grilling.md) | /grilling, /grill-me | The interview itself: one question at a time until settled | 22 |
 | [S04](S04-domain-modeling.md) | /domain-modeling | Shared words (glossary) and decision records (ADRs) | 343 |
-| [S05](S05-prototype.md) | /prototype | Throwaway prototypes: logic, and UI variations to look at | 1173 |
+| [S05](S05-prototype.md) | /prototype | Throwaway prototypes: logic, and UI variations to look at | 1172 |
 | [S06](S06-handoff.md) | /handoff, /claude-handoff | Handoffs between chats, folders and people | 72 |
 | [S07](S07-to-spec.md) | /to-spec | Turning decisions into a spec | 490 |
 | [S08](S08-to-tickets.md) | /to-tickets | Cutting a spec into tracer-bullet tickets with blocking edges | 11 |
@@ -44,4 +44,4 @@ In plain words: Matt's skills are the rooms of a house; our V3 rules are the fur
 | [S34](S34-perfect-docs.md) | /perfect-docs | The target shape of a documentation site | 0 |
 | [S35](S35-software-factory.md) | /software-factory | Running agents as a software factory | 0 |
 | [S36](S36-writing-beats.md) | /writing-beats, /writing-fragments, /writing-shape | Writing prose: beats, fragments, shape | 0 |
-| [S99](S99-our-own.md) | — | Our own: V3 material no Matt skill covers (reason required per block group) | 25 |
+| [S99](S99-our-own.md) | — | Our own: V3 material no Matt skill covers (reason required per block group) | 26 |

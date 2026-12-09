@@ -1,0 +1,7 @@
+# Retro (Matt's /retro): what to improve in the setup, most important first
+
+1. **Exact export needs a workaround.** The Claude Docs export returns the tab inside the chat as base64; retyping it by hand risks a changed character. Worked: decode it with a script from the session log / saved tool results (`tools` steps in PROGRESS.md). Improve: keep `tools/blocks.py` + the extract step as a reusable script for any future V3 snapshot.
+2. **Helpers placed the same text two ways.** The V2 rulebook repeats the current design tabs; split across tickets, 629 of 1,325 repeated texts landed in different sections. Fixed by rule 8 (record copies follow their twin). Improve: put the twin rule in the tickets from the start, or give one ticket both copies.
+3. **A test that always passes.** The first "every skill is named" check passed on the header the assembler itself wrote. The Standards reviewer caught it. Improve (deterministic check): a check must look only at text a helper wrote.
+4. **Never retype, only point.** Helpers chose places by block id; a script copied the text. Result: 0 word changes in 3,445 blocks, proven by a script. Keep this pattern for any "word for word" job.
+5. **Two-axis review then focused re-check, then stop** (Matt's advice in docs/engineering/code-review.md): one review round found 24 moves and 10 note fixes; the focused re-check found 1 stale note. No third broad round.

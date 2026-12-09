@@ -1,0 +1,108 @@
+# Conflicts audit: your rules, Matt's skills, pstack, Spec Kit (9 Dec 2026)
+
+**What this is:** every conflict found when your own method, Matt Pocock's 40 skills, the 42 pstack skills and the 9 Spec Kit skills sit together. Read only: nothing was changed. Source checked: branch `claude/handoff-split-s05-s12-fquvve` at 9520316; pstack compared with pstack-claude at 83e5ca3d.
+
+**How it was done:** seven readers each read their share of the skills in full (every file in each skill folder) next to CLAUDE.md, rules/, METHOD-v2, AGENTS.md, HOW-WE-BUILD and V3. One reader looked only for skill-versus-skill clashes, and one only for clashes inside our own rules. **229 findings: 33 high, 113 medium, 83 low.** About 200 are new; the rest repeat a Clash line the combined workflow already has, often with something new added.
+
+**How to answer:** reply with the decision number and a letter, like "R1 C, R2 yes, D4 A". Or reply "all picks" and list only the ones you want different. **C** is always the "let Claude judge" option, where that is safe.
+
+---
+
+## Part 1 · Three root decisions (these settle about half of everything below)
+
+### R1 · Which rule wins when your own files disagree?
+Your rules exist in three versions that disagree: CLAUDE.md and rules/ (22 Nov, in force); your 26 Nov answers (approved but not applied yet, `docs/plans/rule-changes-2026-11-26.md`); and V3 (8–9 Dec). The combined workflow always follows V3 against the skills but never says whether V3 beats CLAUDE.md, so V3 quietly overrides it. About half the findings below are really this one finding.
+- **A.** Your newest dated word wins; CLAUDE.md is updated to match before the skills go live.
+- **B.** CLAUDE.md always wins; V3 is a wish list until a phase end writes it into CLAUDE.md.
+- **C.** Finish the 26 Nov changes (step 2b) first. Then answer one short sheet of the V3-versus-CLAUDE.md rows (D1 to D9 below). After that, every skill points to CLAUDE.md for counts and models and never repeats them, and Claude uses judgment where CLAUDE.md says nothing.
+- **Pick: C.** It removes the drift at the root and keeps "rules change only at a phase end". Case against: the skills merge waits until 2b is done.
+
+### R2 · Which rules never bend, even for Claude's judgment?
+Proposed "hard rules" (no "let Claude judge" option ever): never delete or weaken a test; never drop a feature; never risk data loss; no money, logins or secrets without you; never push to main or force-push; never change an approved picture without you. Everything else is a default Claude may depart from with a reason, logged in DECISIONS.md.
+- **Yes**, as written / **Yes, plus**: name any to add / **No**: tell me which to remove.
+- **Pick: yes.** This is what lets the skills keep their freedom safely. Case against: "a reason, logged" relies on the log being read at each phase end.
+
+### R3 · Which skills may load by themselves?
+Today 81 of the 82 merged skills (and all 9 Spec Kit skills) can switch on by themselves when a request looks like theirs. So "review my branch" can wake seven different reviewers, a design chat can start /prototype writing code into the app, and the writing skills can reword your own text.
+- **A.** Only small advice skills load by themselves (the principle-* cards, /bro, /how, /why, /typescript-best-practices). Every skill that does work (reviews, prototypes, handoffs, specs, Spec Kit, git setup, clean-ups, rewrites) runs only when called by name or by our workflow.
+- **B.** Leave all on; trust CLAUDE.md to steer.
+- **C.** A, and Claude may suggest a work skill in one line ("/thermos would help here") but runs it only when you or the workflow say so.
+- **Pick: C.** It stops the wrong skill firing and keeps Claude's ideas visible. Case against: you will type a few more slash names.
+
+---
+
+## Part 2 · The big decisions (all 33 high findings, grouped)
+
+Each has its full detail (quotes, file and line) in the files listed at the end.
+
+**D1 · How many questions at once** (five different rules: CLAUDE.md 2 to 5; V3 one at a time in chat, many in a doc; /grilling the whole set; /speckit-clarify one at a time, 5 at most; /speckit-specify up to 3). A V3: one in chat, a full round in a doc. B CLAUDE.md: 2 to 5. **C** V3's rule, plus one shared question format (a full question, one "why it matters" line, my pick first, "yes" accepts it), and Claude may group 2 or 3 tightly linked questions when one alone makes no sense. **Pick C.** Against: changing CLAUDE.md waits for the phase end.
+
+**D2 · Failed tries before the next model takes over** (2 in V3; 3 in CLAUDE.md; "3, then 5 for Opus"; 2 in builder.md; 3/2/1 in your 26 Nov answers). A 3/2/1 (26 Nov). B 2 (V3). **C** One number in CLAUDE.md, which every other file points to; Claude may escalate sooner when it has no new idea left. **Pick C, with the number A.** Against: one more hop for a builder to read.
+
+**D3 · When Fable is used** (only on your word in V3; automatic last step in CLAUDE.md; "if Opus is unsure" in HOW-WE-BUILD). A only on your word. B on the ladder and for planning. **C** Automatic only as the last ladder step, with a small daily cap; planning with Fable only when you open a Fable window. **Pick C.** Against: V3, your newest word, says A.
+
+**D4 · Who writes the tests** (builder.md and /tdd, /implement, /implement-spec: the builder; V3 and 26 Nov: Opus, "the builder never marks its own exam"). A an Opus test-writer for all tests. B the builder. **C** Opus writes the scenario tests from the spec; the builder may add smaller tests underneath (in /tdd's small steps) but may not change Opus's tests. **Pick C.** Against: two test authors per part.
+
+**D5 · Spec Kit tests "optional"** (/speckit-tasks and its template). A change the template to tests first. B stop using /speckit-tasks (see D6). **C** A, plus a note pointing at rules/testing.md. **Pick B if D6 is C, else C.**
+
+**D6 · Spec Kit expects a folder of files; our spec is one two-layer file** (/speckit-analyze stops; plan and tasks write extra files; it also needs PowerShell, which the cloud does not have). A keep only specify and clarify. B write adapters. **C** A, and Claude uses /speckit-clarify's list of blind spots as a checklist on our own spec without running its scripts. **Pick C.** Against: METHOD-v2 lists plan, tasks, analyze and checklist as "used"; that line changes at a phase end.
+
+**D7 · /speckit-specify's quality loop would strip the bottom (technical) layer of template v2.** A turn the loop off. B leave it. **C** keep its checks, aimed only at the top layer. **Pick C.**
+
+**D8 · Seven reviewers for one job** (/mp-code-review, /thermos, the two thermo reviews, /deslop, built-in /code-review and /simplify; plus /implement's own reviews). A only our reviewer agent reviews each part. B keep them all. **C** A, plus /thermos at release (S38), and Matt's code-smell list added to our reviewer as non-failing notes (at most five). **Pick C.** Against: you type /thermos at release.
+
+**D9 · Seams we keep on purpose** (four skills would delete "one-caller" adapters such as `editor/mapping.ts` and the service layer that rules/architecture.md keeps on purpose). A a note in the four skills: the seams named in architecture.md stay. B a note beside each seam. **C** A, and Claude applies the one-adapter rule freely everywhere else. **Pick C.** Against: four local notes to keep up.
+
+**D10 · Matt's DEEPENING deletes old tests** (codebase-design; pstack got a fix, Matt's copy did not). A note: move each old check to the new interface, equal or stronger, never delete. B leave it as a watch-out. C Claude may retire an old test only when the reviewer confirms all its checks are covered, logged. **Pick A** (R2 makes this a hard rule). Against: keeps some tests that would be redundant.
+
+**D11 · /implement-spec: unlimited parallel builders, an integration branch, recursive worktree delete** (breaks the two-lane limit, the one-iPad-run limit, and risks wiping packages on your PC). **A** don't use it; our manager flow already does this job. B patch it. C borrow only its "what is ready next" ordering. **Pick A + C.** Against: none strong.
+
+**D12 · /prototype writes UI variants into the app's code (`src/`) and skips your picture approval.** A run only on request. B write prototypes only to docs/prototypes/. **C** logic prototypes allowed any time as one page in docs/prototypes/; UI prototypes only when you ask. **Pick C** (with R3). Against: in-app prototypes feel truer.
+
+**D13 · Where handoffs live** (V3 Claude Docs; rules/sessions.md a file on the branch; Matt the temp folder, which is lost on reboot). A Claude Docs for all. B the repo for all. **C** builder-to-builder: a file on the branch; chat-to-chat for you: STATE.md plus Claude Docs; never the temp folder alone; keep Matt's "this may be out of date" stamp. **Pick C.** Against: two homes.
+
+**D14 · Where decisions live** (DECISIONS.md, PENDING.md, Claude Docs and Notion, Matt's ADR files, /chief-of-staff's wiki: five homes). **A** app decisions in DECISIONS.md, workflow decisions in the workflow doc; no ADRs, wiki or PENDING. B adopt ADR files. C A, with the skills told that DECISIONS.md is their "ADR" and STATE.md their "wiki". **Pick C.** Against: one long file is harder to link than one file per decision.
+
+**D15 · Pages for you: artifacts or not** (CLAUDE.md "no Claude artifacts"; V3 and planning.md want them for mock-ups). **A** artifacts for things you comment on (mock-ups, pickers, questionnaires); the repo site for specs, state and reports. B no artifacts. C artifacts for everything. **Pick A.** Against: a decision made in an artifact comment must still reach the repo.
+
+**D16 · The old design system is still in rules/** (violet, glass, Sepia, Lucide; V3 replaced all four). A update rules/ at the next phase end. B old rules stay until the new-design migration phase. **C** B, plus one line now: new screens follow V3, old screens keep the old look until their migration part. **Pick C.** Against: two design systems live for a while.
+
+**D17 · Full test runs: every save (V3) versus nightly (CLAUDE.md); "20 of 20" still in CLAUDE.md though you dropped it on 26 Nov.** A full set on every push in GitHub's cloud machines, targeted tests locally. B nightly. **C** A, and Claude picks the repeat count by risk (many repeats for Pencil, ink and bars). **Pick C.** Against: GitHub's free minutes must be checked first (money rule).
+
+**D18 · V3's "ask before any job over 30,000 tokens"** would stop every planned build task (most are planned near 100K). A keep. B only in free-talk and planning chats. **C** ask only for unplanned large jobs or a set share of the week's quota. **Pick C.** Against: you wrote it because tokens ran out before.
+
+**D19 · What still needs you** (V3 lists four; CLAUDE.md six; V3 drops data loss and product decisions). A V3's four. B CLAUDE.md's six. **C** one list in CLAUDE.md: money, logins and secrets, live switches, real-device tests, possible data loss, dropping a feature or changing an approved picture; everything else Claude decides and logs. **Pick C.** Against: more stops than V3.
+
+**D20 · /to-spec posts a spec as a ready-to-build GitHub issue, skipping your confirm sheet; /triage's brief replaces the scenario change.** A note in both: they feed our spec and confirm sheet, never replace them. **Pick A, with Claude free to use their good parts** (to-spec's "no re-interview" summary, triage's plain summary). Against: local edits drift from Matt's upstream.
+
+**D21 · /chief-of-staff "decides itself, then pursues" rule changes.** A offer only; apply at a phase end on your yes. **C** Claude may apply pure tooling fixes (a check that enforces a rule we already have) and files real rule changes for the phase end. **Pick C.**
+
+**D22 · /git-guardrails blocks every `git push`** (our builders must push), duplicates our own guard, and needs bash and jq. **A** never install it; our guard covers it. C add its two extra blocks (`git branch -D`, `git checkout .`) to our own guard. **Pick A + C.** /setup-pre-commit has the same problem (it would switch off our push guard): **never run it.**
+
+**D23 · The thermo reviewers still compare against `main`, and pinned "Opus at medium" is not actually set** (no effort line, so they run at whatever effort the calling chat uses). A fix both agents: the base the task names; add medium effort. **Pick A.** Against: needs one test run to confirm Claude Code reads the effort line.
+
+**D24 · /unslop and /technical-writing would reword your own words** (CLAUDE.md, rules/, V3 quotes, "what I heard"). A note in both: never rewrite your text, only flag it. B run unslop only on request. **Pick A + B.** Also: they overlap with the installed /humanizer; keep one for "remove AI tells" (pick /unslop; it is shorter and numbered).
+
+---
+
+## Part 3 · Everything else (196 medium and low findings)
+
+Most are one-line notes in a skill (for example /deslop must keep our "clear, commented" code and data-safety guards; /how breaks "a helper reads only the files its brief names"; /create-verification-skill still writes `verify/` in four places while its note says `verify-app`; /ketchup has no cap on items; /in-your-own-words should use your words, not Claude's). Smaller items include stale links in our own agents (reviewer.md points into docs/archive; phase-manager.md uses retired files and a Windows path) and wrong facts in the workflow notes ("six local lines" should be five; S06 misquotes V3 16-0007; S39 cites the wrong rule).
+
+- **Answer:** "all picks" accepts every pick in the files below; or name the ones to change.
+- **One open naming question:** your verification skill is called `verify` in phase 1M (1M-05) and in V3, but the pstack note renamed it `verify-app`. **Pick: `verify`**, which matches your plan; the rename's reason was not right.
+- **Left-out pstack skills, compared honestly:** leaving out pstack's /tdd is right (it allows "skip adding a new test"). pstack's /teach does a different job from Matt's: it explains this code or this change now. **Pick: add it as `/explain`**, for the phase-end explanation and "Claude coaches". Two lines are worth borrowing: /recall's "find the owner's original words before stating a ruling", and /interrogate's "a finding counts only if a run proves it" (for the reviewer).
+
+## Full detail
+
+| File | What | Findings (high / medium / low) |
+|---|---|---|
+| [1-pstack-a.md](1-pstack-a.md) | pstack: architect to principle-build-the-lever | 36 (0 / 16 / 20) |
+| [2-pstack-principles-a.md](2-pstack-principles-a.md) | pstack principles, part 1 | 21 (1 / 11 / 9) |
+| [3-pstack-b.md](3-pstack-b.md) | pstack: the rest, plus the thermo agents | 22 (2 / 10 / 10) |
+| [4-matt-a.md](4-matt-a.md) | Matt: ask-matt to prototype | 41 (7 / 21 / 13) |
+| [5-matt-b-speckit.md](5-matt-b-speckit.md) | Matt: research to writing-shape, plus Spec Kit | 41 (5 / 23 / 13) |
+| [6-skill-vs-skill.md](6-skill-vs-skill.md) | Skills that clash with or repeat each other; left-out pstack skills | 37 (6 / 20 / 11) |
+| [7-our-own-rules.md](7-our-own-rules.md) | Clashes inside our own rules; checks of the 23 Clash lines | 31 (12 / 12 / 7) |
+
+Each finding gives: the skill's words and ours (file and line), why it matters, options with one "let Claude judge" option, a pick and the case against.

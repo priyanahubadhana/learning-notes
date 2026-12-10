@@ -2,6 +2,12 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 10 Dec 2026: night-test audit (read only)
+
+- **What:** a word-by-word fact check of the 10 Dec night test, done twice (arm A with our skills, arm B default) in 4 slices each, merged by one reviewer; unit tests and size re-run on the copy (4,850 passed; 318,465 B).
+- **Why:** the owner asked for an audit where nothing is missed, before deciding the 8 pending items.
+- **Files:** docs/audits/night-test/ (PROMPT.md, PROMPT-for-other-chat.md, AUDIT.md, tables/). No app code, main or skills branch changed.
+
 ### 27 Nov 2026: G1, two rare reds of run 46013460259 (r8a)
 
 - **What:** `e2e/pagesBarFade.spec.ts` (test fault): it counted frames drawn in a fixed 600 ms and wanted more than 3; the iPad engine on the hosted machine draws a frame of this glass bar in 230-350 ms, so it saw 2-3. Now the bar's fade is held the moment the bar appears and checked at 11 points from start to end (no move, fades 0 to 1, same bar), then let finish (waited for, not timed). Turning the slide back on makes it fail. 20/20 on ipad-webkit. `e2e/reading.spec.ts` "always open in Reading mode": the Aa button was not found for 20 s once (passed on retry); no recording was kept and it does not happen here (80 runs, also with the processor slowed 6x and 15x), so the cause is not known yet. Two checks now say which state was wrong next time. CI keeps the recordings of a test that passed only on retry, and the timed-taps run no longer empties the shard's recordings folder.

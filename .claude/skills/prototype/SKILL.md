@@ -3,6 +3,8 @@ name: prototype
 description: Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.
 ---
 
+> **Owner's rule (D12):** write prototypes only as one page under docs/prototypes/, never into src/. UI prototypes only when the owner asks.
+
 # Prototype
 
 A prototype is **throwaway code that answers a question**. The question decides the shape.

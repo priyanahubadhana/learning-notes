@@ -125,7 +125,9 @@ describe('theme helpers', () => {
     expect(flipTheme('night')).toBe('day')
     expect(flipTheme('day')).toBe('night')
     expect(flipTheme('sepia')).toBe('night')
+    expect(flipTheme('graphite')).toBe('day')
     expect(themeIcon('night')).toBe('sun')
+    expect(themeIcon('graphite')).toBe('sun')
     expect(themeIcon('day')).toBe('moon')
   })
   it('caps the badge at 99+', () => {

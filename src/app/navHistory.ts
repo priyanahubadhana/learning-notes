@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react'
+import { noteHash } from './cameFrom'
 
 /**
  * Where we are in the app's Back / Forward list, so the ← → buttons know
@@ -60,12 +61,14 @@ export function startNavHistory() {
 /** Adds a history entry; anything ahead of it is gone, as in a browser. */
 export function pushEntry(url: string) {
   history.pushState({ nav: position + 1 }, '', url)
+  noteHash(url)
   setPosition(position + 1, position + 1)
 }
 
 /** Changes the address of the current entry. */
 export function replaceEntry(url: string) {
   history.replaceState({ nav: position }, '', url)
+  noteHash(url)
 }
 
 function subscribe(onChange: () => void) {

@@ -30,6 +30,7 @@ const ORDER = [
   'review',
   'journal',
   'advanced',
+  'plugins',
   'tryNew',
 ]
 
@@ -65,6 +66,7 @@ export type AreaId =
   | 'claude'
   | 'account'
   | 'sync'
+  | 'plugins'
 
 export const CUSTOM_SECTIONS: {
   today: string
@@ -81,6 +83,7 @@ export const CUSTOM_SECTIONS: {
   { today: 'ClaudeArea', area: 'claude', section: 'claude' },
   { today: 'AccountSection', area: 'account', section: 'account' },
   { today: 'SyncSection', area: 'sync', section: 'sync' },
+  { today: 'PluginsSection', area: 'plugins', section: 'plugins' },
 ]
 
 /** The custom screens a v3 section shows, in order. */

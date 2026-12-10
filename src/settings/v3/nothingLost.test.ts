@@ -9,6 +9,7 @@ import '../readingSettings'
 import '../lockSettings'
 import '../../ai/aiSettings'
 import '../../connector/claudeSettings'
+import '../../plugins/pluginSettings'
 import '../../sync/syncSettings'
 import '../accountSettings'
 import {

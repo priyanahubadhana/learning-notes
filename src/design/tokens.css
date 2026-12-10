@@ -218,6 +218,61 @@
   --chart-none: #c4b79e;
 }
 
+/* ---------- Graphite (Obsidian-style dark: flat greys, violet accent) ---------- */
+:root[data-theme='graphite'] {
+  --color-canvas: #1e1e1e;
+  --color-surface-0: #1e1e1e;
+  --color-surface-1: #262626;
+  --color-surface-2: #262626;
+  --color-surface-3: #2e2e2e;
+  --color-neutral-fill: #2a2a2a;
+
+  --color-ink: #dadada;
+  --color-ink-soft: #b4b4b4;
+  --color-muted: #999999;
+  --color-line: #333333;
+  --color-line-strong: #7a7a7a;
+
+  --color-hover: rgba(255, 255, 255, 0.06);
+  --color-pressed: rgba(255, 255, 255, 0.1);
+
+  --color-accent: #a68af9;
+  --color-on-accent: #1e1e1e;
+  --color-accent-soft: rgba(138, 92, 245, 0.18);
+
+  --color-success: #4cc28b;
+  --color-warn: #e8a541;
+  --color-danger: #ff7a6b;
+  --color-success-soft: rgba(76, 194, 139, 0.16);
+  --color-warn-soft: rgba(232, 165, 65, 0.16);
+  --color-danger-soft: rgba(255, 122, 107, 0.16);
+  --color-select: #ffb454;
+
+  /* Flat: solid panels, no blur, no big shadows. */
+  --glass-fill: #262626;
+  --glass-line: #333333;
+  --glass-outer: rgba(0, 0, 0, 0.3);
+  --scrim: rgba(0, 0, 0, 0.5);
+  /* No colour wash: two fully clear layers keep the token shape. */
+  --wash:
+    radial-gradient(at 15% 0%, oklch(0.25 0 0 / 0), transparent 55%),
+    radial-gradient(at 90% 10%, oklch(0.25 0 0 / 0), transparent 50%);
+
+  --elev-1: 0 0 0 1px #333333;
+  --look-page: #1e1e1e;
+  --look-paper: #1e1e1e;
+  --look-edge: #333333;
+  --elev-2: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --elev-3: 0 4px 16px rgba(0, 0, 0, 0.4);
+
+  --chart-2: #d4513f;
+  --chart-4: #3d7bf0;
+  --chart-5: #c97a26;
+  --chart-6: #c94a87;
+  --chart-none: #5c5c5c;
+  color-scheme: dark;
+}
+
 /* ---------- Type scale (UI chrome uses h3, body, small, micro) ---------- */
 @utility t-display {
   font-size: 40px;
@@ -484,6 +539,10 @@
   --sh-tabbar: 56px;
   --sh-sheet: 440px;
   --sh-hit: 44px;
+  /* Chrome type sizes: the same sizes as the t-micro, t-small and t-body utilities above. */
+  --fs-micro: 11px;
+  --fs-small: 13px;
+  --fs-body: 15px;
   --sh-gap: 12px;
 
   /* Shell layer scale (shell-spec 8, D10) */
@@ -532,6 +591,33 @@
     0 1px 2px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.09);
   --v9-knob: #fff;
   --ink-auto: #ececee;
+}
+/* Graphite: same dark card parts as Night, flat (no blur, small shadow). */
+:root[data-theme='graphite'] {
+  --card-fill: #262626;
+  --card-well: rgba(255, 255, 255, 0.055);
+  --card-well-2: rgba(255, 255, 255, 0.1);
+  --card-hair: rgba(255, 255, 255, 0.07);
+  --card-track: rgba(255, 255, 255, 0.16);
+  --sbar-thumb: var(--color-ink-soft);
+  --sbar-thumb-hover: var(--color-ink);
+  --card-hi: none;
+  --card-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --card-scrim: rgba(0, 0, 0, 0.55);
+}
+:root[data-v9][data-theme='graphite'] {
+  --v9-track: rgba(255, 255, 255, 0.17);
+  --v9-thumb: #4a4a4a;
+  --v9-thumb-sh: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --v9-knob: #fff;
+  --ink-auto: #dadada;
+}
+:root[data-theme='graphite'] .glass {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+:root[data-theme='graphite'] ::selection {
+  background: rgba(138, 92, 245, 0.25);
 }
 :root[data-theme='sepia'] {
   --card-fill: rgba(251, 243, 224, 0.94);

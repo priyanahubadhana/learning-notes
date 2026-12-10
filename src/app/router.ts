@@ -17,6 +17,10 @@ export type Route =
   | { kind: 'data' }
   | { kind: 'calendar' }
   | { kind: 'lab' }
+  /** The Excalidraw boards plugin: the list (no id) or one board. */
+  | { kind: 'board'; id?: string }
+  /** The Graph view plugin: pages as dots, note links as lines. */
+  | { kind: 'graph' }
   | { kind: 'settings'; parts: string[] }
   | { kind: 'search'; savedId?: string; query?: Record<string, unknown> }
   | { kind: 'review'; scope: ReviewRoute }
@@ -58,6 +62,10 @@ export function routeToHash(route: Route): string {
         .join('')}`
     case 'lab':
       return '#/lab/pencil'
+    case 'graph':
+      return '#/graph'
+    case 'board':
+      return route.id ? `#/board/${e(route.id)}` : '#/board'
     case 'read':
       return `#/read/${e(route.pageId)}${
         route.at ? `?at=${encodeURIComponent(route.at)}` : ''
@@ -123,6 +131,10 @@ export function parseHash(hash: string): Route {
         : home
     case 'settings':
       return { kind: 'settings', parts: args.slice(0, MAX_PARTS) as string[] }
+    case 'graph':
+      return { kind: 'graph' }
+    case 'board':
+      return first ? { kind: 'board', id: first } : { kind: 'board' }
     case 'lab':
       return first === 'pencil' ? { kind: 'lab' } : home
     case 'read': {

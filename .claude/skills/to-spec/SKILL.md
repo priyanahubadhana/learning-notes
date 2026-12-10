@@ -4,6 +4,12 @@ description: "Turn the current conversation into a spec and publish it to the pr
 disable-model-invocation: true
 ---
 
+> **Owner's rule (CLAUDE.md "Builds on" and "Design and quality"):** the spec must also have a **Builds on** line (the specs and part cards it extends, or "none, checked on <date>") and a filled **Design and quality check** (template v2, docs/features/_TEMPLATE.md). Without them our analyze gate fails.
+
+
+> **Owner's rule:** **When the owner is away or says "you decide":** take your recommended answer as the answer, write it down with its one-line worry (in the work's own notes, and docs/DECISIONS.md "Decisions to review"), and carry on. Never stop and wait. Exceptions that always wait: money, logins and secrets, data loss, pushing to main, changing an approved picture.
+
+
 This skill takes the current conversation context and codebase understanding and produces a spec. Do NOT interview the user; just synthesize what you already know.
 
 The issue tracker and triage label vocabulary should have been provided to you. If not, tell the user to run `/setup-matt-pocock-skills`.

@@ -1,6 +1,7 @@
 ---
 name: correct
 description: "Find the mistakes agents keep repeating in this repo and make each one impossible. Try architecture first, then types, then a lint whose error names the fix, then a test, and write docs last. Prove each check fails on a real past mistake. Repeat this each time the operator corrects you. Use for /correct."
+disable-model-invocation: true
 ---
 
 **In this project (local line):** never delete or weaken a test; a new lint, check or CLAUDE.md/rules change is a rule change: it waits for the owner's OK and happens only at a phase end. Never drop a feature while deleting "old ways".

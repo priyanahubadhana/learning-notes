@@ -7,6 +7,7 @@ import { AboutSection } from '../AboutSection'
 import { DeviceSection } from '../DeviceSection'
 import { ConnectedAiList } from './ConnectedAiList'
 import { ClearableArea } from '../AreaInput'
+import { PluginsSection } from '../../plugins/PluginsSection'
 import type { AreaId } from './sections'
 
 // Same lazy chunks as today's screen, so the first load stays small.
@@ -60,6 +61,7 @@ export function AreaSection({
           )}
           {area === 'account' && <AccountSection db={db} />}
           {area === 'sync' && <SyncSection db={db} />}
+          {area === 'plugins' && <PluginsSection />}
         </Suspense>
       </ClearableArea>
     </div>

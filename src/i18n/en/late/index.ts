@@ -26,6 +26,9 @@ import { enLateUpdates } from './updates'
 import { enLateUpdateV2 } from './updateV2'
 import { enLateStorageSafety } from './storageSafety'
 import { enLateFlags } from './flags'
+import { enLateBoards } from './boards'
+import { enLateGraph } from './graph'
+import { enLateTagPane } from './tagpane'
 import { enLateSlashMenu } from './slashMenu'
 import { enLatePageMenus } from './pageMenus'
 import { enLateShell } from './shell'
@@ -88,6 +91,9 @@ export const enLate = {
   ...enLateUpdates,
   ...enLateUpdateV2,
   ...enLateFlags,
+  ...enLateBoards,
+  ...enLateGraph,
+  ...enLateTagPane,
   ...enLateSlashMenu,
   ...enLatePageMenus,
   ...enLateShell,

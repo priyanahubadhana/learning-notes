@@ -223,6 +223,7 @@ export const enSettings = {
   'settings.theme.label': 'Theme',
   'settings.theme.night': 'Night',
   'settings.theme.sepia': 'Sepia',
+  'settings.theme.graphite': 'Graphite',
   'settings.title': 'Settings',
   'settings.toolbarLayout.label': 'Tool bar layout',
   'settings.toolbarLayout.ribbon': 'Ribbon',
@@ -244,4 +245,5 @@ export const enSettings = {
   'theme.night': 'Night',
   'theme.pick': 'Choose a theme',
   'theme.sepia': 'Sepia',
+  'theme.graphite': 'Graphite',
 }

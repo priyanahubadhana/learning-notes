@@ -162,12 +162,41 @@ export function isCompact(
   cols: Columns,
   width: number,
   sidebarWidth: number,
+  /** The right side panel is docked too. */
+  rightDocked = false,
 ): boolean {
   if (cols.phone) return false
   const used =
     FRAME_PAD +
     RAIL_COST +
     (cols.sidebar === 'docked' ? sideCost(sidebarWidth) : 0) +
-    (cols.panel === 'docked' ? PANEL_COST : 0)
+    (cols.panel === 'docked' ? PANEL_COST : 0) +
+    (rightDocked ? RIGHT_COST : 0)
   return width - used < COMPACT_PAGE_W
+}
+
+/** The side panel on the right (ticket 04) costs the same as the pages panel. */
+export const RIGHT_COST = PANEL_COST
+
+/**
+ * Where the right side panel goes. It docks while the page still keeps its
+ * writing width after the columns the rules above already placed; otherwise,
+ * and on a phone, it opens over the page.
+ */
+export function rightColumn(
+  i: ColumnInput & { rightOpen: boolean },
+): 'docked' | 'over' | 'hidden' {
+  if (!i.rightOpen) return 'hidden'
+  const cols = columnsFor(i)
+  if (cols.phone) return 'over'
+  const sw = i.sidebarWidth ?? COLUMN_WIDTH
+  const room =
+    i.width -
+    FRAME_PAD -
+    RAIL_COST -
+    (cols.sidebar === 'docked'
+      ? sideCost(cols.steppedAside ? STEPPED_SIDE_W : sw)
+      : 0) -
+    (cols.panel === 'docked' ? PANEL_COST : 0)
+  return room - RIGHT_COST >= MIN_PAGE_W ? 'docked' : 'over'
 }

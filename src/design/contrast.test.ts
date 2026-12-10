@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 
 /*
- * WCAG 2.2 contrast of every text/background token pair in all three themes.
+ * WCAG 2.2 contrast of every text/background token pair in all four themes.
  * Reads src/design/tokens.css, so a changed colour is re-checked at once.
  * Text needs 4.5:1; borders of inputs/controls, focus rings 3:1.
  */
@@ -35,6 +35,7 @@ const THEMES: Record<string, Vars> = {
   day: LIGHT,
   night: { ...LIGHT, ...block(":root[data-theme='night']") },
   sepia: { ...LIGHT, ...block(":root[data-theme='sepia']") },
+  graphite: { ...LIGHT, ...block(":root[data-theme='graphite']") },
 }
 
 function srgbToLinear(c: number): number {

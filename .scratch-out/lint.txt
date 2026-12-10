@@ -1,0 +1,14 @@
+
+> learning-notes@0.0.0 lint
+> eslint .
+
+
+/home/claude/wt/t13/src/paper/PaperFrame.tsx
+  808:6  warning  React Hook useEffect has a missing dependency: 'selectBox'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  854:6  warning  React Hook useEffect has a missing dependency: 'setPicked'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/home/claude/wt/t13/src/paper/v2/PinnedBoxBar.tsx
+  134:3  warning  React Hook useEffect contains a call to 'setSize'. Without a list of dependencies, this can lead to an infinite chain of updates. To fix this, pass [size.w, size.h] as a second argument to the useEffect Hook  react-hooks/exhaustive-deps
+
+✖ 3 problems (0 errors, 3 warnings)
+

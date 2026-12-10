@@ -1,0 +1,2 @@
+# Approved pictures: the rule guard blocks any edit or overwrite of these (one glob per line).
+docs/mockups/approved/**

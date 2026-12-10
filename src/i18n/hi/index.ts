@@ -28,6 +28,9 @@ import { hiUpdateV2 } from './updateV2'
 import { hiStorageSafety } from './storageSafety'
 import { hiLibraryV2 } from './libraryV2'
 import { hiFlags } from './flags'
+import { hiBoards } from './boards'
+import { hiGraph } from './graph'
+import { hiTagPane } from './tagpane'
 import { hiSlashMenu } from './slashMenu'
 import { hiPageMenus } from './pageMenus'
 import { hiShell } from './shell'
@@ -74,6 +77,9 @@ export const hi: Record<string, string> = {
   ...hiUpdates,
   ...hiUpdateV2,
   ...hiFlags,
+  ...hiBoards,
+  ...hiGraph,
+  ...hiTagPane,
   ...hiSlashMenu,
   ...hiPageMenus,
   ...hiShell,

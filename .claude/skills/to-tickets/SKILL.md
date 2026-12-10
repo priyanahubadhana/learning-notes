@@ -4,6 +4,9 @@ description: Break a plan, spec, or the current conversation into a set of trace
 disable-model-invocation: true
 ---
 
+> **Owner's rule:** **When the owner is away or says "you decide":** take your recommended answer as the answer, write it down with its one-line worry (in the work's own notes, and docs/DECISIONS.md "Decisions to review"), and carry on. Never stop and wait. Exceptions that always wait: money, logins and secrets, data loss, pushing to main, changing an approved picture.
+
+
 # To Tickets
 
 Break a plan, spec, or conversation into a set of **tickets**: tracer-bullet vertical slices, each declaring the tickets that **block** it.

@@ -385,3 +385,31 @@ test('a phone-width lock screen fits, in Day, Night and Sepia', async ({
     await page.screenshot({ path: `test-results/lock-${theme}.png` })
   }
 })
+
+test('a locked page shows nothing in the side panel or the status bar until it is unlocked', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1600, height: 900 })
+  await page.goto('/?flags=foundation.shell')
+  await createNotebook(page, 'Diary', 'Open page')
+  await addPage(page, 'Diary', 'Private page')
+  await typeInEditor(page, '# Hidden heading')
+  await typeInEditor(page, 'one two three four five')
+  await openLockSettings(page)
+  await setCode(page, 'PIN', '4821')
+  await openLockedPage(page, 'Private page')
+  const panel = page.getByTestId('side-panel')
+  await page.getByRole('button', { name: 'Side panel', exact: true }).click()
+  await panel.getByRole('tab', { name: 'Outline' }).click()
+  await expect(panel).toContainText('Hidden heading')
+  await expect(page.getByTestId('word-count')).toBeVisible()
+
+  await lockThisPage(page)
+  await expect(panel).not.toContainText('Hidden heading')
+  await expect(page.getByTestId('word-count')).toHaveCount(0)
+
+  await enterCode(page, '4821')
+  await expect(lockScreen(page)).toBeHidden()
+  await expect(panel).toContainText('Hidden heading')
+  await expect(page.getByTestId('word-count')).toBeVisible()
+})

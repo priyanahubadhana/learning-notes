@@ -3,7 +3,7 @@
 // inline script, because the security policy forbids inline scripts.
 try {
   var theme = JSON.parse(localStorage.getItem('learning-notes:theme'))
-  if (theme === 'night' || theme === 'sepia') {
+  if (theme === 'night' || theme === 'sepia' || theme === 'graphite') {
     document.documentElement.dataset.theme = theme
   }
 } catch (e) {

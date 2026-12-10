@@ -28,6 +28,9 @@ import { esUpdateV2 } from './updateV2'
 import { esStorageSafety } from './storageSafety'
 import { esLibraryV2 } from './libraryV2'
 import { esFlags } from './flags'
+import { esBoards } from './boards'
+import { esGraph } from './graph'
+import { esTagPane } from './tagpane'
 import { esSlashMenu } from './slashMenu'
 import { esPageMenus } from './pageMenus'
 import { esShell } from './shell'
@@ -74,6 +77,9 @@ export const es: Record<string, string> = {
   ...esUpdates,
   ...esUpdateV2,
   ...esFlags,
+  ...esBoards,
+  ...esGraph,
+  ...esTagPane,
   ...esSlashMenu,
   ...esPageMenus,
   ...esShell,

@@ -16,6 +16,7 @@ import { orderBetween } from './order'
 import { newRecordFields } from './records'
 import type {
   Annotation,
+  Board,
   Block,
   BlockTag,
   BookFile,
@@ -98,6 +99,7 @@ export class LearningNotesDB extends Dexie {
   secrets!: EntityTable<SecretRecord, 'id'>
   claudeInbox!: EntityTable<ClaudeInboxItem, 'id'>
   aiJobs!: EntityTable<AiJobRecord, 'id'>
+  boards!: EntityTable<Board, 'id'>
 
   /** @param name Database name; tests pass a unique name to stay isolated. */
   constructor(name: string = DEFAULT_DB_NAME) {
@@ -345,6 +347,11 @@ export class LearningNotesDB extends Dexie {
     // so a job and Activity survive a reload. Device-local, never synced and
     // never in a backup file. Only adds a table.
     this.version(24).stores({ aiJobs: 'id, state, updatedAt' })
+
+    // Version 25 (Excalidraw boards plugin): one row per drawing board, the
+    // scene saved as JSON. Kept on this device only (not in sync).
+    // Only adds a table.
+    this.version(25).stores({ boards: 'id, updatedAt' })
 
     // Every save of a page or block also updates its search entry, in the
     // same transaction (see search/indexMiddleware.ts).

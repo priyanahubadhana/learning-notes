@@ -4,6 +4,9 @@ description: "Configure this repo for the engineering skills: set up its issue t
 disable-model-invocation: true
 ---
 
+> **Owner's rule:** **When the owner is away or says "you decide":** take your recommended answer as the answer, write it down with its one-line worry (in the work's own notes, and docs/DECISIONS.md "Decisions to review"), and carry on. Never stop and wait. Exceptions that always wait: money, logins and secrets, data loss, pushing to main, changing an approved picture.
+
+
 # Setup Matt Pocock's Skills
 
 Scaffold the per-repo configuration that the engineering skills assume:

@@ -84,6 +84,7 @@ const NOT_ACTIONS = [
   'secrets',
   'claudeInbox',
   'aiJobs',
+  'boards',
 ]
 
 describe('page history', () => {

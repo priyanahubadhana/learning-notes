@@ -12,6 +12,7 @@ import { reloadOnFailedChunk } from './app/chunkReload'
 import { ErrorBoundary } from './app/ErrorBoundary'
 import { applyLanguage } from './i18n/languages'
 import { ScrollBarHost } from './design/parts/ScrollBarHost'
+import { startCameFrom } from './app/cameFrom'
 import { startNavHistory } from './app/navHistory'
 import { installPenTap, penTapOptions } from './app/penTap'
 import { fingerOnlyBars } from './app/tools/main/mainTools'
@@ -75,9 +76,12 @@ import { isDesignTokensRoute } from './design/designRoute'
 import { isConnectRoute } from './connector/connectRoute'
 import { syncRecorder } from './editor/circleRecorderKey'
 import { setSlowMomentsOn, slowMomentsWanted } from './perf/slowMomentsSwitch'
+import { registerBuiltinPlugins } from './plugins/builtins'
 
 initDeviceMode()
+registerBuiltinPlugins()
 startNavHistory()
+startCameFrom()
 reloadOnFailedChunk()
 // R7-5: coming back from another app or tab forgets every half gesture
 // (a pointer whose lift was lost) and arms the ink pad and tap counters again.

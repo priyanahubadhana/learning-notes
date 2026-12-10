@@ -1,0 +1,5 @@
+run 2026-12-10T05-28-24-837Z-journey url http://localhost:5299 theme graphite 1400x900
+evidence: .scratch-out/verify/2026-12-10T05-28-24-837Z-journey/1-drawn.png
+evidence: .scratch-out/verify/2026-12-10T05-28-24-837Z-journey/2-after-reload.png
+PASS board: ribbon "New board" → draw rectangle → reload → 1 element(s) saved in IndexedDB
+page errors: Permissions policy violation: unload is not allowed in this document. | Permissions policy violation: unload is not allowed in this document. | Permissions policy violation: unload is not allowed in this document. | Permissions policy violation: unload is not allowed in this document.

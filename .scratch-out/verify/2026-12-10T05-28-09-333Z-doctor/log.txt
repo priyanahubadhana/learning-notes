@@ -1,0 +1,4 @@
+run 2026-12-10T05-28-09-333Z-doctor url http://localhost:5299 theme graphite 1400x900
+build: dev server (no version.json)
+shell up: yes · theme: graphite · palette button: yes · page errors: 0
+evidence: .scratch-out/verify/2026-12-10T05-28-09-333Z-doctor/doctor.png

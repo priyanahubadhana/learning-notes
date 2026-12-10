@@ -77,7 +77,9 @@ export const colorsFor = (
     theme === 'app'
       ? appTheme === 'night' || appTheme === 'sepia'
         ? appTheme
-        : 'day'
+        : appTheme === 'graphite'
+          ? 'night'
+          : 'day'
       : theme
   return THEME_COLORS[name]
 }

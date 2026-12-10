@@ -58,6 +58,9 @@ export const SYNC_TABLES: Record<string, MergeMode> = {
   syncState: 'local',
   // AI build jobs and checkpoints: working state of this device.
   aiJobs: 'local',
+  // Excalidraw boards: not synced yet (the ticket did not ask for it; the
+  // owner decides). Still part of backup files.
+  boards: 'local',
 }
 
 export const isSynced = (table: string): boolean =>

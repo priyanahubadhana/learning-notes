@@ -47,6 +47,8 @@ import './readingSettings'
 import './lockSettings'
 import '../ai/aiSettings'
 import '../connector/claudeSettings'
+import '../plugins/pluginSettings'
+import { PluginsSection } from '../plugins/PluginsSection'
 import { AiSection } from '../ai/AiSection'
 import { ConnectionsSection } from '../ai/ConnectionsSection'
 import { LockSection } from '../app/lock/LockSection'
@@ -219,6 +221,7 @@ export function SettingsScreen({
               <SyncSection db={db} />
             </Suspense>
           )}
+          {category === 'plugins' && <PluginsSection />}
           {category === ALL && (
             <input
               type="search"

@@ -518,7 +518,7 @@
   .sh-view button {
     min-height: 36px;
     padding: 0 9px;
-    font-size: 12.5px;
+    font-size: var(--fs-small);
   }
 }
 @media (max-width: 899.98px) {
@@ -537,13 +537,13 @@
     position: absolute;
     top: calc(100% + 2px);
     left: 0;
-    padding: 4px 8px;
+    padding: var(--space-1) var(--space-2);
     border: 1px solid var(--color-line);
     border-radius: var(--r-sm);
     background: var(--color-surface-3);
     color: var(--color-ink);
     box-shadow: var(--elev-2);
-    font-size: 12px;
+    font-size: var(--fs-small);
     white-space: nowrap;
     pointer-events: none;
     animation: sh-tip-in var(--dur-2) var(--ease-out) 450ms backwards;
@@ -553,4 +553,179 @@
   from {
     opacity: 0;
   }
+}
+
+/* ---- right side panel (ticket 04): Backlinks, Outgoing links, Outline ---- */
+.sh-sidepanel[data-state='docked'] {
+  flex: none;
+  display: flex;
+  width: var(--sh-panel);
+  min-height: 0;
+  overflow: hidden;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--color-line);
+  background: var(--color-surface-1);
+}
+/* No room beside the page (or a phone): over the page, under the top bar. */
+.sh-sidepanel[data-state='over'] {
+  position: fixed;
+  z-index: 5;
+  inset-inline-end: var(--sh-gap);
+  top: calc(var(--attn-h, 0px) + var(--top-clear, 0px) + var(--sh-top));
+  bottom: var(--sh-gap);
+  display: flex;
+  width: min(var(--sh-panel), calc(100vw - 2 * var(--sh-gap)));
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+  border-radius: var(--r-lg);
+  background: var(--color-surface-1);
+  box-shadow: var(--elev-3);
+}
+@media (max-width: 39.999rem), (max-height: 31.999rem) {
+  .sh-sidepanel[data-state='over'] {
+    bottom: calc(var(--sh-tabbar) + env(safe-area-inset-bottom, 0px));
+    inset-inline: 0;
+    width: auto;
+    border-radius: 0;
+  }
+}
+.sp {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.sp-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-1) 0 var(--space-2);
+  border-bottom: 1px solid var(--color-line);
+}
+.sp-tabs {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  /* Four tabs do not fit in one row: the rest wrap, so no title is hidden. */
+  flex-wrap: wrap;
+}
+.sp-tab {
+  /* Never shrink: a title is shown whole, on the next row if need be. */
+  flex: 0 0 auto;
+  min-height: var(--sh-hit);
+  padding: 0 var(--space-2);
+  white-space: nowrap;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--color-ink-soft);
+  font: inherit;
+  font-size: var(--fs-small);
+  cursor: pointer;
+}
+.sp-tab[aria-selected='true'] {
+  color: var(--color-ink);
+  font-weight: 600;
+  border-bottom-color: var(--color-accent);
+}
+.sp-tab:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: -2px;
+}
+.sp-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--space-2);
+}
+.sp-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sp-item {
+  width: 100%;
+  min-height: var(--sh-hit);
+  padding: var(--space-2) var(--space-3);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-1);
+  border: 0;
+  border-radius: var(--r-md);
+  background: none;
+  color: var(--color-ink);
+  font: inherit;
+  font-size: var(--fs-body);
+  text-align: start;
+  cursor: pointer;
+}
+.sp-item:hover,
+.sp-item:focus-visible {
+  background: var(--color-hover);
+}
+.sp-item:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: -2px;
+}
+.sp-item-sub {
+  color: var(--color-ink-soft);
+  font-size: var(--fs-small);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.sp-empty {
+  margin: 0;
+  padding: var(--space-3);
+  color: var(--color-ink-soft);
+  font-size: var(--fs-body);
+}
+
+/* ---- status bar (ticket 05): quiet, at the foot of the page view ---- */
+.sh-pagebar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-4);
+  min-height: var(--sh-hit);
+  padding: 0 var(--space-3);
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+}
+.sh-pagebar-btn {
+  min-height: var(--sh-hit);
+  padding: 0 var(--space-2);
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border-radius: var(--r-md);
+}
+.sh-pagebar-btn:hover {
+  color: var(--color-ink);
+  text-decoration: underline;
+}
+
+/* ---- ribbon items of plugins that are on (ticket 08), below the spaces ---- */
+.sh-rail-ribbon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  flex: none;
+}
+.sh-rail-sep {
+  width: var(--space-6);
+  height: 1px;
+  margin: var(--space-1) 0;
+  border: 0;
+  background: var(--color-line);
 }

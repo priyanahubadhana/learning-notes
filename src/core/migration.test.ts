@@ -20,7 +20,7 @@ import type { Notebook } from './types'
  */
 const T = 1_700_000_000_000
 const base = { createdAt: T, updatedAt: T, deletedAt: null }
-const CURRENT_VERSION = 24
+const CURRENT_VERSION = 25
 let name = ''
 
 afterEach(async () => {
@@ -976,6 +976,98 @@ describe('database upgrade', () => {
     expect(copy?.tables.secrets).toHaveLength(1)
     expect(copy?.tables.aiJobs).toBeUndefined()
     await Dexie.delete(backupDbName(name))
+  })
+
+  /** A saved database exactly as version 24 left it, with rows in several tables. */
+  async function savedAtVersion24() {
+    name = `migrate-${createId()}`
+    const old = new Dexie(name)
+    old.version(1).stores(V1)
+    old.version(2).stores(V2)
+    old.version(3).stores(V3)
+    old.version(4).stores(V4)
+    for (const v of [5, 6, 7, 8, 9, 10]) old.version(v).stores({})
+    old.version(11).stores({ pageVersions: 'id, pageId, createdAt' })
+    old.version(12).stores({ images: 'id' })
+    old.version(13).stores({
+      inkLayers: 'id, pageId',
+      inkChunks: 'id, pageId, layerId',
+    })
+    old.version(14).stores({ recordings: 'id, pageId' })
+    old.version(15).stores({ fonts: 'id' })
+    old.version(16).stores({ decks: 'id' })
+    old.version(17).stores({
+      bookFiles: 'id, pageId',
+      annotations: 'id, pageId, [pageId+kind], updatedAt',
+    })
+    old.version(18).stores({ syncState: 'id, dirty, fileState' })
+    old.version(19).stores({
+      tasks:
+        'id, status, quadrant, plannedDay, doneDay, top3Day, projectId, sourceBlockId',
+      projects: 'id',
+      timeEntries: 'id, startedAt, day, projectId',
+      dayPlans: 'id, day',
+      habits: 'id',
+      habitChecks: 'id, habitId, day, [habitId+day]',
+      files: 'id, kind',
+    })
+    old.version(20).stores({ layerInstalls: 'id, packId' })
+    old.version(21).stores({
+      summaryItems: 'id, pageId, notebookId, sourceBlockId',
+    })
+    old.version(22).stores({ secrets: 'id' })
+    old.version(23).stores({ claudeInbox: 'id, status, pageId' })
+    old.version(24).stores({ aiJobs: 'id, state, updatedAt' })
+    await addVersion1Data(old)
+    await old.table('claudeInbox').add({
+      ...base,
+      id: 'ci1',
+      status: 'pending',
+      pageId: 'p1',
+    })
+    await old.table('aiJobs').add({ id: 'j1', state: 'applied', updatedAt: 1 })
+    await old.table('secrets').add({
+      ...base,
+      id: 's1',
+      kind: 'aiKeys',
+      value: { k: 'x' },
+    })
+    old.close()
+  }
+
+  it('from version 24 adds the boards table (empty), every row intact', async () => {
+    await savedAtVersion24()
+    expect(await storedVersion(name)).toBe(24)
+    expect(await needsUpgrade(name, CURRENT_VERSION)).toBe(true)
+    const snapshot = await readSnapshot(name)
+    expect(snapshot.version).toBe(24)
+    expect(Object.keys(snapshot.tables)).not.toContain('boards')
+    const raw = await new Dexie(name).open()
+    const before = {
+      pages: await raw.table('pages').toArray(),
+      blocks: await raw.table('blocks').toArray(),
+      aiJobs: await raw.table('aiJobs').toArray(),
+    }
+    raw.close()
+    expect(before.blocks).toHaveLength(2)
+
+    const db = new LearningNotesDB(name)
+    await db.open()
+    expect(db.verno).toBe(CURRENT_VERSION)
+    expect(await db.boards.count()).toBe(0)
+    expect(await db.pages.toArray()).toEqual(before.pages)
+    expect(await db.blocks.toArray()).toEqual(before.blocks)
+    expect(await db.aiJobs.toArray()).toEqual(before.aiJobs)
+
+    // The table is usable and its indexes work.
+    await db.boards.add({
+      ...base,
+      id: 'b1',
+      title: 'T',
+      scene: { elements: [], appState: {}, files: {} },
+    })
+    expect(await db.boards.where('updatedAt').aboveOrEqual(T).count()).toBe(1)
+    db.close()
   })
 
   it('deleting the whole database (Start fresh) removes AI jobs too', async () => {

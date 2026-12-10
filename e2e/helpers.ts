@@ -726,3 +726,45 @@ export async function closeSidebarIfNarrow(page: Page) {
     await expect(page.locator('aside')).toBeHidden()
   }
 }
+
+/** The command palette dialog. */
+export const palette = (page: Page) =>
+  page.getByRole('dialog', { name: 'Command palette' })
+
+/** Opens the palette (Ctrl+P), filters, runs the one match. */
+export async function runCommand(page: Page, filter: string) {
+  await page.keyboard.press('Control+p')
+  await expect(palette(page)).toBeVisible()
+  await page.keyboard.type(filter)
+  await expect(page.getByRole('option')).toHaveCount(1)
+  await page.keyboard.press('Enter')
+  await expect(palette(page)).toBeHidden()
+}
+
+/** Every row of the named stores as saved in the database (read straight from IndexedDB). */
+export async function readStores<T = unknown>(
+  page: Page,
+  stores: string[],
+): Promise<Record<string, T[]>> {
+  return page.evaluate(
+    (names) =>
+      new Promise<Record<string, T[]>>((resolve, reject) => {
+        const open = indexedDB.open('learning-notes')
+        open.onerror = () => reject(open.error)
+        open.onsuccess = () => {
+          const tx = open.result.transaction(names)
+          const got: Record<string, IDBRequest> = {}
+          for (const n of names) got[n] = tx.objectStore(n).getAll()
+          tx.oncomplete = () => {
+            open.result.close()
+            resolve(
+              Object.fromEntries(
+                names.map((n) => [n, got[n].result]),
+              ) as Record<string, T[]>,
+            )
+          }
+        }
+      }),
+    stores,
+  )
+}

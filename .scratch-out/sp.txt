@@ -1,0 +1,125 @@
+[WebServer] Found 4 warnings while optimizing generated CSS:
+[WebServer] 
+[WebServer] Issue #1:
+[WebServer] │   color: transparent;
+[WebServer] │ }
+[WebServer] │ ::highlight(reading-word) {
+[WebServer] ┆             ^-- 'highlight' is not recognized as a valid pseudo-element. Did you mean ':highlight' (pseudo-class) or is this a typo?
+[WebServer] ┆
+[WebServer] │   background-color: var(--rd-mark, #ffe58a);
+[WebServer] │   color: var(--rd-mark-text, #1c1c1e);
+[WebServer] 
+[WebServer] Issue #2:
+[WebServer] │   color: var(--rd-mark-text, #1c1c1e);
+[WebServer] │ }
+[WebServer] │ ::highlight(reading-sentence) {
+[WebServer] ┆             ^-- 'highlight' is not recognized as a valid pseudo-element. Did you mean ':highlight' (pseudo-class) or is this a typo?
+[WebServer] ┆
+[WebServer] │   background-color: var(--rd-mark, #ffe58a);
+[WebServer] │   @supports (color: color-mix(in lab, red, red)) {
+[WebServer] 
+[WebServer] Issue #3:
+[WebServer] │   margin-right: var(--rd-dock, 0px);
+[WebServer] │ }
+[WebServer] │ ::highlight(reading-find) {
+[WebServer] ┆             ^-- 'highlight' is not recognized as a valid pseudo-element. Did you mean ':highlight' (pseudo-class) or is this a typo?
+[WebServer] ┆
+[WebServer] │   background-color: var(--rd-mark, #ffe58a);
+[WebServer] │   @supports (color: color-mix(in lab, red, red)) {
+[WebServer] 
+[WebServer] Issue #4:
+[WebServer] │   color: inherit;
+[WebServer] │ }
+[WebServer] │ ::highlight(reading-find-current) {
+[WebServer] ┆             ^-- 'highlight' is not recognized as a valid pseudo-element. Did you mean ':highlight' (pseudo-class) or is this a typo?
+[WebServer] ┆
+[WebServer] │   background-color: var(--rd-mark, #ffe58a);
+[WebServer] │   color: var(--rd-mark-text, #1c1c1e);
+[WebServer] 
+[WebServer] [plugin builtin:vite-reporter] 
+[WebServer] (!) Some chunks are larger than 500 kB after minification. Consider:
+[WebServer] - Using dynamic import() to code-split the application
+[WebServer] - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+[WebServer] - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+
+Running 3 tests using 1 worker
+
+  ✓  1 [chromium] › e2e/sidePanel.spec.ts:43:1 › Backlinks lists the page that links here; a click opens it (13.9s)
+  ✓  2 [chromium] › e2e/sidePanel.spec.ts:65:1 › Outline lists the headings and a click scrolls to one (9.5s)
+  ✘  3 [chromium] › e2e/sidePanel.spec.ts:82:1 › open/closed and the tab are remembered; the command and keys work (13.4s)
+  ✘  4 [chromium] › e2e/sidePanel.spec.ts:82:1 › open/closed and the tab are remembered; the command and keys work (retry #1) (16.1s)
+
+
+  1) [chromium] › e2e/sidePanel.spec.ts:82:1 › open/closed and the tab are remembered; the command and keys work 
+
+    Error: expect(locator).toBeHidden() failed
+
+    Locator:  getByRole('complementary', { name: 'Side panel' })
+    Expected: hidden
+    Received: visible
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeHidden" getByRole('complementary', { name: 'Side panel' }) with timeout 5000ms
+      - waiting for getByRole('complementary', { name: 'Side panel' })
+        14 × locator resolved to <aside class="sp" aria-label="Side panel" data-testid="side-panel">…</aside>
+           - unexpected value "visible"
+
+
+      111 |   await page.keyboard.type('side panel')
+      112 |   await page.keyboard.press('Enter')
+    > 113 |   await expect(panel(page)).toBeHidden()
+          |                             ^
+      114 |   await page.keyboard.press('Control+p')
+      115 |   await page.keyboard.type('side panel')
+      116 |   await page.keyboard.press('Enter')
+        at /home/claude/wt/t04/e2e/sidePanel.spec.ts:113:29
+
+    Error Context: test-results/sidePanel-open-closed-and--b0788-d-the-command-and-keys-work-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/sidePanel-open-closed-and--b0788-d-the-command-and-keys-work-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/sidePanel-open-closed-and--b0788-d-the-command-and-keys-work-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeHidden() failed
+
+    Locator:  getByRole('complementary', { name: 'Side panel' })
+    Expected: hidden
+    Received: visible
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeHidden" getByRole('complementary', { name: 'Side panel' }) with timeout 5000ms
+      - waiting for getByRole('complementary', { name: 'Side panel' })
+        13 × locator resolved to <aside class="sp" aria-label="Side panel" data-testid="side-panel">…</aside>
+           - unexpected value "visible"
+
+
+      111 |   await page.keyboard.type('side panel')
+      112 |   await page.keyboard.press('Enter')
+    > 113 |   await expect(panel(page)).toBeHidden()
+          |                             ^
+      114 |   await page.keyboard.press('Control+p')
+      115 |   await page.keyboard.type('side panel')
+      116 |   await page.keyboard.press('Enter')
+        at /home/claude/wt/t04/e2e/sidePanel.spec.ts:113:29
+
+    Error Context: test-results/sidePanel-open-closed-and--b0788-d-the-command-and-keys-work-chromium-retry1/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/sidePanel-open-closed-and--b0788-d-the-command-and-keys-work-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/sidePanel-open-closed-and--b0788-d-the-command-and-keys-work-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › e2e/sidePanel.spec.ts:82:1 › open/closed and the tab are remembered; the command and keys work 
+  2 passed (2.1m)

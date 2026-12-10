@@ -250,7 +250,8 @@ button.tag-chip:hover {
   border: none;
 }
 /* Night: the soft tint needs more strength to read on a dark background. */
-:root[data-theme='night'] .recall-blank {
+:root[data-theme='night'] .recall-blank,
+:root[data-theme='graphite'] .recall-blank {
   background: color-mix(in srgb, var(--color-accent) 28%, transparent);
   border-bottom-color: color-mix(in srgb, var(--color-accent) 85%, white);
 }
@@ -372,7 +373,8 @@ button.tag-chip:hover {
 .recall-mark[data-mark='formula'] {
   --mark: #2e9e6b;
 }
-:root[data-theme='night'] .recall-mark {
+:root[data-theme='night'] .recall-mark,
+:root[data-theme='graphite'] .recall-mark {
   background: color-mix(in srgb, var(--mark, #d9822b) 38%, transparent);
 }
 

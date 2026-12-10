@@ -40,6 +40,10 @@ export interface ShellTopBarProps {
   panel?: { open: boolean; onToggle: () => void }
   onSelectSpace: (space: Space) => void
   onSearch: () => void
+  /** The right side panel button (Backlinks, Outgoing links, Outline). */
+  side?: { open: boolean; onToggle: () => void }
+  /** Opens the command palette (Ctrl/Cmd+P). */
+  onPalette?: () => void
   /** The slot where a screen puts its own top-bar items. */
   onSlot: (element: HTMLElement | null) => void
 }
@@ -103,6 +107,8 @@ export function ShellTopBar(props: ShellTopBarProps) {
     panel,
     onSelectSpace,
     onSearch,
+    onPalette,
+    side,
     onSlot,
   } = props
   const barRef = useRef<HTMLElement | null>(null)
@@ -240,6 +246,24 @@ export function ShellTopBar(props: ShellTopBarProps) {
         testId="shell-search"
         onClick={onSearch}
       />
+      {onPalette && (
+        <Btn
+          icon="command"
+          label={t('palette.open')}
+          testId="shell-palette"
+          onClick={onPalette}
+        />
+      )}
+      {side && (
+        <Btn
+          icon="sideRight"
+          label={t('sidePanel.button')}
+          testId="side-panel-toggle"
+          pressed={side.open}
+          controls="side-panel"
+          onClick={side.onToggle}
+        />
+      )}
       <ShowToolbarPill
         fallback={
           <button

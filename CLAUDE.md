@@ -67,3 +67,17 @@ How helpers work: docs/HOW-WE-BUILD.md. **Outside auditors (owner, 22 Nov 2026):
 - **Read docs/INDEX.md first**, then only what the task needs (M-N7: a helper reads no more than the files its brief names). Never read docs/ARCHIVE.md or docs/archive/ during work; search a heading only. Specs: docs/features/ on template v2 (_TEMPLATE.md); part cards: docs/features/parts/.
 - Rule files, read when the work needs them: `rules/planning.md` (planning a phase), `building.md`, `sessions.md` (chats, limits), `testing.md`, `architecture.md` (code, data, design), `global.md` (text, UTC, accessibility), `scalability.md`, `security.md`, `quality.md` (every feature), `phase-end.md`.
 - docs/CHANGELOG.md: a dated entry after every change (what, why, files). Keep README, CLAUDE.md, docs/ and `rules/` up to date.
+
+## Agent skills
+
+### Issue tracker
+
+Local markdown under `.scratch/<feature>/` (sandbox: no GitHub remote). See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+The five default roles: needs-triage, needs-info, ready-for-agent, ready-for-human, wontfix. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` and `docs/adr/` at the root. See `docs/agents/domain.md`.

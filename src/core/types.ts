@@ -873,3 +873,18 @@ export interface SyncState {
  * Device-local: never synced and never written to a backup file.
  */
 export type AiJobRecord = AiJob & { updatedAt: number }
+
+/** What is saved of an Excalidraw board (table `boards`, Dexie v25). */
+export interface BoardScene {
+  /** Excalidraw elements, as the library gives them (plain JSON). */
+  elements: readonly unknown[]
+  /** Only the few view settings worth keeping (background, grid, zoom...). */
+  appState: Record<string, unknown>
+  /** Pasted images, by file id. */
+  files: Record<string, unknown>
+}
+
+export interface Board extends BaseRecord {
+  title: string
+  scene: BoardScene
+}

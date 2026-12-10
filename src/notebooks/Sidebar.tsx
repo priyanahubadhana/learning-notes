@@ -1,3 +1,6 @@
+import './fileTreeGraphite.css'
+import type { Route } from '../app/router'
+import { usePlugins } from '../plugins/usePlugins'
 import { displayName, sampleName } from '../i18n/defaultNames'
 import { useLiveQuery } from 'dexie-react-hooks'
 import {
@@ -87,6 +90,10 @@ interface SidebarProps {
   /** Opens the Calendar screen. */
   onOpenCalendar: () => void
   calendarOpen: boolean
+  /** The screen shown now (null while settings, review or a page is shown); plugin rows highlight from it. */
+  route: { kind: Route['kind'] } | null
+  /** Runs a plugin row's action (App closes the phone drawer first). */
+  onPluginRow: (run: () => void) => void
   /** The saved search open in the Search screen, if any. */
   savedSearchId: string | null
   onOpenSavedSearch: (saved: SavedSearch) => void
@@ -162,6 +169,8 @@ export function Sidebar({
   onOpenSearch,
   onOpenCalendar,
   calendarOpen,
+  route,
+  onPluginRow,
   savedSearchId,
   onOpenSavedSearch,
   onReviewSavedSearch,
@@ -173,6 +182,7 @@ export function Sidebar({
 }: SidebarProps) {
   const { chooseTemplate, toast, askName } = useContext(AppUiContext)
   const v2 = useFlag('notebooks.v2')
+  const pluginRows = usePlugins().sidebarItems()
   // New app frame (14 Nov F4): Review, All cards and All summaries live in the Review space only.
   const shell = useFlag('foundation.shell')
   const [scroller, scrollerRef] = useScroller()
@@ -523,6 +533,25 @@ export function Sidebar({
                       {t('sidebar.calendar')}
                     </button>
                   </Tip>
+                  {pluginRows.map((row) => {
+                    const Icon = row.icon
+                    const active = !!route && row.isActive(route)
+                    return (
+                      <button
+                        key={row.id}
+                        type="button"
+                        data-testid={`sidebar-${row.id}`}
+                        onClick={() => onPluginRow(row.run)}
+                        aria-current={active ? 'page' : undefined}
+                        className={`flex min-h-11 w-full items-center gap-2 rounded-lg px-2.5 text-start text-sm transition-colors hover:bg-hover ${
+                          active ? 'bg-accent-soft font-medium' : ''
+                        }`}
+                      >
+                        <Icon aria-hidden size={16} className="text-muted" />
+                        {t(row.labelKey)}
+                      </button>
+                    )
+                  })}
                   <Tip id="sidebar.allDatabases" className="flex">
                     <button
                       type="button"

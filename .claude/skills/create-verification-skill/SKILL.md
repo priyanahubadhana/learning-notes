@@ -1,6 +1,7 @@
 ---
 name: create-verification-skill
 description: "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for this repo\", \"make a driver skill for this repo\", or when a project has no scripted way to prove UI/CLI/service behavior."
+disable-model-invocation: true
 ---
 
 **In this project (local line):** name the generated skill `verify-app`, not `verify`, so it does not replace Claude Code's built-in /verify. A PR or push goes to our own branch, never main.

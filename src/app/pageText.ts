@@ -25,3 +25,15 @@ export async function pageLines(
     .map((b) => blockText(b.content).replace(/\s+/g, ' ').trim())
     .filter(Boolean)
 }
+
+/** All text of a page, one block per line, headings included (for the word count). */
+export async function pageFullText(
+  db: LearningNotesDB,
+  pageId: string,
+): Promise<string> {
+  const blocks = await db.blocks.where('pageId').equals(pageId).toArray()
+  return inReadingOrder(blocks)
+    .map((b) => blockText(b.content))
+    .filter(Boolean)
+    .join('\n')
+}

@@ -92,6 +92,8 @@ describe('themes', () => {
     expect(colorsFor('app', 'night')).toBe(THEME_COLORS.night)
     expect(colorsFor('app', 'sepia')).toBe(THEME_COLORS.sepia)
     expect(colorsFor('app', 'day')).toBe(THEME_COLORS.day)
+    // Graphite is dark, so reading uses the dark colours.
+    expect(colorsFor('app', 'graphite')).toBe(THEME_COLORS.night)
     expect(colorsFor('paper', 'night')).toBe(THEME_COLORS.paper)
     expect(READING_THEMES).toContain('contrast')
     expect(TEXT_SIZES[0]).toBeLessThan(100)

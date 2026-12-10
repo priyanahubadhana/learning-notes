@@ -17,6 +17,9 @@ const routes: Route[] = [
   { kind: 'read', pageId: 'p1' },
   { kind: 'read', pageId: 'p1', at: 'pdf:3:0.25' },
   { kind: 'read', pageId: 'p1', at: 'epub:epubcfi(/6/4!/4/2)' },
+  { kind: 'board' },
+  { kind: 'graph' },
+  { kind: 'board', id: 'b 1/x' },
   { kind: 'capture' },
   { kind: 'capture', url: 'https://example.com/a?b=1&c=2' },
   { kind: 'capture', title: 'A & B', text: 'Line one\nLine two ?#' },
@@ -50,6 +53,7 @@ describe('router', () => {
       '#/review/custom',
       '#/page',
       '#/page/%E0%A4%A',
+      '#/board/%E0%A4%A',
     ]) {
       expect(parseHash(hash)).toEqual({ kind: 'home' })
     }

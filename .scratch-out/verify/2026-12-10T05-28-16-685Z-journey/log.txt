@@ -1,0 +1,4 @@
+run 2026-12-10T05-28-16-685Z-journey url http://localhost:5299 theme graphite 1400x900
+evidence: .scratch-out/verify/2026-12-10T05-28-16-685Z-journey/1-palette-open.png
+evidence: .scratch-out/verify/2026-12-10T05-28-16-685Z-journey/2-graph.png
+PASS palette-graph: palette → "graph" → Enter → #/graph, canvas drawn

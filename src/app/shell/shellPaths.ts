@@ -30,6 +30,11 @@ export const SHELL_PATHS = {
   refresh:
     '<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/>',
   chevR: '<path d="m9 18 6-6-6-6"/>',
+  command:
+    '<path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3"/>',
+  sideRight:
+    '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M15 4v16"/>',
+  close: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
 } as const
 
 export type ShellIconName = keyof typeof SHELL_PATHS

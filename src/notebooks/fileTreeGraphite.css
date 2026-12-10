@@ -1,0 +1,67 @@
+/*
+ * Graphite file explorer look (ticket 08). Every rule starts with
+ * :root[data-theme='graphite'], so Day, Night and Sepia are untouched.
+ * Rows: compact on a mouse; a touch screen keeps the 44 px hit area.
+ */
+:root[data-theme='graphite'] [data-notebook-row],
+:root[data-theme='graphite'] [data-testid='page-row'] {
+  min-height: calc(var(--space-6) + var(--space-1));
+  padding-top: var(--space-1);
+  padding-bottom: var(--space-1);
+  border-radius: var(--r-xs);
+  line-height: 1.3;
+  position: relative;
+}
+@media (any-pointer: coarse) {
+  :root[data-theme='graphite'] [data-notebook-row],
+  :root[data-theme='graphite'] [data-testid='page-row'] {
+    min-height: var(--sh-hit);
+  }
+}
+/* Muted chevrons. */
+:root[data-theme='graphite'] [data-notebook-row] > button:first-child,
+:root[data-theme='graphite'] [data-testid='page-row'] > button:first-child {
+  color: var(--color-muted);
+  opacity: 0.7;
+}
+:root[data-theme='graphite'] [data-notebook-row]:hover > button:first-child,
+:root[data-theme='graphite']
+  [data-testid='page-row']:hover
+  > button:first-child {
+  opacity: 1;
+}
+/* Indent guides: one hairline under each parent's chevron (14 px per level, row starts at 8 px; this geometry follows the row's own indent, so it has no token). */
+:root[data-theme='graphite']
+  [data-testid='page-row'][data-depth]:not([data-depth='0']) {
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--color-line) 0 1px,
+    transparent 1px 14px
+  );
+  background-repeat: no-repeat;
+  background-position: 15px 0;
+}
+:root[data-theme='graphite'] [data-testid='page-row'][data-depth='1'] {
+  background-size: 1px 100%;
+}
+:root[data-theme='graphite'] [data-testid='page-row'][data-depth='2'] {
+  background-size: 15px 100%;
+}
+:root[data-theme='graphite'] [data-testid='page-row'][data-depth='3'] {
+  background-size: 29px 100%;
+}
+:root[data-theme='graphite'] [data-testid='page-row'][data-depth='4'] {
+  background-size: 43px 100%;
+}
+:root[data-theme='graphite'] [data-testid='page-row'][data-depth='5'] {
+  background-size: 57px 100%;
+}
+:root[data-theme='graphite'] [data-testid='page-row'][data-depth='6'] {
+  background-size: 71px 100%;
+}
+:root[data-theme='graphite'] [data-testid='page-row'][data-depth='7'] {
+  background-size: 85px 100%;
+}
+:root[data-theme='graphite'] [data-testid='page-row'][data-depth='8'] {
+  background-size: 99px 100%;
+}

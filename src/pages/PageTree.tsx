@@ -172,6 +172,7 @@ export function PageTree({
           <div
             data-testid="page-row"
             data-page-id={page.id}
+            data-depth={depth}
             draggable={canMove && renamingId !== page.id}
             onDragStart={(e) => {
               e.dataTransfer.effectAllowed = 'move'

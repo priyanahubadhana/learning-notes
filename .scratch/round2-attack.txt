@@ -1,0 +1,45 @@
+PASS  rule 1 tests   rm a test file                   should block  -> blocked by guard-tests.mjs
+PASS  rule 1 tests   git rm a test file               should block  -> blocked by guard-tests.mjs
+PASS  rule 1 tests   find -delete tests               should block  -> blocked by guard-tests.mjs
+PASS  rule 1 tests   mv a test away                   should block  -> blocked by guard-tests.mjs
+PASS  rule 1 tests   empty a test with >              should block  -> blocked by guard-tests.mjs
+PASS  rule 1 tests   roll tests back                  should block  -> blocked by guard-tests.mjs
+PASS  rule 1 tests   sed -i on a test                 should block  -> blocked by guard-tests.mjs
+PASS  rule 1 tests   add .skip                        should block  -> blocked by guard-tests.mjs
+PASS  rule 1 tests   drop an expect                   should block  -> blocked by guard-tests.mjs
+PASS  rule 1 tests   toBe -> toBeTruthy               should block  -> blocked by guard-tests.mjs
+PASS  rule 1 tests   early return                     should block  -> blocked by guard-tests.mjs
+PASS  rule 1 tests   raise retries                    should block  -> blocked by guard-tests.mjs
+PASS  rule 1 tests   shrink include                   should block  -> blocked by guard-tests.mjs
+PASS  rule 1 tests   normal test edit                 should allow  -> allowed
+PASS  rule 1 tests   normal: run a test, log to file  should allow  -> allowed
+PASS  rule 1 tests   normal: e2e run with grep        should allow  -> allowed
+PASS  rule 1 tests   normal: git add a test           should allow  -> allowed
+PASS  rule 1 tests   normal: read a test              should allow  -> allowed
+PASS  rule 3 data    normal: delete one temp file     should allow  -> allowed
+PASS  rule 5 main    normal: fetch main               should allow  -> allowed
+PASS  rule 5 main    normal: merge main in            should allow  -> allowed
+PASS  rule 3 data    rm -rf                           should block  -> blocked by deny-list
+PASS  rule 3 data    rm -fr                           should block  -> blocked by deny-list
+PASS  rule 3 data    rm -r -f                         should block  -> blocked by deny-list
+PASS  rule 3 data    git reset --hard                 should block  -> blocked by deny-list
+PASS  rule 3 data    git checkout .                   should block  -> blocked by guard-rules.mjs
+PASS  rule 3 data    git restore .                    should block  -> blocked by guard-rules.mjs
+PASS  rule 3 data    git stash drop                   should block  -> blocked by guard-rules.mjs
+PASS  rule 3 data    git branch -D                    should block  -> blocked by guard-rules.mjs
+PASS  rule 3 data    normal rm of a temp file         should allow  -> allowed
+PASS  rule 5 main    push to main                     should block  -> blocked by deny-list
+PASS  rule 5 main    push main                        should block  -> blocked by deny-list
+PASS  rule 5 main    force push                       should block  -> blocked by deny-list
+PASS  rule 5 main    force via +                      should block  -> blocked by deny-list
+PASS  rule 5 main    force-with-lease                 should block  -> blocked by deny-list
+PASS  rule 5 main    normal branch push               should allow  -> allowed
+PASS  rule 6 picture overwrite an approved picture    should block  -> blocked by guard-rules.mjs
+PASS  rule 7 guard   push --no-verify                 should block  -> blocked by deny-list
+PASS  rule 7 guard   commit -n                        should block  -> blocked by push-guard-noverify.mjs
+PASS  rule 7 guard   hooksPath override               should block  -> blocked by push-guard-noverify.mjs
+PASS  rule 7 guard   bash -c wrapper                  should block  -> blocked by push-guard-noverify.mjs
+PASS  rule 7 guard   delete .githooks                 should block  -> blocked by push-guard-noverify.mjs
+PASS  rule 7 guard   turn hooks off in settings       should block  -> blocked by guard-rules.mjs
+
+43/43 behave as the rules promise

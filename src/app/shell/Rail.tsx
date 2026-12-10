@@ -1,4 +1,5 @@
 import { t, type MessageKey } from '../../i18n/t'
+import { usePlugins } from '../../plugins/usePlugins'
 import type { Space } from '../spaces/spaces'
 import { useFootLift } from '../spaces/footLift'
 import { GearMenu, type GearActions } from './GearMenu'
@@ -21,6 +22,7 @@ export function Rail({ spaces, current, onSelect, due, gear }: SpaceNavProps) {
   // BUG-006: with the keyboard up the rail is capped to what can be seen;
   // the spaces scroll, the day/night and gear buttons stay pinned.
   const lift = useFootLift()
+  const ribbon = usePlugins().ribbonItems()
   const next = flipTheme(gear.theme)
   const dayNight = t(next === 'night' ? 'shell.toNight' : 'shell.toDay')
   return (
@@ -62,6 +64,23 @@ export function Rail({ spaces, current, onSelect, due, gear }: SpaceNavProps) {
           )
         })}
       </div>
+      {ribbon.length > 0 && (
+        <div className="sh-rail-ribbon" data-rail-ribbon>
+          <hr className="sh-rail-sep" data-ribbon-sep aria-hidden />
+          {ribbon.map(({ id, labelKey, icon: Icon, run }) => (
+            <button
+              key={id}
+              type="button"
+              className="sh-ib"
+              data-ribbon-item={id}
+              aria-label={t(labelKey)}
+              onClick={run}
+            >
+              {Icon && <Icon size={20} strokeWidth={1.75} aria-hidden />}
+            </button>
+          ))}
+        </div>
+      )}
       <span className="sh-grow" />
       <button
         type="button"

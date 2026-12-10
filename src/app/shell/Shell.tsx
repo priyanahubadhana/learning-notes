@@ -1,6 +1,7 @@
 import {
   cloneElement,
   useCallback,
+  useMemo,
   useRef,
   useState,
   type CSSProperties,
@@ -18,7 +19,15 @@ import {
   isCompact,
   STEPPED_SIDE_W,
   panelLeft,
+  rightColumn,
 } from './columns'
+import { SidePanel } from './SidePanel'
+import { StatusBar } from './StatusBar'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { hiddenPageIds } from '../../core/lock/lockService'
+import { unlockedIds } from '../../core/lock/lockState'
+import { PanelContext } from '../../plugins/panelContext'
+import { sidePanel, useSidePanel } from '../../plugins/sidePanel'
 import { usePanelOverlay } from './usePanelOverlay'
 import { type GearActions } from './GearMenu'
 import { Rail } from './Rail'
@@ -66,8 +75,13 @@ export interface ShellProps {
   sidebarWidth: number
   onSidebarWidth: (width: number) => void
   onSearch: () => void
+  onPalette?: () => void
   onSlot: (element: HTMLElement | null) => void
   onStackSlot: (element: HTMLElement | null) => void
+  /** The open page (note or book) the side panel follows; null on other screens. */
+  openPageId?: string | null
+  /** Opens a page (and scrolls to a block on it) from the side panel. */
+  onOpenPage?: (pageId: string, blockId?: string) => void
   /** A page is the open screen: the bar slot keeps the tool bar's height (BarRoom). */
   pageRoute?: boolean
   /** The sidebar element; the frame sets its `hidden` prop. */
@@ -102,9 +116,12 @@ export default function Shell(p: ShellProps) {
     onSelectSpace,
     onOpenDrawer,
     onSearch,
+    onPalette,
     onSlot,
     onStackSlot,
     pageRoute,
+    openPageId = null,
+    onOpenPage,
     gear,
     spaces,
     title,
@@ -128,18 +145,38 @@ export default function Shell(p: ShellProps) {
     sidebarWidth: drawn,
   }
   const cols = columnsFor({ ...base, sideOver })
+  const side = useSidePanel()
+  const right = rightColumn({ ...base, sideOver, rightOpen: side.open })
   const stepped = columnsFor({ ...base, sideOver: false }).steppedAside
   // The page column is narrow (a docked list beside it): the top bar gives up its
   // lesser buttons, like on a phone, and Beginner | Professional sits under it.
   // T4: the list opened beside an upright page is 300 px wide (picture panel 1).
   const shownSide = stepped && sideOver ? STEPPED_SIDE_W : drawn
-  const compact = isCompact(cols, width, shownSide)
+  const compact = isCompact(cols, width, shownSide, right === 'docked')
 
   const closeOver = useCallback(() => setOverAt(null), [])
   const closePanel = useCallback(() => onPanelOpen(false), [onPanelOpen])
   // The stepped-aside sidebar the user opened (docked beside the page) closes with Esc.
   useEscape(stepped && sideOver, closeOver)
   useEscape(cols.phone && cols.panel === 'over', closePanel)
+  const closeSide = useCallback(() => sidePanel.setOpen(false), [])
+  useEscape(right === 'over', closeSide)
+  // A locked page that is not unlocked shows nothing in the side panel or the
+  // status bar (no headings, links, tags, counts): they get no page at all.
+  const unlocked = unlockedIds.useValue()
+  const lockedOpen = useLiveQuery(
+    async () =>
+      openPageId
+        ? (await hiddenPageIds(gear.db, [openPageId])).has(openPageId)
+        : false,
+    [gear.db, openPageId, unlocked],
+  )
+  // Not known yet counts as locked: nothing flashes before the check is done.
+  const shownPageId = lockedOpen === false ? openPageId : null
+  const panelValue = useMemo(
+    () => ({ pageId: shownPageId, openPage: onOpenPage ?? (() => undefined) }),
+    [shownPageId, onOpenPage],
+  )
   // Beside the page there was no room to dock the panel: it opens over the page.
   const panelOver = !cols.phone && cols.panel === 'over'
   const panelWrap = useRef<HTMLDivElement | null>(null)
@@ -218,6 +255,8 @@ export default function Shell(p: ShellProps) {
               }
               onSelectSpace={onSelectSpace}
               onSearch={onSearch}
+              onPalette={onPalette}
+              side={{ open: side.open, onToggle: sidePanel.toggle }}
               onSlot={onSlot}
             />
             <div
@@ -235,7 +274,19 @@ export default function Shell(p: ShellProps) {
             </div>
           )}
           {children}
+          {pageRoute && shownPageId && (
+            <PanelContext value={panelValue}>
+              <StatusBar />
+            </PanelContext>
+          )}
         </div>
+        {right !== 'hidden' && (
+          <div id="side-panel" className="sh-sidepanel" data-state={right}>
+            <PanelContext value={panelValue}>
+              <SidePanel onClose={closeSide} />
+            </PanelContext>
+          </div>
+        )}
         {cols.phone && drawerOpen && (
           // A second way to close the drawer for fingers; the sidebar's own
           // button is the one for keyboards and screen readers.

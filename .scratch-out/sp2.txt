@@ -1,0 +1,49 @@
+[WebServer] Found 4 warnings while optimizing generated CSS:
+[WebServer] 
+[WebServer] Issue #1:
+[WebServer] │   color: transparent;
+[WebServer] │ }
+[WebServer] │ ::highlight(reading-word) {
+[WebServer] ┆             ^-- 'highlight' is not recognized as a valid pseudo-element. Did you mean ':highlight' (pseudo-class) or is this a typo?
+[WebServer] ┆
+[WebServer] │   background-color: var(--rd-mark, #ffe58a);
+[WebServer] │   color: var(--rd-mark-text, #1c1c1e);
+[WebServer] 
+[WebServer] Issue #2:
+[WebServer] │   color: var(--rd-mark-text, #1c1c1e);
+[WebServer] │ }
+[WebServer] │ ::highlight(reading-sentence) {
+[WebServer] ┆             ^-- 'highlight' is not recognized as a valid pseudo-element. Did you mean ':highlight' (pseudo-class) or is this a typo?
+[WebServer] ┆
+[WebServer] │   background-color: var(--rd-mark, #ffe58a);
+[WebServer] │   @supports (color: color-mix(in lab, red, red)) {
+[WebServer] 
+[WebServer] Issue #3:
+[WebServer] │   margin-right: var(--rd-dock, 0px);
+[WebServer] │ }
+[WebServer] │ ::highlight(reading-find) {
+[WebServer] ┆             ^-- 'highlight' is not recognized as a valid pseudo-element. Did you mean ':highlight' (pseudo-class) or is this a typo?
+[WebServer] ┆
+[WebServer] │   background-color: var(--rd-mark, #ffe58a);
+[WebServer] │   @supports (color: color-mix(in lab, red, red)) {
+[WebServer] 
+[WebServer] Issue #4:
+[WebServer] │   color: inherit;
+[WebServer] │ }
+[WebServer] │ ::highlight(reading-find-current) {
+[WebServer] ┆             ^-- 'highlight' is not recognized as a valid pseudo-element. Did you mean ':highlight' (pseudo-class) or is this a typo?
+[WebServer] ┆
+[WebServer] │   background-color: var(--rd-mark, #ffe58a);
+[WebServer] │   color: var(--rd-mark-text, #1c1c1e);
+[WebServer] 
+[WebServer] [plugin builtin:vite-reporter] 
+[WebServer] (!) Some chunks are larger than 500 kB after minification. Consider:
+[WebServer] - Using dynamic import() to code-split the application
+[WebServer] - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+[WebServer] - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › e2e/sidePanel.spec.ts:96:1 › open/closed and the tab are remembered; the command and keys work (15.7s)
+
+  1 passed (1.4m)

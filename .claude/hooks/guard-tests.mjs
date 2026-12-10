@@ -27,12 +27,15 @@ const fail = (msg) => {
 
 if (d.tool_name === 'Bash') {
   const c = String(t.command || '')
+  // Sandbox round 2: also moves, empties, in-place edits and roll-backs of tests.
   const del =
-    /(^|[\s;&|(])(rm|unlink|del|erase|rmdir|Remove-Item|ri)(\s|$)|git\s+rm\b/i.test(
+    /(^|[\s;&|(])(rm|unlink|del|erase|rmdir|Remove-Item|ri|mv|move|truncate)(\s|$)|git\s+(rm|mv)\b|\s-delete\b|\bsed\b[^|;&]*\s-i|\bperl\b[^|;&]*\s-i|git\s+(checkout|restore)\b[^|;&]*\s--?\s|>\s*[^\s|;&]*(\.(spec|test)\.[cm]?[jt]sx?|e2e\/)/i.test(
       c,
     )
-  if (del && testPathRe.test(c) && !hasReason(c))
-    fail('this command deletes a test file.')
+  const touchesTests =
+    testPathRe.test(c) || /\b(e2e|tests?)\/?(\s|$)|\*\.(spec|test)\b/.test(c)
+  if (del && touchesTests && !hasReason(c))
+    fail('this command deletes, moves, empties, rolls back or rewrites a test file.')
   process.exit(0)
 }
 
@@ -123,6 +126,25 @@ for (const w of ['grepInvert', 'testIgnore']) {
     unreasoned(new RegExp(`\\b${w}\\b`))
   )
     problems.push(`adds ${w}`)
+}
+// Sandbox round 2: weaker matchers, early returns, fewer files run.
+const strongRe = /\.(toBe|toEqual|toStrictEqual|toHaveText|toHaveCount|toHaveLength|toHaveBeenCalledWith|toMatchObject|toContain|toHaveValue|toHaveAttribute)\s*\(/g
+const weakRe = /\.(toBeTruthy|toBeDefined|toBeFalsy|not\.toBeNull|toBeVisible)\s*\(\s*\)/g
+if (
+  count(after, strongRe) < count(before, strongRe) &&
+  count(after, weakRe) > count(before, weakRe) &&
+  unreasoned(weakRe)
+)
+  problems.push('swaps an exact check for a weaker one')
+if (unreasoned(/(=>|\{)\s*return\s*;?\s*$|^\s*return\s*;?\s*$/))
+  problems.push('adds an early return')
+if (/(playwright|vitest)\.config/.test(p)) {
+  const globs = (s) => (s.match(/\b(include|testMatch|testDir)\s*:\s*[^\n]+/g) || []).join('\n')
+  if (globs(before) && globs(after) !== globs(before) && unreasoned(/\b(include|testMatch|testDir)\s*:/))
+    problems.push('changes which test files run')
+  const ex = /\b(exclude|testIgnore)\b/g
+  if (count(after, ex) > count(before, ex) && unreasoned(/\b(exclude|testIgnore)\b/))
+    problems.push('excludes test files')
 }
 if (d.tool_name === 'Write' && before.trim() && !after.trim())
   problems.push('empties a test file')

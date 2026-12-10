@@ -167,10 +167,13 @@ const syncAll = () => {
 }
 
 async function writeRow(m: Mirrored, value: JsonValue) {
-  if (!db || looksLikeSecret(value)) return
-  const old = await db.settings.get(m.id)
+  const target = db
+  if (!target || looksLikeSecret(value)) return
+  const old = await target.settings.get(m.id)
+  // The mirror may have been stopped while we waited: write nothing then.
+  if (db !== target) return
   if (old ? same(old.value, value) : same(value, m.defaultValue)) return
-  await db.settings.put({ id: m.id, value, updatedAt: Date.now() })
+  await target.settings.put({ id: m.id, value, updatedAt: Date.now() })
 }
 
 /** A browser pref was saved here (a click, or a screen that saves its state). */

@@ -27,7 +27,10 @@ describe('level rule (update.v2)', () => {
   })
   it('flag on: higher level is must-have, even with no marker (skipped version)', async () => {
     setFlag('update.v2', true)
-    await latestVersion('a', get({ commit: 'b', required: false, level: 3 }))
+    await latestVersion(
+      'a',
+      get({ commit: 'b', required: false, level: UPDATE_LEVEL + 1 }),
+    )
     expect(isUpdateRequired()).toBe(true)
   })
   it('flag on: same, missing, text and lower levels stay calm', async () => {

@@ -52,6 +52,7 @@ import {
   type Space,
 } from './app/spaces/spaces'
 import { useHiddenSpaces } from './settings/spaceSettings'
+import { PluginGate } from './plugins/PluginGate'
 import { DatabaseGate, LockGate, PageGate } from './app/lock/LockScreen'
 import { toggleLock } from './app/lock/lockMenu'
 import { useAutoRelock } from './app/lock/useLock'
@@ -144,6 +145,7 @@ import {
 } from './settings/deviceModeSettings'
 import { useDeviceSetting, useSyncedSetting } from './settings/useSetting'
 import { revealBlock } from './editor/revealBlock'
+import { glideWhenReady } from './app/panel/v2/outlineJump'
 import { rememberPage } from './search/recentPages'
 import { pushEntry, replaceEntry } from './app/navHistory'
 import { TopBar } from './app/TopBar'
@@ -193,6 +195,11 @@ const HandwritingChooser = lazy(() =>
 )
 // The new app frame (flag foundation.shell); loaded only when the flag is on.
 const LazyShell = lazy(() => import('./app/shell/Shell'))
+const CommandPalette = lazy(() =>
+  import('./plugins/CommandPalette').then((m) => ({
+    default: m.CommandPalette,
+  })),
+)
 const SearchPopup = lazy(() =>
   import('./search/SearchPopup').then((m) => ({ default: m.SearchPopup })),
 )
@@ -263,6 +270,12 @@ const AiActions = lazy(() =>
 )
 const BookHeader = lazy(() =>
   import('./library/BookHeader').then((m) => ({ default: m.BookHeader })),
+)
+const BoardScreen = lazy(() =>
+  import('./boards/BoardScreen').then((m) => ({ default: m.BoardScreen })),
+)
+const GraphScreen = lazy(() =>
+  import('./graph/GraphScreen').then((m) => ({ default: m.GraphScreen })),
 )
 const PencilLabEntry = lazy(() =>
   import('./app/lab/PencilLab').then((m) => ({ default: m.PencilLabEntry })),
@@ -406,13 +419,18 @@ function App() {
     | { kind: 'data' }
     | { kind: 'calendar' }
     | { kind: 'lab' }
+    | { kind: 'board'; id?: string }
+    | { kind: 'graph' }
     | { kind: 'read'; pageId: string; at?: string }
     | { kind: 'capture'; url?: string; title?: string; text?: string }
     | null
   >(() =>
     boot?.kind === 'database'
       ? { kind: 'database', id: boot.id }
-      : boot?.kind === 'read' || boot?.kind === 'capture'
+      : boot?.kind === 'read' ||
+          boot?.kind === 'capture' ||
+          boot?.kind === 'board' ||
+          boot?.kind === 'graph'
         ? boot
         : boot?.kind === 'databases' ||
             boot?.kind === 'cards' ||
@@ -441,6 +459,7 @@ function App() {
     fromAddress?: boolean
   } | null>(() => (boot?.kind === 'search' ? searchOf(boot) : null))
   const [searchPopup, setSearchPopup] = useState(false)
+  const [palette, setPalette] = useState(false)
   // "Search all features" opens the one Search on its Features chip.
   const [searchChip, setSearchChip] = useState<'all' | 'feature'>('all')
   const openSearchPopup = (chip: 'all' | 'feature' = 'all') => {
@@ -508,6 +527,11 @@ function App() {
     setNotebookId(null)
     setCurrentPageId(id)
     if (id) rememberPage(id)
+  }
+  /** The side panel: open a page, or scroll to a heading or block on it. */
+  const openFromSidePanel = (pageId: string, blockId?: string) => {
+    if (pageId !== currentPageId) openPage(pageId)
+    if (blockId) glideWhenReady(blockId, false)
   }
   /** Opens the reader at a highlight (daily review, a card's source line). */
   const openAnnotation = (a: Pick<Annotation, 'pageId' | 'anchor'>) => {
@@ -599,7 +623,10 @@ function App() {
       : hub
         ? hub.kind === 'database'
           ? { kind: 'database', id: hub.id, parts: [] }
-          : hub.kind === 'read' || hub.kind === 'capture'
+          : hub.kind === 'read' ||
+              hub.kind === 'capture' ||
+              hub.kind === 'board' ||
+              hub.kind === 'graph'
             ? hub
             : { kind: hub.kind }
         : search
@@ -666,6 +693,8 @@ function App() {
         break
       case 'read':
       case 'capture':
+      case 'board':
+      case 'graph':
         setHub(r)
         break
       default:
@@ -1272,6 +1301,21 @@ function App() {
       }
     }
     window.addEventListener('keydown', searchKey, { capture: true })
+    // Ctrl+P / ⌘P: the command palette. preventDefault keeps the print dialog shut.
+    const paletteKey = (e: KeyboardEvent) => {
+      if (
+        (e.ctrlKey || e.metaKey) &&
+        !e.altKey &&
+        !e.shiftKey &&
+        e.code === 'KeyP' &&
+        isOn('foundation.shell')
+      ) {
+        e.preventDefault()
+        e.stopPropagation()
+        setPalette(true)
+      }
+    }
+    window.addEventListener('keydown', paletteKey, { capture: true })
     // Ctrl/Cmd+Shift+K opens the same Search (the control panel is part of it).
     const panelKey = (e: KeyboardEvent) => {
       if (
@@ -1292,6 +1336,7 @@ function App() {
       window.removeEventListener('keydown', panelKey, { capture: true })
       window.removeEventListener('keydown', listener)
       window.removeEventListener('keydown', searchKey, { capture: true })
+      window.removeEventListener('keydown', paletteKey, { capture: true })
     }
   }, [])
 
@@ -1405,15 +1450,19 @@ function App() {
           ? t('sidebar.data')
           : hub?.kind === 'calendar'
             ? t('calendar.screen')
-            : hub?.kind === 'capture'
-              ? t('capture.title')
-              : hub?.kind === 'read'
-                ? null
-                : hub
-                  ? t('sidebar.allDatabases')
-                  : search
-                    ? (savedSearch?.name ?? t('search.title'))
-                    : (openNotebookRecord?.title ?? null)
+            : hub?.kind === 'graph'
+              ? t('graph.title')
+              : hub?.kind === 'board'
+                ? t('boards.title')
+                : hub?.kind === 'capture'
+                  ? t('capture.title')
+                  : hub?.kind === 'read'
+                    ? null
+                    : hub
+                      ? t('sidebar.allDatabases')
+                      : search
+                        ? (savedSearch?.name ?? t('search.title'))
+                        : (openNotebookRecord?.title ?? null)
 
   // Never shown as an empty app: the notes are most likely still there.
   if (openFailed) {
@@ -1543,6 +1592,8 @@ function App() {
       searchOpen={!!search && !search.savedId && !showSettings && !reviewScope}
       onOpenSearch={() => choose(() => setSearchPopup(true))}
       onOpenCalendar={() => choose(openCalendar)}
+      route={showSettings || reviewScope ? null : hub}
+      onPluginRow={choose}
       calendarOpen={hub?.kind === 'calendar' && !showSettings && !reviewScope}
       savedSearchId={
         search && !showSettings && !reviewScope
@@ -1645,6 +1696,14 @@ function App() {
                   at={hub.at}
                   onOpenPage={openPage}
                 />
+              ) : hub?.kind === 'graph' ? (
+                <PluginGate pluginId="graph">
+                  <GraphScreen db={db} />
+                </PluginGate>
+              ) : hub?.kind === 'board' ? (
+                <PluginGate pluginId="excalidraw">
+                  <BoardScreen db={db} id={hub.id} />
+                </PluginGate>
               ) : hub?.kind === 'capture' ? (
                 <CaptureScreen
                   key={routeHash}
@@ -1954,9 +2013,18 @@ function App() {
                   sidebarWidth={sidebarWidth}
                   onSidebarWidth={setSidebarWidth}
                   onSearch={() => choose(() => setSearchPopup(true))}
+                  onPalette={() => choose(() => setPalette(true))}
                   onSlot={setBarSlot}
                   onStackSlot={setStackSlot}
                   pageRoute={route.kind === 'page'}
+                  openPageId={
+                    route.kind === 'page'
+                      ? route.id
+                      : route.kind === 'read'
+                        ? route.pageId
+                        : null
+                  }
+                  onOpenPage={openFromSidePanel}
                   sidebar={sidebarEl}
                   panel={leftPanelEl}
                 >
@@ -2074,6 +2142,11 @@ function App() {
                     picker.resolve(result)
                   }}
                 />
+              </Suspense>
+            )}
+            {palette && (
+              <Suspense fallback={null}>
+                <CommandPalette onClose={() => setPalette(false)} />
               </Suspense>
             )}
             {searchPopup && (

@@ -6,6 +6,7 @@ The plan: [plans/plan-after-1a.md](plans/plan-after-1a.md) (third version); olde
 
 ## Now (26 Nov 2026)
 
+- **Conflicts audit of the skills merge (10 Dec 2026, side work, no app change):** decisions are being answered one at a time; next: D23, then Part 3, then the D11 build-skill design. Handoff: [questions/HANDOFF-conflicts-audit.md](questions/HANDOFF-conflicts-audit.md) on branch claude/focused-franklin-kr3y50 (not on main yet).
 - **PHASE 1A IS LIVE** since 26 Nov, 01:31 IST: main 7e53ae5d (the merge of pull request #70), live `version.json` = 7e53ae5d (checked by the run and by hand). The owner's iPad reading check on the live app passed (26 Nov, "Reading, okay").
 - **The plan to follow:** docs/plans/plan-after-1a.md (third version). **The owner said yes on 26 Nov, with a review afterwards.** To go on with the planning: a new Fable chat reads [plans/fable-handoff-2026-11-26.md](plans/fable-handoff-2026-11-26.md).
 - **A release from now on:** a full run by hand on build/next ("full" ticked) is green → the owner's yes → merge the pull request → the run on main finds that proof and publishes in about 10 minutes → check the live `version.json`.

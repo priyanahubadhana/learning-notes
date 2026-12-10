@@ -8,6 +8,7 @@ The owner wants one best rule book and one best skill set, merged from their own
 ## How the owner wants to be asked (owner, 9 and 10 Dec)
 - **One question at a time.** Explain it like to a first grader: a simple picture-story, what it is, what it stops, what is still allowed.
 - Give **my recommendation, why, and the one worry** (the case against), then options A / B / C.
+- **Always add my recommendation (owner, 10 Dec):** put it first and mark the option itself "(my pick)". Use simple everyday examples; the owner found the earlier ones hard.
 - **Fact-check before claiming.** The owner asked "can you fact check?" Quote Anthropic only when the quote was read on the page, and say what is a promise and what is a real gate.
 - Start each message with Status, Time left, Needs you.
 

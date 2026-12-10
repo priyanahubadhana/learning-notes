@@ -2,6 +2,9 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 10 Dec 2026: conflicts audit, third chat (answers only)
+What: R2 rules 5 to 7, R3, D5 to D10 answered; GitHub "Lock main" now requires a pull request (owner's clicks); D10 owner override logged. Why: the owner is settling the merge one question at a time. Files: docs/questions/conflicts-2026-12-09/README.md, docs/questions/HANDOFF-conflicts-audit.md, docs/DECISIONS.md.
+
 ### 9 Dec 2026: conflicts audit, research and merge check
 What: Anthropic-guided research for each decision, a file-by-file merge check, the sheet updated with the owner's earlier 9 Dec answers, and a handoff. Why: the owner asked for the best solution per question and suspected unmerged files. Files: docs/questions/conflicts-2026-12-09/ (README, research-a, research-b, merge-check), docs/questions/HANDOFF-conflicts-audit.md.
 

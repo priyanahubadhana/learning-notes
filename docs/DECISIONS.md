@@ -1828,3 +1828,7 @@ Relayed by Fable to the phase manager, who applies them in M1, M2, M5, M8 and M9
 ### 10 Dec 2026 (conflicts audit, D18): owner setting change (applied at the phase end)
 
 - **Weekly quota:** owner: "No need of 80 percent, I'll see it". The owner watches the week's usage; Claude neither checks nor warns at 80%. The reason against: a week can run out mid-phase if it is missed. Changes the CLAUDE.md owner setting "Weekly quota: 80% is a reference, not a cap" when the one rule book is written.
+
+### 10 Dec 2026 (conflicts audit, D21): owner override
+
+- **Lessons from look-backs (/chief-of-staff, /retro):** owner chose the pstack version (every change, check or rule, shown to the owner first and made at once on the yes; owner: "better for developing trust"); the reason against was: more small questions during the week, and a rule edited mid-phase breaks "rules change only at a phase end". Applied only when the one rule book is written (phase end, owner's OK). Detail: docs/questions/conflicts-2026-12-09/README.md, D21.

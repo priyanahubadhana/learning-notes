@@ -1,4 +1,4 @@
-# Handoff: conflicts audit of the skills merge (updated 10 Dec 2026, fourth chat, 11:20 UTC; check git log on this branch before acting)
+# Handoff: conflicts audit of the skills merge (updated 10 Dec 2026, fifth chat, 11:55 UTC; check git log on this branch before acting)
 
 **To start the new chat, the owner types:** "Read docs/questions/HANDOFF-conflicts-audit.md on branch claude/handoff-conflicts-audit-mce4o7 and continue."
 
@@ -19,7 +19,7 @@ One best rule book and one best skill set, merged from the owner's method (CLAUD
 - Already answered on 9 Dec (do not ask again): D1, D2, D3, D4, D13, D14, D17, D22, D24 in part.
 
 ## Pending: 21 items, about 9 real decisions
-1. **D11 follow-up (owner asked, wait for the yes on size):** an in-depth design of the merged build skill, shown to the owner before any edit. pstack's source for it: github.com/michael-denyer/pstack-claude (poteto-mode playbooks/feature.md, multi-phase-plan.md, swarm). D20 and the tickets question are now answered, so it can start on the owner's yes (about 70,000 to 90,000 tokens).
+1. **Order settled (fifth chat): owner chose C, the 8 open decisions (item 2) come first; asking D12 now.** Then the **D11 follow-up** (ask the yes on size again): an in-depth design of the merged build skill, shown to the owner before any edit. pstack's source for it: github.com/michael-denyer/pstack-claude (poteto-mode playbooks/feature.md, multi-phase-plan.md, swarm). D20 and the tickets question are now answered, so it can start on the owner's yes (about 70,000 to 90,000 tokens).
 2. Then the open decisions, one at a time: D12 /prototype, D15 artifacts, D16 design system, D18 30K-token gate, D19 what needs the owner, D21 /chief-of-staff, D23 thermo agents, Part 3 (the name `verify`; add /explain). That is 8 decisions.
 3. Small yeses (2): the hook so builders can't edit Opus's tests (D4); the three extra push-guard blocks (D22).
 4. Raise once, never re-argue (2): D14 lessons wiki vs one home; D17 CI on a public repo vs "once at the end".

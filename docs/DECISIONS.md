@@ -1832,3 +1832,15 @@ Relayed by Fable to the phase manager, who applies them in M1, M2, M5, M8 and M9
 ### 10 Dec 2026 (conflicts audit, D21): owner override
 
 - **Lessons from look-backs (/chief-of-staff, /retro):** owner chose the pstack version (every change, check or rule, shown to the owner first and made at once on the yes; owner: "better for developing trust"); the reason against was: more small questions during the week, and a rule edited mid-phase breaks "rules change only at a phase end". Applied only when the one rule book is written (phase end, owner's OK). Detail: docs/questions/conflicts-2026-12-09/README.md, D21.
+
+### 10 Dec 2026 (conflicts audit, R2 rule 5): main is locked to pull requests
+
+- **How work reaches main:** owner chose A ("your pick") and made the change by hand: the GitHub ruleset "Lock main" (id 29131157) now has deletion, non_fast_forward and pull_request (0 approvals, no bypass). Checked through the API on 10 Dec, twice. The reason against: docs(state) commits and the owner's own pushes now need a pull request too; docs/STATE.md "Bookkeeping files are written on main" no longer works as a plain push. Logged late, by the audit of 10 Dec (sixth chat). Detail: docs/questions/conflicts-2026-12-09/README.md, R2 rule 5.
+
+### 10 Dec 2026 (conflicts audit, order): owner override
+
+- **Order of the remaining work:** owner chose C (the open decisions first, then the build-skill design) over Claude's pick A (design first); the reason against was: some answers may need redoing once the design exists. Logged late, by the audit of 10 Dec (sixth chat).
+
+### 10 Dec 2026 (conflicts audit, D19): owner's own version
+
+- **What always needs the owner:** owner chose their own list of five (money or usage credits; logins, secrets, Supabase; switching a part ON in the live app; anything that could lose data; dropping a feature or changing an approved picture) over Claude's pick C, which also kept real-device tests; the reason against was: an unplanned product question, or a fault only the iPad shows, is decided without the owner until the next look. Applied only when the one rule book is written (phase end, owner's OK). Logged late, by the audit of 10 Dec (sixth chat). Detail: docs/questions/conflicts-2026-12-09/README.md, D19.

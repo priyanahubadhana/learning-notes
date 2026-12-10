@@ -2,6 +2,9 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 10 Dec 2026: conflicts audit, sixth chat (audit of the whole audit)
+What: a second-pass audit of the conflicts-audit work on the owner's ask ("do an audit and check everything"): 8 points that change what gets built (the Tickets answer mixes "parts" with "part cards"; main is locked but STATE still says "write on main"; D19's list; the confirm-sheet programs; two spec writers; R3 against the build skill; D4 against D20; three corrections to the D23 proposal), 8 wrong or stale facts, 3 gaps in the decision log (filled). The earlier word-by-word fact-check, left on a side branch, was brought in unchanged. No rule, skill or setting changed. Why: the owner asked for a full check before going on. Files: docs/questions/conflicts-2026-12-09/audit-2-2026-12-10.md (new), audit/ and audit-prompt.md (from branch claude/handoff-conflicts-audit-cdj1i6), docs/DECISIONS.md, docs/questions/HANDOFF-conflicts-audit.md, docs/STATE.md.
+
 ### 10 Dec 2026: conflicts audit, fifth chat (order)
 What: owner chose C: the 8 open decisions before the build-skill design. D12 answered: Matt's /prototype as it is (owner override, logged in docs/DECISIONS.md). D15 answered: A, artifacts only for things the owner looks at and answers. D16 answered: C; scope line added to rules/architecture.md and docs/design/quality-standard.md. D18 answered: no token gate on approved parts; ask for unplanned large jobs; no 80% check (owner watches usage). D19 answered: five always-ask items. D21 answered: pstack version (owner override logged). D23 discussed, open; the next chat asks it again (handoff). docs/STATE.md points to the handoff. Why: the owner wants the small things first. Files: docs/questions/conflicts-2026-12-09/README.md, docs/questions/HANDOFF-conflicts-audit.md, docs/DECISIONS.md, rules/architecture.md, docs/design/quality-standard.md.
 

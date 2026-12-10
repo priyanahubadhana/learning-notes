@@ -1820,3 +1820,7 @@ Relayed by Fable to the phase manager, who applies them in M1, M2, M5, M8 and M9
 ### 10 Dec 2026 (conflicts audit, D12): owner override
 
 - **Quick try-outs (/prototype):** owner chose Matt's way as it is (Claude may start logic or look try-outs; a look try-out runs in the real app on a throwaway branch kept out of main; the owner picks); the reason against was: try-outs the owner did not ask for cost tokens, and a picked look may skip the picture check unless the normal steps run. Applied only when the one rule book is written (phase end, owner's OK). Detail: docs/questions/conflicts-2026-12-09/README.md, D12.
+
+### 10 Dec 2026 (conflicts audit, D16): scope line
+
+- **Which look applies:** owner chose C: one line now in rules/architecture.md and docs/design/quality-standard.md (new screens follow V3's Sketchbook design, an existing screen keeps the old look until its move, never both on one screen); the full rewrite at the phase end. A clarification of which approved rule applies where, not a new rule. The case against: two looks stay live for a while.

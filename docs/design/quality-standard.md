@@ -23,6 +23,8 @@ It's fine to go above this bar. Nothing ships below it.
 1. **Purpose**: it solves a real need. Options are grouped by task, with one name and one place each (no duplicates).
 2. **Simplicity**: Beginner sees the essentials. Professional gets everything, purpose-driven, with advanced options one tap away. No existing feature is ever dropped.
 3. **Reliability**: reproduce, then fix the root cause, then add a regression test. Test the edge cases: fast taps, Pencil vs finger, offline, reload, app switch, small screen, a big notebook. Undo works. No data loss.
+> **Which look applies (owner, 10 Dec 2026, D16):** new screens follow V3's Sketchbook design; an existing screen keeps the old look (violet, glass, Sepia, Lucide) until its move. Never mix the two on one screen. Detail: rules/architecture.md, Design System.
+
 4. **Premium feel**: the design tokens, smooth motion respecting reduced motion, dark and light, consistent icons (Lucide). Passing means every value comes from docs/design/system.md (the one table of numbers, owner's answers of 22 Nov 2026), the frame sizes from docs/design/shell-spec.md §8 and the Tool bar's from docs/features/toolbar-v8.md; a value typed by hand or taken from an older document fails. The bar lines (22 Nov 2026):
    - Icons: one stroke everywhere, the system.md §7 value (Q1).
    - Motion: only the system.md §6 tokens and named uses (Q2).

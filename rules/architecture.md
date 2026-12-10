@@ -33,6 +33,7 @@
 
 ## Design System (owner-approved 9 Nov 2026)
 
+- **Which look applies (owner, 10 Dec 2026, D16; a scope line, not a new rule):** new screens follow V3's Sketchbook design (its tokens and approved pictures: blue accent, no glass, no Sepia, own icons in place of Lucide on the rail). An existing screen keeps the old look below until its move to the new design. Never mix the two looks on one screen. The full rewrite of rules/ comes at the phase end. The same applies to the old-look lines in rules/quality.md, rules/testing.md, .claude/agents/builder.md and docs/HOW-WE-BUILD.md.
 - The design system is docs/design/system.md; screens follow docs/design/screens.md.
 - Use tokens only: colours, spacing (4-pt), radius, type, shadow, motion come from `src/index.css` tokens. No raw hex, no arbitrary px values in components.
 - Glass is for the frame only (bars, sidebar, menus, pop-ups, palette, floating panels), at most 3 blurred layers on screen, with a solid fallback for no support, reduced transparency and `data-glass='lite'`. The paper is always solid.

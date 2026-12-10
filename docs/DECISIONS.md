@@ -1815,3 +1815,8 @@ Relayed by Fable to the phase manager, who applies them in M1, M2, M5, M8 and M9
 ### 10 Dec 2026 (conflicts audit, D10): owner override
 
 - **Old tests after a deepening:** owner chose the pstack version (an inside-wiring test may be removed, with a reason, a line in a removed-tests list, and a check at the retro; tests of what the user sees are never removed); the reason against was: a removed test no longer guards, so a break between removal and the retro goes unwarned, and Anthropic's prompting guidance says removing tests is unacceptable. Loosens R2 rule 1; applied only when the one rule book is written (phase end, owner's OK). Detail: docs/questions/conflicts-2026-12-09/README.md, D10.
+
+
+### 10 Dec 2026 (conflicts audit, D12): owner override
+
+- **Quick try-outs (/prototype):** owner chose Matt's way as it is (Claude may start logic or look try-outs; a look try-out runs in the real app on a throwaway branch kept out of main; the owner picks); the reason against was: try-outs the owner did not ask for cost tokens, and a picked look may skip the picture check unless the normal steps run. Applied only when the one rule book is written (phase end, owner's OK). Detail: docs/questions/conflicts-2026-12-09/README.md, D12.

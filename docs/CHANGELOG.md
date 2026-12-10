@@ -3,7 +3,7 @@
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
 ### 10 Dec 2026: conflicts audit, fifth chat (order)
-What: owner chose C: the 8 open decisions before the build-skill design. D12 answered: Matt's /prototype as it is (owner override, logged in docs/DECISIONS.md). Why: the owner wants the small things first. Files: docs/questions/conflicts-2026-12-09/README.md, docs/questions/HANDOFF-conflicts-audit.md.
+What: owner chose C: the 8 open decisions before the build-skill design. D12 answered: Matt's /prototype as it is (owner override, logged in docs/DECISIONS.md). D15 answered: A, artifacts only for things the owner looks at and answers. Why: the owner wants the small things first. Files: docs/questions/conflicts-2026-12-09/README.md, docs/questions/HANDOFF-conflicts-audit.md.
 
 ### 10 Dec 2026: conflicts audit, fourth chat (D11, D20 and tickets answered)
 What: Tickets answered: tickets only (Matt's /to-tickets with pstack's files, result and proof lines), replacing part cards; rule change waits for a phase end. D20 /triage half answered: B, Matt's way as it is (owner override, logged in docs/DECISIONS.md), plus pstack's six root-cause steps for the bug flow (owner's idea). D20 /to-spec half answered: A2 (read-back at the end of the questions, no separate confirm sheet; rule change waits for a phase end). D11 answered: B widened (one merged build skill from Matt's ticket graph, our per-ticket check and pstack's four questions; builder limit starts at three and moves by measurement). No rule or skill file edited; the design is shown to the owner first. Why: the owner's point that small tickets allow more builders. Files: docs/questions/conflicts-2026-12-09/README.md, docs/questions/HANDOFF-conflicts-audit.md, docs/DECISIONS.md.

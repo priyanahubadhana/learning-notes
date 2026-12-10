@@ -113,6 +113,7 @@ Each finding gives: the skill's words and ours (file and line), why it matters, 
 - **R2 rule 1 (10 Dec):** A. Keep "never throw away or weaken a test" as a never-ever rule; close the shell-delete hole later with one settings line (Bash matcher to guard-tests.mjs), on the owner's yes in the small-yeses round. Case against: the written-reason exception is a door only the reviewer checks.
 - **R2 rule 2 (10 Dec):** A. Keep "never take away a feature" as a never-ever rule; later add one test per feature in docs/FEATURES.md (planned with the owner's yes), so rule 1 protects them. Case against: until then only the reviewer checks it.
 - **R2 rule 3 (10 Dec):** A. Keep "never lose notes or data" as a never-ever rule; later, on the owner's yes, widen the deny rules to other spellings (rm -r, rm -fr) and the cloud connector names. Case against: spelling-based guards can always miss a new spelling. Owner asked for simpler examples from here on.
+- **R2 rule 4 (10 Dec):** A. Keep "never spend money or use logins or passwords without asking" as a never-ever rule; later, on the owner's yes, make the Supabase ask rule match the cloud connector names. Case against: money has no lock, only the written rule.
 
 ## After the research (9 Dec): best answer for each decision
 

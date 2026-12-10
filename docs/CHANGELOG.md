@@ -674,6 +674,10 @@ The new build system is a TRIAL against the old one. Added docs/archive/plans/sy
 - On build/next after the release: shared parts step 1 (src/design/parts/, gallery), AI Build screen, "first outside tap only closes" in the overlay manager, event router gained click / input / touchmove. Ratchet now 362 listeners / 137 z-index.
 - Fixed on the way (why it happened): version.json always said level 1 because two regexes in vite.config.ts had lost their backslashes; Parts gallery stalled iPad WebKit in CI because of a dozen 28 px blurs on static cards; phone layouts of the Time range bar and Arrange sheet were clipped because the editor sat in the page flow with no width limit.
 
+## 2026-12-10 — Conflicts audit: R2 rules 1 to 5 answered; handoff updated
+
+What: owner answered R2 rules 1 to 5 (all A); three guard facts corrected; the handoff now points at branch claude/handoff-conflicts-audit-mce4o7 and records the open confirm on the main lock. Why: the owner asked for a handoff to stop for the night. Files: docs/questions/conflicts-2026-12-09/README.md, docs/questions/HANDOFF-conflicts-audit.md.
+
 ## 2026-12-10 — Conflicts audit: R2 rule 1 guard correction
 
 What: added a correction to the R2 fact check: the test guard blocks edits that weaken tests, but not deleting a test file through a shell command (no Bash matcher points at guard-tests.mjs). Why: found while explaining R2 point by point. Files: docs/questions/conflicts-2026-12-09/README.md.

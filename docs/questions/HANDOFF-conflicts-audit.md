@@ -1,6 +1,6 @@
-# Handoff: conflicts audit of the skills merge (rewritten 10 Dec 2026; the state may have moved on, so check git log on this branch before acting)
+# Handoff: conflicts audit of the skills merge (updated 10 Dec 2026, second chat, 03:35 UTC; check git log on this branch before acting)
 
-**To start the new chat, the owner types:** "Read docs/questions/HANDOFF-conflicts-audit.md on branch claude/upbeat-galileo-cxtw8n and continue."
+**To start the new chat, the owner types:** "Read docs/questions/HANDOFF-conflicts-audit.md on branch claude/handoff-conflicts-audit-mce4o7 and continue." (This branch holds everything from claude/upbeat-galileo-cxtw8n plus the second chat's answers.)
 
 ## Goal
 The owner wants one best rule book and one best skill set, merged from their own method (CLAUDE.md, the 26 Nov answers, V3), Matt Pocock's 40 skills, the 42 pstack skills and Spec Kit. Inside a few hard walls Claude gets freedom to use its judgment, and Anthropic's guidance comes first. Everything is on branch `claude/upbeat-galileo-cxtw8n`, folder `docs/questions/conflicts-2026-12-09/`; its README is the decision sheet.
@@ -8,6 +8,7 @@ The owner wants one best rule book and one best skill set, merged from their own
 ## How the owner wants to be asked (owner, 9 and 10 Dec)
 - **One question at a time.** Explain it like to a first grader: a simple picture-story, what it is, what it stops, what is still allowed.
 - Give **my recommendation, why, and the one worry** (the case against), then options A / B / C.
+- **Plain everyday picture, then the recommendation (owner, 10 Dec):** short. The owner was sleepy at the end of the second chat; keep each message small.
 - **Always add my recommendation (owner, 10 Dec):** put it first and mark the option itself "(my pick)". Use simple everyday examples; the owner found the earlier ones hard.
 - **Fact-check before claiming.** The owner asked "can you fact check?" Quote Anthropic only when the quote was read on the page, and say what is a promise and what is a real gate.
 - Start each message with Status, Time left, Needs you.
@@ -21,16 +22,16 @@ The owner wants one best rule book and one best skill set, merged from their own
 - R2 fact-checked (README, "Fact check of R2").
 
 ## Next: the question in progress
-**R2, the seven "never ever" rules**, explained in full on 10 Dec and waiting for A / B / C:
-1. Never throw away or weaken a test (gate: yes).
-2. Never take away a feature (no gate; reviewer only).
-3. Never lose notes or data (partly gated).
-4. Never spend money or use logins or passwords without asking (partly gated).
-5. Never mess with main, never force-push (partly gated; a plain push to main is not blocked).
-6. Never change an approved picture without asking (no gate).
-7. Never sneak around a safety gate (gated for --no-verify; the Anthropic source is a sample prompt, not read word for word).
+**R2, the seven "never ever" rules, asked one rule at a time** (the owner asked for this on 10 Dec). Answers are in the README "Owner's answers" section:
+1. Never weaken or delete a test: **A** (keep; later close the hole: no Bash matcher points at guard-tests.mjs, so `rm` of a test file is not blocked).
+2. Never take away a feature: **A** (keep; later one test per feature).
+3. Never lose notes or data: **A** (keep; later widen the deny rules to other spellings and to the cloud connector names `mcp__Supabase__...`).
+4. Never spend money or use passwords without asking: **A** (keep; later fix the Supabase ask rule for cloud names).
+5. Never mess with main, never force-push: **A**. The owner then said "add it" (the lock on a plain push to main). Before changing GitHub, one confirm was asked and is **still open**: add a "require a pull request" rule to ruleset "Lock main" (id 29131157)? The catch: docs(state) commits go straight to main today and would then need a PR, and the owner's own direct pushes are blocked too. Options: A (my pick) PR-only, 0 approvals, no bypass; B the same with an owner bypass (weaker: on the PC Claude uses the owner's login); C not now. **Do not change the ruleset until the owner answers.** If GitHub refuses the API change, give the owner the clicks.
+6. **Next:** never change an approved picture without asking (no gate; no "approved" folder).
+7. Then: never sneak around a safety check (gated for --no-verify; the Anthropic source is a sample prompt, not read word for word).
 
-Pick: A (all seven). Worry: rules 2 and 6 rely on the reviewer until gates are added (later, with the owner's yes). Record the answer in the README "Owner's answers" section and push.
+Facts corrected in the second chat (README, "Fact check of R2", corrections 1 to 3): the rule 1 shell-delete hole; the deny rules match exact spellings and the cloud connector names differ; .githooks/pre-push runs only on the owner's PC (Windows path) and does not block a push to main.
 
 ## Then, one at a time, in this order
 1. R3: which skills may switch on by themselves.

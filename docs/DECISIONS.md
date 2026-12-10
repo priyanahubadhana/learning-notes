@@ -1824,3 +1824,7 @@ Relayed by Fable to the phase manager, who applies them in M1, M2, M5, M8 and M9
 ### 10 Dec 2026 (conflicts audit, D16): scope line
 
 - **Which look applies:** owner chose C: one line now in rules/architecture.md and docs/design/quality-standard.md (new screens follow V3's Sketchbook design, an existing screen keeps the old look until its move, never both on one screen); the full rewrite at the phase end. A clarification of which approved rule applies where, not a new rule. The case against: two looks stay live for a while.
+
+### 10 Dec 2026 (conflicts audit, D18): owner setting change (applied at the phase end)
+
+- **Weekly quota:** owner: "No need of 80 percent, I'll see it". The owner watches the week's usage; Claude neither checks nor warns at 80%. The reason against: a week can run out mid-phase if it is missed. Changes the CLAUDE.md owner setting "Weekly quota: 80% is a reference, not a cap" when the one rule book is written.

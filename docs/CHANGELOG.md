@@ -2,6 +2,9 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 10 Dec 2026: conflicts audit, fourth chat (D11 answered)
+What: D11 answered: B widened (one merged build skill from Matt's ticket graph, our per-ticket check and pstack's four questions; builder limit starts at three and moves by measurement). No rule or skill file edited; the design is shown to the owner first. Why: the owner's point that small tickets allow more builders. Files: docs/questions/conflicts-2026-12-09/README.md, docs/questions/HANDOFF-conflicts-audit.md.
+
 ### 10 Dec 2026: conflicts audit, third chat (answers only)
 What: R2 rules 5 to 7, R3, D5 to D10 answered; GitHub "Lock main" now requires a pull request (owner's clicks); D10 owner override logged. Why: the owner is settling the merge one question at a time. Files: docs/questions/conflicts-2026-12-09/README.md, docs/questions/HANDOFF-conflicts-audit.md, docs/DECISIONS.md.
 

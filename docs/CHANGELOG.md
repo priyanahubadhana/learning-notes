@@ -2,6 +2,9 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 10 Dec 2026: conflicts audit, fourth chat (D11 and handoff)
+What: D11 answered (A + C: /implement-spec off, its ordering rule borrowed), with a summary of Matt's skill and pstack's orchestration (poteto-mode, swarm, arena) read from the sources; handoff rewritten with purpose, vision, location, results and pending. Why: the owner asked for the full explanation and a prompt to carry everything into a new chat. Files: docs/questions/conflicts-2026-12-09/README.md, docs/questions/HANDOFF-conflicts-audit.md.
+
 ### 10 Dec 2026: conflicts audit, third chat (answers only)
 What: R2 rules 5 to 7, R3, D5 to D10 answered; GitHub "Lock main" now requires a pull request (owner's clicks); D10 owner override logged. Why: the owner is settling the merge one question at a time. Files: docs/questions/conflicts-2026-12-09/README.md, docs/questions/HANDOFF-conflicts-audit.md, docs/DECISIONS.md.
 

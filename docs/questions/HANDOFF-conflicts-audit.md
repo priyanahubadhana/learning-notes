@@ -29,7 +29,7 @@ The owner wants one best rule book and one best skill set, merged from their own
 4. Never spend money or use passwords without asking: **A** (keep; later fix the Supabase ask rule for cloud names).
 5. Never mess with main, never force-push: **A**, and the lock on a plain push to main: **A** (PR required, 0 approvals, no bypass; owner 10 Dec). The API write was refused (403); the owner made it by hand. **Done and checked 10 Dec 04:35 UTC:** Lock main now has deletion, non_fast_forward and pull_request (0 approvals, no bypass). GitHub also set `require_extra_approval_for_unattributed_changes: true` (not chosen by us; watch whether it blocks a self-merged PR). From now on, changes reach main by a PR opened with `gh api repos/.../pulls`.
 6. Never change an approved picture without asking: **A** (keep; later one "approved" folder plus a guard, on the owner's yes).
-7. **Next:** never sneak around a safety check (gated for --no-verify; the Anthropic source is a sample prompt, not read word for word).
+7. Never sneak around a safety check: **A** (seventh rule; later a lock on the guard files). Anthropic line checked on the page: it is in a sample prompt. **R2 done; R3 is next.**
 
 Facts corrected in the second chat (README, "Fact check of R2", corrections 1 to 3): the rule 1 shell-delete hole; the deny rules match exact spellings and the cloud connector names differ; .githooks/pre-push runs only on the owner's PC (Windows path) and does not block a push to main.
 

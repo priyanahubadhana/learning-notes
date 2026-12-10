@@ -1,6 +1,6 @@
 # Handoff: conflicts audit of the skills merge (updated 10 Dec 2026, fifth chat, end; check git log on this branch before acting)
 
-**To start the new chat, the owner types:** "Read docs/questions/HANDOFF-conflicts-audit.md on branch claude/handoff-conflicts-audit-mce4o7 and continue."
+**To start the new chat, the owner types:** "Read docs/questions/HANDOFF-conflicts-audit.md on branch claude/focused-franklin-kr3y50 and continue." (The fifth chat worked on that branch; it holds everything from claude/handoff-conflicts-audit-mce4o7 plus the fifth chat.)
 
 ## Goal
 One best rule book and one best skill set, merged from the owner's method (CLAUDE.md, the 26 Nov answers, V3), Matt Pocock's skills, the pstack skills and Spec Kit. Inside a few hard walls Claude uses its judgment; Anthropic's guidance comes first. Decision sheet: `docs/questions/conflicts-2026-12-09/README.md` (section "Owner's answers" holds every answer with its case against).

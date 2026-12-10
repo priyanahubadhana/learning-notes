@@ -1,4 +1,4 @@
-# Handoff: conflicts audit of the skills merge (updated 10 Dec 2026, second chat, 03:35 UTC; check git log on this branch before acting)
+# Handoff: conflicts audit of the skills merge (updated 10 Dec 2026, third chat, 04:20 UTC; check git log on this branch before acting)
 
 **To start the new chat, the owner types:** "Read docs/questions/HANDOFF-conflicts-audit.md on branch claude/handoff-conflicts-audit-mce4o7 and continue." (This branch holds everything from claude/upbeat-galileo-cxtw8n plus the second chat's answers.)
 
@@ -27,7 +27,7 @@ The owner wants one best rule book and one best skill set, merged from their own
 2. Never take away a feature: **A** (keep; later one test per feature).
 3. Never lose notes or data: **A** (keep; later widen the deny rules to other spellings and to the cloud connector names `mcp__Supabase__...`).
 4. Never spend money or use passwords without asking: **A** (keep; later fix the Supabase ask rule for cloud names).
-5. Never mess with main, never force-push: **A**. The owner then said "add it" (the lock on a plain push to main). Before changing GitHub, one confirm was asked and is **still open**: add a "require a pull request" rule to ruleset "Lock main" (id 29131157)? The catch: docs(state) commits go straight to main today and would then need a PR, and the owner's own direct pushes are blocked too. Options: A (my pick) PR-only, 0 approvals, no bypass; B the same with an owner bypass (weaker: on the PC Claude uses the owner's login); C not now. **Do not change the ruleset until the owner answers.** If GitHub refuses the API change, give the owner the clicks.
+5. Never mess with main, never force-push: **A**, and the lock on a plain push to main: **A** (PR required, 0 approvals, no bypass; owner 10 Dec). The API write was refused (403); the owner was given the clicks. **Next chat: check** `gh api repos/priyanahubadhana/learning-notes/rulesets/29131157` shows a `pull_request` rule; if not, remind the owner once.
 6. **Next:** never change an approved picture without asking (no gate; no "approved" folder).
 7. Then: never sneak around a safety check (gated for --no-verify; the Anthropic source is a sample prompt, not read word for word).
 

@@ -110,6 +110,7 @@ Each finding gives: the skill's words and ours (file and line), why it matters, 
 ## Owner's answers
 
 - **R1 (9 Dec):** no book wins by default. Every conflicting point is settled one by one on its merits, and the result is merged into one single rule book with the best of all three (CLAUDE.md, the 26 Nov answers, V3) and the skills. After that, skills point to that one book instead of copying it.
+- **R2 rule 1 (10 Dec):** A. Keep "never throw away or weaken a test" as a never-ever rule; close the shell-delete hole later with one settings line (Bash matcher to guard-tests.mjs), on the owner's yes in the small-yeses round. Case against: the written-reason exception is a door only the reviewer checks.
 
 ## After the research (9 Dec): best answer for each decision
 

@@ -18,9 +18,9 @@ One best rule book and one best skill set, merged from the owner's method (CLAUD
 - D5 (follows D6), D6 C, D7 C plus the owner's three-level Plan line (pstack top for big work, Matt's list middle, our checks below; big/small test in the README), D8 C, D9 C, D10 the pstack version (owner override, logged in docs/DECISIONS.md). D11 B widened (one merged build skill; builder limit starts at three and moves by measurement; see the README). D20 /to-spec half: A2 (read-back at the end of the questions replaces the separate confirm sheet; /triage half: B, Matt's way as it is (owner override, logged in docs/DECISIONS.md)) plus pstack's six root-cause steps. Tickets: tickets only, Matt's /to-tickets with pstack's extras, replacing part cards (see the README).
 - Already answered on 9 Dec (do not ask again): D1, D2, D3, D4, D13, D14, D17, D22, D24 in part.
 
-## Pending: 22 items, about 10 real decisions
+## Pending: 21 items, about 9 real decisions
 1. **D11 follow-up (owner asked, wait for the yes on size):** an in-depth design of the merged build skill, shown to the owner before any edit. pstack's source for it: github.com/michael-denyer/pstack-claude (poteto-mode playbooks/feature.md, multi-phase-plan.md, swarm). D20 and the tickets question are now answered, so it can start on the owner's yes (about 70,000 to 90,000 tokens).
-2. Then the open decisions, one at a time: D12 /prototype, D15 artifacts, D16 design system, D18 30K-token gate, D19 what needs the owner,  D21 /chief-of-staff, D23 thermo agents, Part 3 (the name `verify`; add /explain). That is 9 decisions.
+2. Then the open decisions, one at a time: D12 /prototype, D15 artifacts, D16 design system, D18 30K-token gate, D19 what needs the owner, D21 /chief-of-staff, D23 thermo agents, Part 3 (the name `verify`; add /explain). That is 8 decisions.
 3. Small yeses (2): the hook so builders can't edit Opus's tests (D4); the three extra push-guard blocks (D22).
 4. Raise once, never re-argue (2): D14 lessons wiki vs one home; D17 CI on a public repo vs "once at the end".
 5. Ask the owner to type `/model` and say whether Fable shows "Requires usage credits" (1).

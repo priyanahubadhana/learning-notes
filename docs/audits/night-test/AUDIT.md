@@ -19,7 +19,7 @@ Sources: the 8 helper tables (arm A with our skills, arm B default), merged and 
 4. **R3 "keep callable" list: changed.** R3 = C is already answered in D. Only the way to switch skills off is still open there, in the "small yeses" round. Use the real counts: 93 skills, 44 on, 49 by name.
 5. **GitHub "require a pull request": changed. Drop it.** You did this on 10 Dec at 10:02 IST (D README:117, commit 51a34f1). The local block exists in the copy and goes in with item 1.
 6. **Open UI items: unchanged.** Each one is backed only by the log or a picture, with nothing in the repo. They need your eyes in the app. The fonts are self-hosted and the security policy really blocks the font CDN (checked).
-7. **Not testable in the cloud: unchanged.** The re-run results are pending (section 6).
+7. **Not testable in the cloud: unchanged.** Unit tests and size were re-run here and match (section 6); iPad/WebKit and the full browser set still need your PC or iPad.
 8. **Reuse the workflow in the video editor: unchanged.** But "the skill set works in any repo" is unproven, and Spec Kit was not run end to end (it needs PowerShell).
 
 ## 3. Missing (either arm; duplicates merged)

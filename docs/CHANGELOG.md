@@ -2,6 +2,9 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 10 Dec 2026: conflicts audit, fifth chat (word-by-word fact check)
+What: a prompt for a word-by-word audit, then the full job run on the owner's "A": 9 slices, each run twice (S with our skills, D Claude default), and a merged report. All 18 slices matched their counts. Top claims re-checked by hand (58 of 82 skills and 6 of 9 Spec Kit can start by themselves; implement-spec says "clean up", not a forced delete; /implement calls mp-code-review). Nothing in the decision sheet changed yet. Why: the owner asked that nothing be missed and each fact be checked. Files: docs/questions/conflicts-2026-12-09/audit-prompt.md, audit/REPORT.md, audit/run-S/, audit/run-D/.
+
 ### 10 Dec 2026: conflicts audit, fourth chat (D11 and handoff)
 What: D11 answered (A + C: /implement-spec off, its ordering rule borrowed), with a summary of Matt's skill and pstack's orchestration (poteto-mode, swarm, arena) read from the sources; handoff rewritten with purpose, vision, location, results and pending. Why: the owner asked for the full explanation and a prompt to carry everything into a new chat. Files: docs/questions/conflicts-2026-12-09/README.md, docs/questions/HANDOFF-conflicts-audit.md.
 

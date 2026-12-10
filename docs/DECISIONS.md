@@ -1809,3 +1809,7 @@ Relayed by Fable to the phase manager, who applies them in M1, M2, M5, M8 and M9
 
 - **M-N4 discussed:** the rule changes of M8 were set at the start of stage 1, between the paused phase and the new one, by the owner's decisions of 21 and 22 Nov, not in the middle of a phase (Fable, METHOD-v2 changes log). Logged so the weekly card sees it.
 - **Manager slip:** my clash-3 instruction to M8 moved the "real use at iPad size" check to touch/Pencil tasks only; no decision supports that; the review caught it and it is reverted.
+
+### 10 Dec 2026 (conflicts audit, D10): owner override
+
+- **Old tests after a deepening:** owner chose the pstack version (an inside-wiring test may be removed, with a reason, a line in a removed-tests list, and a check at the retro; tests of what the user sees are never removed); the reason against was: a removed test no longer guards, so a break between removal and the retro goes unwarned, and Anthropic's prompting guidance says removing tests is unacceptable. Loosens R2 rule 1; applied only when the one rule book is written (phase end, owner's OK). Detail: docs/questions/conflicts-2026-12-09/README.md, D10.

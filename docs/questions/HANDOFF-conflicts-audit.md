@@ -34,7 +34,7 @@ The owner wants one best rule book and one best skill set, merged from their own
 Facts corrected in the second chat (README, "Fact check of R2", corrections 1 to 3): the rule 1 shell-delete hole; the deny rules match exact spellings and the cloud connector names differ; .githooks/pre-push runs only on the owner's PC (Windows path) and does not block a push to main.
 
 ## Then, one at a time, in this order
-1. R3: which skills may switch on by themselves: **C** (answered 10 Dec). D6: **C**; D5 follows (B, /speckit-tasks not used). Next: D7.
+1. R3: which skills may switch on by themselves: **C** (answered 10 Dec). D6: **C**; D5 follows (B, /speckit-tasks not used). D7: **C**, plus a rule-book item: the spec's Plan line becomes pstack architect (top) + Matt's implementation decisions (middle) + our checks (below). Next: D8 reviewers.
 2. The rest of the README "Still open" table: D5 to D7 (Spec Kit), D8 reviewers, D9 seams, D10 old tests, D11 /implement-spec, D12 /prototype, D15 artifacts, D16 design system, D18 30K-token gate, D19 what needs the owner, D20 /to-spec and /triage, D21 /chief-of-staff, D23 thermo agents, Part 3 (name `verify`, add /explain).
 3. Small yeses: the hook so builders can't edit Opus's tests (D4); the three extra push-guard blocks (D22).
 4. Raise once, never re-argue (the owner's answer stands): D14, where research prefers one decision home but the owner chose a lessons wiki; D17, where CI could run the full set free on a public repo but the owner chose "once at the end".

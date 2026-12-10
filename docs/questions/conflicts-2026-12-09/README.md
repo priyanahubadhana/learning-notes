@@ -150,3 +150,9 @@ Research: [research-a-skills-agents.md](research-a-skills-agents.md) (R2, R3, D8
 | D23 thermo agents | Add effort medium (the docs confirm it works), read-only tools, and the right base branch. |
 | Part 3 verify | Name it `verify` (Anthropic's docs: a project skill named verify replaces the built-in one, as plan 1M-05 wants). |
 | Part 3 /explain | Add pstack's teach as /explain, by name only. |
+
+## Fact check of R2 (10 Dec)
+
+- Anthropic quotes: three found word for word on https://code.claude.com/docs/en/best-practices ("If something has to happen every time, make it a hook, a deny rule, or a managed setting"; "Most of the time, you want Claude to decide"; "keep the enforced set small"). The fourth (no bypassing safety checks such as --no-verify) is from a sample prompt on Anthropic's prompting page and could not be read word for word; treat it as likely, not proven.
+- Guards that exist today: tests (guard-tests.mjs); force-push and --no-verify (deny rules, push-guard-noverify.mjs, .githooks/pre-push); secrets (secret-scan.mjs, Read(.env) deny); some data loss (deny rm -rf, git reset --hard, git clean); Supabase (ask rule).
+- Not guarded today: a plain push to main from Claude (GitHub "Lock main" stops force-push and deletion only; recorded on branch claude/pocock-handoff-questions-s578bn); dropping a feature (reviewer only); changing an approved picture (no guard, no "approved" folder); money outside Supabase (words only).

@@ -27,7 +27,8 @@ One best rule book and one best skill set, merged from the owner's method (CLAUD
 - Owner's way this chat: talks by voice; wants examples from the app itself (not the café); asks "what do Matt and pstack say" (pstack originals are at plugins/pstack/skills/ in github.com/michael-denyer/pstack-claude); asks for a final honest audit and a small questionnaire with picks.
 - Point 2a answered (12 Dec, by voice): A, the reviewer checks every ticket; /thermos once at release (README "Point 2a").
 - Point 2b answered (12 Dec, by voice): B, outside auditors only before release and on risky tickets (README "Point 2b").
-- **Next: point 2c (how the flow calls Matt's owner-only skills).**
+- Point 2c answered (12 Dec, by voice): A, the locks stay; Claude recommends the next locked skill, the owner types it; three modes Planning, Building, Checking (README "Point 2c"). Point 2 done.
+- **Next: point 3 (who writes the tests), one at a time.**
 
 ## The piece-by-piece check (sixth chat, 10 Dec): read this before asking anything
 The owner asked "do an audit and check everything", then "check piece by piece". Seven fresh checkers each took one slice (618 claims, one verdict each: 460 OK, 47 wrong, 7 stale, 4 line moved, 1 not found, 99 not checkable). **Read `docs/questions/conflicts-2026-12-09/audit-3/MERGED.md` first** (sections 5 and 7); the slice files sit beside it. The manager's own first pass is `audit-2-2026-12-10.md` (8 of its claims were wrong and are corrected in place).

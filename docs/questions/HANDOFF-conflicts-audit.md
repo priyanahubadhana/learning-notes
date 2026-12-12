@@ -1,4 +1,4 @@
-# Handoff: conflicts audit of the skills merge (updated 12 Dec 2026, end of the seventh chat, point 4a added in the eighth; check git log on this branch before acting)
+# Handoff: conflicts audit of the skills merge (updated 12 Dec 2026, end of the seventh chat, points 4a and 4b added in the eighth; check git log on this branch before acting)
 
 **To start the new chat, the owner types:** "Read docs/questions/HANDOFF-conflicts-audit.md on branch claude/handoff-conflicts-audit-yg7ocb and continue." (The sixth chat worked on that branch; it holds everything from claude/focused-franklin-kr3y50 plus the sixth chat.)
 
@@ -31,7 +31,8 @@ One best rule book and one best skill set, merged from the owner's method (CLAUD
 - Point 3 answered (12 Dec, by voice): owner's B, the builder writes tests, the reviewer checks them by pstack's rules and names missing ones, the builder adds them; the lead reproduces bugs on the real app first (README "Point 3"; replaces D4 C).
 - Points 2 and 3 were answered by voice; each has its own README entry with the case against ("Point 2a", "Point 2b", "Point 2c", "Point 3").
 - Point 4a answered (12 Dec, eighth chat, by voice): A plus pstack's proof boxes: Matt's /to-spec (our fork) saves a file in docs/features on our template (Matt's sections + Builds on, Design and quality, security + a proof box per step); no GitHub issue; Spec Kit's "not decided" markers dropped by the owner (README "Point 4a"). Check _TEMPLATE.md line by line before writing the skill.
-- **Next: point 4b (where the spec is saved), then 4c (what the read-back carries; `scripts/analyze.mjs` line 89 finds a new-template spec by the confirm sheet's heading), then points 5 to 10.**
+- Point 4b answered (13 Dec, eighth chat, by voice): owner's idea: a "Change in progress" box on the feature's own page (new feature: new page), proof lines inside, folded in at the end with a dated history line; Matt's glossary and ADRs written during grilling; analyze.mjs to also find the box heading (README "Point 4b"). This rewords 4a.
+- **Next: point 4c (what the read-back carries; `scripts/analyze.mjs` line 89 finds a new-template spec by the confirm sheet's heading), then points 5 to 10.**
 - Owner's way this chat (add to the above): in voice, the owner asks for each of Matt, pstack and Anthropic "in depth"; read the pstack original before answering (it was strong on testing: poteto-mode playbooks, tdd, principle-test-behavior-not-implementation, principle-prove-it-works). Clone works: `git clone --depth 1 https://github.com/michael-denyer/pstack-claude`. Anthropic pages read this chat: code.claude.com/docs/en/best-practices and /skills.
 
 ## The piece-by-piece check (sixth chat, 10 Dec): read this before asking anything

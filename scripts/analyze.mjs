@@ -9,7 +9,8 @@
 //     may only go down against docs/metrics/ratchet.json (global check)
 //   6 status badge: computed from 1 to 5, written to docs/qa/analyze-report.md
 //   7 part card labels (owner, 12 Dec 2026): every card in docs/features/parts/
-//     starts with three label lines (Does, Code, Used by); Does is 5 to 25 words;
+//     starts with three label lines (Does, Code, Used by), none empty (no word
+//     limit: write only what a ticket needs to decide whether to open the card);
 //     the code file exists or is marked "(planned)" on a Draft or Confirmed card;
 //     each Used by page exists; the label agrees with the card's own table; no
 //     two cards name the same code file (one piece, one card). Global check.
@@ -235,7 +236,6 @@ export function checkRatchet(root) {
 }
 
 const LABEL = ['Does', 'Code', 'Used by']
-const words = (t) => t.split(/\s+/).filter(Boolean).length
 const ticked = (t) => [...t.matchAll(/`([^`]+)`/g)].map((m) => m[1])
 const pageNames = (t) =>
   t
@@ -266,11 +266,6 @@ export function checkLabels(root = ROOT) {
       if (!label[k]) fail(`label line "${k}" is missing`)
     const head = parsePage(md, 'part').header
     const status = (head['Status'] ?? '').trim().split(/[\s(]/)[0]
-    if (label['Does']) {
-      const n = words(label['Does'])
-      if (n < 5 || n > 25)
-        fail(`"Does" has ${n} words; the limit is 5 to 25`)
-    }
     if (label['Code']) {
       const paths = ticked(label['Code'])
       const planned = /\(planned\)/.test(label['Code'])
@@ -369,7 +364,7 @@ Written by \`npm run analyze\` (scripts/analyze.mjs). Never edited by hand.
 - **Page says** is the status cell of the page. **Computed** is what the checks allow: Draft if any check fails; Confirmed if the page says Confirmed and every check passes. Built, Verified and Live are set by later parts, so they show "not computed". The page's own status cell is never changed.
 - **Failed checks** use these numbers: 1 a rule id is in no scenario; 2 a scenario id is in no test file that names the spec; 3 a task row has no task id; 4 "Builds on" is missing or empty.
 - Check 5 is global: private placement functions outside the part files may only go down against docs/metrics/ratchet.json. Lower the stored number with \`npm run analyze -- --update-ratchet\` after removing a copy.
-- Check 7 is global: every part card in docs/features/parts/ starts with three label lines, **Does** (5 to 25 words), **Code** (the file; "(planned)" while the card is Draft or Confirmed and the file does not exist yet) and **Used by** (pages in docs/features/). The label must agree with the card's table, and no two cards may name the same code file. A ticket reads the labels and opens a full card only when its label matters (owner, 12 Dec 2026).
+- Check 7 is global: every part card in docs/features/parts/ starts with three label lines, **Does** (no word limit; write only what a ticket needs to decide whether to open the card, nothing more), **Code** (the file; "(planned)" while the card is Draft or Confirmed and the file does not exist yet) and **Used by** (pages in docs/features/). The label must agree with the card's table, and no two cards may name the same code file. A ticket reads the labels and opens a full card only when its label matters (owner, 12 Dec 2026).
 - To fix a row: open the page, do what the failing line says, run \`npm run analyze\` again.
 `
 

@@ -275,13 +275,11 @@ describe('analyze check 7: part card labels', () => {
     )
   })
 
-  it('"Does" over 25 words or under 5 words fails', () => {
-    const long = Array(26).fill('word').join(' ')
-    expect(labelFails({ 'demo.md': card({ does: long }) })[0]).toMatch(
-      /"Does" has 26 words; the limit is 5 to 25/,
-    )
-    expect(labelFails({ 'demo.md': card({ does: 'Too short.' }) })[0]).toMatch(
-      /"Does" has 2 words/,
+  it('"Does" has no word limit (owner, 12 Dec): a long line passes, an empty one fails', () => {
+    const long = Array(40).fill('word').join(' ')
+    expect(labelFails({ 'demo.md': card({ does: long }) })).toEqual([])
+    expect(labelFails({ 'demo.md': card({ does: '' }) })[0]).toMatch(
+      /label line "Does" is missing/,
     )
   })
 

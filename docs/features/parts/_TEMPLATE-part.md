@@ -1,10 +1,10 @@
 # Part card: <Part name>
 
-> **Does:** One sentence, 5 to 25 words: what this part does for every feature that uses it.
+> **Does:** What this part does for every feature that uses it. No word limit; write only what a ticket needs to decide whether to open this card, nothing more.
 > **Code:** `src/design/parts/<File>.tsx` (planned) — drop "(planned)" once the file exists
 > **Used by:** `<spec>.md`, `<spec>.md`
 
-<!-- The label (owner, 12 Dec 2026): a ticket reads only these three lines and opens the whole card only when the label says it matters. analyze check 7 keeps it short, complete and true to the table below; a ticket that changes this part updates the label too. -->
+<!-- The label (owner, 12 Dec 2026): a ticket reads only these three lines and opens the whole card only when the label says it matters. analyze check 7 keeps it complete and true to the table below; no word limit, but add nothing a ticket does not need; a ticket that changes this part updates the label too. -->
 
 | Status | Stage           | Code                                         | Used by                  | Replaces                                               | Last change       |
 | ------ | --------------- | -------------------------------------------- | ------------------------ | ------------------------------------------------------ | ----------------- |

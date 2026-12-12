@@ -3,7 +3,7 @@
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
 ### 12 Dec 2026: part card labels (analyze check 7)
-- **What:** each of the 11 part cards (and the template) now starts with a three-line label: Does (5 to 25 words), Code (the file, "(planned)" until it exists), Used by. `scripts/analyze.mjs` check 7 fails a card whose label is missing a line, too long or too short, names a code file or page that does not exist, disagrees with the card's own table, or names a code file another card already owns (one piece, one card). Tests written first (9 new, red, then green; 25 of 25 in analyze.test.mjs).
+- **What:** each of the 11 part cards (and the template) now starts with a three-line label: Does (no word limit, owner 12 Dec: nothing a ticket does not need), Code (the file, "(planned)" until it exists), Used by. `scripts/analyze.mjs` check 7 fails a card whose label is missing a line or has an empty one, names a code file or page that does not exist, disagrees with the card's own table, or names a code file another card already owns (one piece, one card). Tests written first (9 new, red, then green; 25 of 25 in analyze.test.mjs).
 - **Why:** the owner's answer to point 1 of the conflicts audit (12 Dec): tickets read only the labels and open a full card only when it matters. The reviewer's look at a changed label waits for the one rule book.
 - **Files:** scripts/analyze.mjs, scripts/analyze.test.mjs, docs/features/parts/*.md, docs/CHANGELOG.md.
 

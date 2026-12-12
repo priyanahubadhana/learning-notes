@@ -1,4 +1,4 @@
-# Handoff: conflicts audit of the skills merge (updated 10 Dec 2026, sixth chat; check git log on this branch before acting)
+# Handoff: conflicts audit of the skills merge (updated 12 Dec 2026, seventh chat; check git log on this branch before acting)
 
 **To start the new chat, the owner types:** "Read docs/questions/HANDOFF-conflicts-audit.md on branch claude/handoff-conflicts-audit-yg7ocb and continue." (The sixth chat worked on that branch; it holds everything from claude/focused-franklin-kr3y50 plus the sixth chat.)
 
@@ -19,6 +19,13 @@ One best rule book and one best skill set, merged from the owner's method (CLAUD
 - Rule 5 lock: GitHub ruleset "Lock main" (id 29131157) now has deletion, non_fast_forward and pull_request (0 approvals, no bypass), set by the owner's clicks and checked. The session proxy refuses ruleset writes (403). Changes now reach main only by a pull request: `gh api repos/priyanahubadhana/learning-notes/pulls -f title=… -f head=<branch> -f base=main`.
 - D5 (follows D6), D6 C, D7 C plus the owner's three-level Plan line (pstack top for big work, Matt's list middle, our checks below; big/small test in the README), D8 C, D9 C, D10 the pstack version (owner override, logged in docs/DECISIONS.md). D11 B widened (one merged build skill; builder limit starts at three and moves by measurement; see the README). D20 /to-spec half: A2 (read-back at the end of the questions replaces the separate confirm sheet; /triage half: B, Matt's way as it is (owner override, logged in docs/DECISIONS.md)) plus pstack's six root-cause steps. Tickets: tickets only, Matt's /to-tickets with pstack's extras, replacing part cards (see the README).
 - Already answered on 9 Dec (do not ask again): D1, D2, D3, D4, D13, D14, D17, D22, D24 in part.
+
+## Seventh chat (12 Dec): what happened, read first
+- Point 1 answered: part cards stay, each with a three-line label (Does, Code, Used by); no word limit (owner override, logged in docs/DECISIONS.md on branch claude/part-card-labels); four leftovers answered (README "Point 1 leftovers").
+- Built on the owner's yes, on branch **claude/part-card-labels** (from main 1436411, not merged): labels on the 11 cards and the template, `scripts/analyze.mjs` check 7, 9 tests first (25 of 25 pass). Main untouched.
+- Both branches wait for one round of pull requests after the ten points (owner). Main's analyze already failed before this work (2 v2 pages, ratchet 7/2); left alone.
+- Owner's way this chat: talks by voice; wants examples from the app itself (not the café); asks "what do Matt and pstack say" (pstack originals are at plugins/pstack/skills/ in github.com/michael-denyer/pstack-claude); asks for a final honest audit and a small questionnaire with picks.
+- **Next: point 2 (reviews), one at a time.**
 
 ## The piece-by-piece check (sixth chat, 10 Dec): read this before asking anything
 The owner asked "do an audit and check everything", then "check piece by piece". Seven fresh checkers each took one slice (618 claims, one verdict each: 460 OK, 47 wrong, 7 stale, 4 line moved, 1 not found, 99 not checkable). **Read `docs/questions/conflicts-2026-12-09/audit-3/MERGED.md` first** (sections 5 and 7); the slice files sit beside it. The manager's own first pass is `audit-2-2026-12-10.md` (8 of its claims were wrong and are corrected in place).

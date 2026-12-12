@@ -8,6 +8,11 @@
 //   5 shared-part reuse: private placement functions outside the part files
 //     may only go down against docs/metrics/ratchet.json (global check)
 //   6 status badge: computed from 1 to 5, written to docs/qa/analyze-report.md
+//   7 part card labels (owner, 12 Dec 2026): every card in docs/features/parts/
+//     starts with three label lines (Does, Code, Used by); Does is 5 to 25 words;
+//     the code file exists or is marked "(planned)" on a Draft or Confirmed card;
+//     each Used by page exists; the label agrees with the card's own table; no
+//     two cards name the same code file (one piece, one card). Global check.
 // A spec's own status cell is never edited. Old-template pages are skipped.
 //
 //   npm run analyze                  print findings, write the report, exit 1 on a failure
@@ -229,7 +234,79 @@ export function checkRatchet(root) {
   return { now, stored, out }
 }
 
-/** Runs everything. Returns {rows, skipped, ratchet}. */
+const LABEL = ['Does', 'Code', 'Used by']
+const words = (t) => t.split(/\s+/).filter(Boolean).length
+const ticked = (t) => [...t.matchAll(/`([^`]+)`/g)].map((m) => m[1])
+const pageNames = (t) =>
+  t
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .split(',')
+    .map((x) => x.trim().replace(/`/g, '').split('/').pop())
+    .filter(Boolean)
+const same = (a, b) => [...a].sort().join(',') === [...b].sort().join(',')
+
+/** Check 7. Labels at the top of each part card. Returns {out}. */
+export function checkLabels(root = ROOT) {
+  const out = []
+  const owner = new Map()
+  const cards = walk(join(root, 'docs/features/parts'), (f) =>
+    f.endsWith('.md'),
+  ).sort()
+  for (const f of cards) {
+    const name = rel(root, f)
+    if (name.split('/').pop().startsWith('_')) continue
+    const md = readFileSync(f, 'utf8')
+    const fail = (m) => out.push(`${name}: ${m}`)
+    const label = {}
+    for (const line of md.split('\n')) {
+      const m = line.match(/^>\s*\*\*(Does|Code|Used by):\*\*\s*(.*)$/)
+      if (m && !(m[1] in label)) label[m[1]] = m[2].trim()
+    }
+    for (const k of LABEL)
+      if (!label[k]) fail(`label line "${k}" is missing`)
+    const head = parsePage(md, 'part').header
+    const status = (head['Status'] ?? '').trim().split(/[\s(]/)[0]
+    if (label['Does']) {
+      const n = words(label['Does'])
+      if (n < 5 || n > 25)
+        fail(`"Does" has ${n} words; the limit is 5 to 25`)
+    }
+    if (label['Code']) {
+      const paths = ticked(label['Code'])
+      const planned = /\(planned\)/.test(label['Code'])
+      if (paths.length === 0) fail('"Code" names no file in `backticks`')
+      for (const p of paths) {
+        const there = existsSync(join(root, p))
+        if (!there && !planned)
+          fail(`${p} does not exist; mark it "(planned)" or fix the path`)
+        if (!there && planned && !['Draft', 'Confirmed'].includes(status))
+          fail(`${p} is still "(planned)" but the card says ${status}`)
+        if (owner.has(p))
+          fail(`${p} already has a card (${owner.get(p)}); one piece, one card`)
+        else owner.set(p, name)
+      }
+      const tablePaths = ticked(head['Code'] ?? '')
+      if (head['Code'] !== undefined && !same(paths, tablePaths))
+        fail(
+          `"Code" says ${paths.join(', ')} but the table says ${tablePaths.join(', ')}`,
+        )
+    }
+    if (label['Used by']) {
+      const names = pageNames(label['Used by'])
+      for (const n of names)
+        if (!existsSync(join(root, 'docs/features', n)))
+          fail(`"Used by" names ${n}, which is not in docs/features/`)
+      const tableNames = pageNames(head['Used by'] ?? '')
+      if (head['Used by'] !== undefined && !same(names, tableNames))
+        fail(
+          `"Used by" says ${names.join(', ')} but the table says ${tableNames.join(', ')}`,
+        )
+    }
+  }
+  return { out }
+}
+
+/** Runs everything. Returns {rows, skipped, ratchet, labels}. */
 export function analyze(root = ROOT) {
   const tests = testTexts(root)
   const rows = []
@@ -268,7 +345,7 @@ export function analyze(root = ROOT) {
     else computed = word === 'Confirmed' ? 'Confirmed' : 'Draft'
     rows.push({ name, kind, header: word || '?', computed, failed })
   }
-  return { rows, skipped, ratchet: checkRatchet(root) }
+  return { rows, skipped, ratchet: checkRatchet(root), labels: checkLabels(root) }
 }
 
 function table(headers, rows) {
@@ -292,11 +369,12 @@ Written by \`npm run analyze\` (scripts/analyze.mjs). Never edited by hand.
 - **Page says** is the status cell of the page. **Computed** is what the checks allow: Draft if any check fails; Confirmed if the page says Confirmed and every check passes. Built, Verified and Live are set by later parts, so they show "not computed". The page's own status cell is never changed.
 - **Failed checks** use these numbers: 1 a rule id is in no scenario; 2 a scenario id is in no test file that names the spec; 3 a task row has no task id; 4 "Builds on" is missing or empty.
 - Check 5 is global: private placement functions outside the part files may only go down against docs/metrics/ratchet.json. Lower the stored number with \`npm run analyze -- --update-ratchet\` after removing a copy.
+- Check 7 is global: every part card in docs/features/parts/ starts with three label lines, **Does** (5 to 25 words), **Code** (the file; "(planned)" while the card is Draft or Confirmed and the file does not exist yet) and **Used by** (pages in docs/features/). The label must agree with the card's table, and no two cards may name the same code file. A ticket reads the labels and opens a full card only when its label matters (owner, 12 Dec 2026).
 - To fix a row: open the page, do what the failing line says, run \`npm run analyze\` again.
 `
 
 export function report(result) {
-  const { rows, skipped, ratchet } = result
+  const { rows, skipped, ratchet, labels = { out: [] } } = result
   const pass = rows.filter((r) => r.failed.length === 0).length
   const body = rows.map((r) => [
     r.name,
@@ -312,6 +390,10 @@ export function report(result) {
 ${pass} of ${rows.length} pages pass; ${rows.length - pass} fail. Private placement copies: ${ratchet.now.total} (stored limit ${ratchet.stored ?? 'none'}).
 
 ${table(['Page', 'Page says', 'Computed', 'Failed checks'], body)}
+
+## Part card labels (check 7)
+
+${labels.out.length ? labels.out.map((m) => `- ${m}`).join('\n') : 'all labels pass'}
 
 ## Old template, skipped
 
@@ -349,6 +431,10 @@ function main() {
   for (const m of result.ratchet.out) {
     failures++
     console.log(`FAIL repo: check 5: ${m}`)
+  }
+  for (const m of result.labels.out) {
+    failures++
+    console.log(`FAIL label: check 7: ${m}`)
   }
   for (const s of result.skipped)
     console.log(`skip ${s}: old template, skipped`)

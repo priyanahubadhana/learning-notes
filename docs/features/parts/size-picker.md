@@ -1,5 +1,9 @@
 # Part card: Size selection bar
 
+> **Does:** Opens from the Size button and sets the text size of the selection with a slider.
+> **Code:** `src/design/parts/SizePicker.tsx` (planned)
+> **Used by:** action-bar.md
+
 | Status | Stage | Code                                             | Used by                           | Replaces                                        | Last change     |
 | ------ | ----- | ------------------------------------------------ | --------------------------------- | ----------------------------------------------- | --------------- |
 | Draft  | `1`   | `src/design/parts/SizePicker.tsx` (the one file) | [action-bar.md](../action-bar.md) | none named yet (see "Private copies to retire") | 23 Nov 2026, M9 |

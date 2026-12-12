@@ -1,5 +1,9 @@
 # Part card: More menu
 
+> **Does:** The one ⋯ control, always last: its ▾ mark, the tools that did not fit, and Customise bar… as the last row.
+> **Code:** `src/design/parts/MoreMenu.tsx` (planned)
+> **Used by:** action-bar.md
+
 | Status | Stage | Code                                           | Used by                           | Replaces                                        | Last change     |
 | ------ | ----- | ---------------------------------------------- | --------------------------------- | ----------------------------------------------- | --------------- |
 | Draft  | `1`   | `src/design/parts/MoreMenu.tsx` (the one file) | [action-bar.md](../action-bar.md) | none named yet (see "Private copies to retire") | 23 Nov 2026, M9 |

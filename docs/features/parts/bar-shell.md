@@ -1,5 +1,9 @@
 # Part card: Bar shell
 
+> **Does:** Draws the one Action bar: the grip, the pin, the state's buttons in order, and ⋯▾ last.
+> **Code:** `src/design/parts/BarShell.tsx` (planned)
+> **Used by:** action-bar.md
+
 | Status | Stage | Code                                           | Used by                           | Replaces                                        | Last change     |
 | ------ | ----- | ---------------------------------------------- | --------------------------------- | ----------------------------------------------- | --------------- |
 | Draft  | `1`   | `src/design/parts/BarShell.tsx` (the one file) | [action-bar.md](../action-bar.md) | none named yet (see "Private copies to retire") | 23 Nov 2026, M9 |

@@ -8,7 +8,7 @@ import {
 } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
-import { analyze, parsePage, report } from './analyze.mjs'
+import { analyze, checkLabels, parsePage, report } from './analyze.mjs'
 
 const dirs = []
 afterEach(() => {
@@ -217,5 +217,127 @@ describe('analyze unit-test search', () => {
       "it('demo S1 DM-S2', () => {})",
     )
     expect(analyze(root).rows[0].failed).toEqual([])
+  })
+})
+
+/** A part card with a label; each field can be changed or left out (null). */
+function card({
+  does = 'Shows the one menu of tools that did not fit on the bar.',
+  code = '`src/design/parts/Demo.tsx` (planned)',
+  usedBy = 'demo.md',
+  status = 'Draft',
+  tableCode = '`src/design/parts/Demo.tsx` (the one file)',
+  tableUsedBy = '[demo.md](../demo.md)',
+} = {}) {
+  const label = [
+    does === null ? null : `> **Does:** ${does}`,
+    code === null ? null : `> **Code:** ${code}`,
+    usedBy === null ? null : `> **Used by:** ${usedBy}`,
+  ]
+    .filter((l) => l !== null)
+    .join('\n')
+  return `# Part card: Demo
+
+${label}
+
+| Status | Stage | Code | Used by |
+| ------ | ----- | ---- | ------- |
+| ${status} | \`1\` | ${tableCode} | ${tableUsedBy} |
+
+## Job
+
+x
+`
+}
+
+function partsRepo(cards) {
+  const root = repo()
+  for (const [name, text] of Object.entries(cards)) {
+    mkdirSync(join(root, 'docs/features/parts'), { recursive: true })
+    writeFileSync(join(root, 'docs/features/parts', name), text)
+  }
+  return root
+}
+
+const labelFails = (cards) => checkLabels(partsRepo(cards)).out
+
+describe('analyze check 7: part card labels', () => {
+  it('a full, short, true label passes', () => {
+    expect(labelFails({ 'demo.md': card() })).toEqual([])
+  })
+
+  it('a missing label line fails, naming the line', () => {
+    expect(labelFails({ 'demo.md': card({ usedBy: null }) })).toEqual([
+      'docs/features/parts/demo.md: label line "Used by" is missing',
+    ])
+    expect(labelFails({ 'demo.md': card({ does: null }) })[0]).toMatch(
+      /"Does" is missing/,
+    )
+  })
+
+  it('"Does" over 25 words or under 5 words fails', () => {
+    const long = Array(26).fill('word').join(' ')
+    expect(labelFails({ 'demo.md': card({ does: long }) })[0]).toMatch(
+      /"Does" has 26 words; the limit is 5 to 25/,
+    )
+    expect(labelFails({ 'demo.md': card({ does: 'Too short.' }) })[0]).toMatch(
+      /"Does" has 2 words/,
+    )
+  })
+
+  it('a code file that does not exist must say (planned), and only on a Draft or Confirmed card', () => {
+    expect(
+      labelFails({ 'demo.md': card({ code: '`src/design/parts/Demo.tsx`' }) })[0],
+    ).toMatch(/src\/design\/parts\/Demo\.tsx does not exist; mark it "\(planned\)"/)
+    expect(
+      labelFails({ 'demo.md': card({ status: 'Built' }) })[0],
+    ).toMatch(/is still "\(planned\)" but the card says Built/)
+  })
+
+  it('a code file that exists passes without (planned)', () => {
+    const root = partsRepo({
+      'demo.md': card({ code: '`src/design/parts/Demo.tsx`', status: 'Built' }),
+    })
+    mkdirSync(join(root, 'src/design/parts'), { recursive: true })
+    writeFileSync(join(root, 'src/design/parts/Demo.tsx'), 'export {}')
+    expect(checkLabels(root).out).toEqual([])
+  })
+
+  it('a "Used by" page that does not exist fails', () => {
+    expect(
+      labelFails({
+        'demo.md': card({
+          usedBy: 'demo.md, gone.md',
+          tableUsedBy: '[demo.md](../demo.md), [gone.md](../gone.md)',
+        }),
+      }),
+    ).toEqual([
+      'docs/features/parts/demo.md: "Used by" names gone.md, which is not in docs/features/',
+    ])
+  })
+
+  it('a label that disagrees with the card\'s own table fails', () => {
+    expect(
+      labelFails({
+        'demo.md': card({ tableCode: '`src/design/parts/Other.tsx`' }),
+      })[0],
+    ).toMatch(/"Code" says src\/design\/parts\/Demo\.tsx but the table says src\/design\/parts\/Other\.tsx/)
+    expect(
+      labelFails({ 'demo.md': card({ tableUsedBy: '[x.md](../x.md)' }) })[0],
+    ).toMatch(/"Used by" says demo\.md but the table says x\.md/)
+  })
+
+  it('a second card for the same piece of code fails', () => {
+    expect(
+      labelFails({ 'demo.md': card(), 'demo-copy.md': card() }),
+    ).toEqual([
+      'docs/features/parts/demo.md: src/design/parts/Demo.tsx already has a card (docs/features/parts/demo-copy.md); one piece, one card',
+    ])
+  })
+
+  it('the template is not checked', () => {
+    expect(labelFails({ '_TEMPLATE-part.md': '# Part card: <Part name>\n' })).toEqual(
+      [],
+    )
   })
 })

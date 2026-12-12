@@ -1,5 +1,9 @@
 # Part card: Drag and dock
 
+> **Does:** Moves the bar by its grip along its line or onto an edge where it docks, then hands the new place to Bar place.
+> **Code:** `src/design/parts/DragAndDock.tsx` (planned)
+> **Used by:** action-bar.md
+
 | Status | Stage | Code                                              | Used by                           | Replaces                                        | Last change     |
 | ------ | ----- | ------------------------------------------------- | --------------------------------- | ----------------------------------------------- | --------------- |
 | Draft  | `1`   | `src/design/parts/DragAndDock.tsx` (the one file) | [action-bar.md](../action-bar.md) | none named yet (see "Private copies to retire") | 23 Nov 2026, M9 |

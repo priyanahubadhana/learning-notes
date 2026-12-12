@@ -1,5 +1,9 @@
 # Part card: Font selection bar
 
+> **Does:** Opens from the Font button: three quick fonts and More fonts…, each shown in its own look; applies the pick.
+> **Code:** `src/design/parts/FontPicker.tsx` (planned)
+> **Used by:** action-bar.md
+
 | Status | Stage | Code                                             | Used by                           | Replaces                                        | Last change     |
 | ------ | ----- | ------------------------------------------------ | --------------------------------- | ----------------------------------------------- | --------------- |
 | Draft  | `1`   | `src/design/parts/FontPicker.tsx` (the one file) | [action-bar.md](../action-bar.md) | none named yet (see "Private copies to retire") | 23 Nov 2026, M9 |

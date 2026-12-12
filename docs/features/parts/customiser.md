@@ -1,5 +1,9 @@
 # Part card: Customiser
 
+> **Does:** The Customise bar sheet: which tools sit on the bar per selection state, their order, what goes under ⋯, and Reset.
+> **Code:** `src/design/parts/Customiser.tsx` (planned)
+> **Used by:** action-bar.md, toolbar-v8.md
+
 | Status | Stage | Code                                             | Used by                                                              | Replaces                                        | Last change     |
 | ------ | ----- | ------------------------------------------------ | -------------------------------------------------------------------- | ----------------------------------------------- | --------------- |
 | Draft  | `1`   | `src/design/parts/Customiser.tsx` (the one file) | [action-bar.md](../action-bar.md), [toolbar-v8.md](../toolbar-v8.md) | none named yet (see "Private copies to retire") | 23 Nov 2026, M9 |

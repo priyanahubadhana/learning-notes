@@ -1,5 +1,9 @@
 # Part card: Hover names
 
+> **Does:** Shows a button's name when the pointer rests on it; an extra that never carries or hides an action.
+> **Code:** `src/design/parts/HoverName.tsx` (planned)
+> **Used by:** action-bar.md
+
 | Status | Stage | Code                                            | Used by                           | Replaces                                        | Last change     |
 | ------ | ----- | ----------------------------------------------- | --------------------------------- | ----------------------------------------------- | --------------- |
 | Draft  | `1`   | `src/design/parts/HoverName.tsx` (the one file) | [action-bar.md](../action-bar.md) | none named yet (see "Private copies to retire") | 23 Nov 2026, M9 |

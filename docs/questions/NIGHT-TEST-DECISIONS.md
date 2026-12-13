@@ -57,8 +57,13 @@ Rule for this file: an item already answered in D is not asked again. It is save
 - **Case against:** The side bar looks different in Day (plain) and Night (Obsidian-style), so switching may feel like two apps. The owner has not yet used the file tree in the app (an open UI item). Every dark screen needs the contrast tests and screenshots again.
 - _In simple words:_ Two dark rooms become one. It is painted in your Mac charcoal and keeps the Obsidian shelves.
 
+### Item 8 · Reuse the workflow in the video editor
+
+- **Answer (owner, 13 Dec, typed): C, a labelled trial copy, by the owner's order of work.** The order: (1) finish the night-test learnings one by one; (2) the video editor; (3) the Skill Lab; (4) branch clean-up; (5) last, the one rule book, which then applies to every project. So the video editor gets the skill set before the rule book exists, as a trial, and is replaced by the rule book at the end. The copy carries the decisions answered so far (for example `verify-app`, never a `verify` skill at the root), not the night-test copy as it is (HOW-TO-USE.md section 5 is out of date on that point).
+- **Case against:** Two projects run on a not-yet-final skill set, so every later rule-book change must be made in both (or the video editor drifts). Problems found in the video editor must be written down so they reach the rule book.
+- _In simple words:_ The second kitchen gets today's best draft of the recipe book, marked "draft". When the real book is printed, both kitchens get it.
+
 ## Still open (not in D)
 
 - Item 6 · Open UI items: need the owner's eyes in the app (side panel at iPad width, toast over the status bar, "Plugins 0", "Saved" chip at 1200 px, slow graph, 2 of 9 Excalidraw fonts).
 - Item 7 · Not testable in the cloud: iPad/WebKit and the full browser set, on the owner's PC or iPad.
-- Item 8 · Reuse the workflow in the video editor. The audit says "works in any repo" is unproven and Spec Kit was not run end to end.

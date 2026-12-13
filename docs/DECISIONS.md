@@ -5,6 +5,9 @@ Decisions from 21 Nov 2026 on, and every "Decisions to review" item and every de
 ## Decisions to review
 
 - **12 Dec 2026 · Owner (kind: `how`): part card labels have no word limit.** Owner chose no word limit on the "Does" line, with the guidance to add nothing a ticket does not need (analyze check 7 now only checks that each of the three label lines is there and not empty). The reason against was: with no limit the check cannot catch a label that grows too long, so keeping labels short rests on the writer and the reviewer.
+
+- **10 Dec 2026 · Owner (conflicts audit, D20 /triage half): owner chose B (Matt's /triage as it is: sort, brief, fix; no scenario change before the code); the reason against was** that METHOD-v2 line 34 and M-N3 require the scenario to change first, so the scenario the owner tests by can go stale. Matt's builders still write a test for the fix (/tdd, /diagnosing-bugs Phase 5). Not applied yet: a rule change for a phase end. Details: docs/questions/conflicts-2026-12-09/README.md.
+
 - **28 Nov 2026, afternoon · Owner (kind: `how`): the live app no longer waits for a fully clean full run.** Asked with the numbers: after the owner’s iPad checks passed, five more full runs had 4, 5, 1, 1, 3 passes on retry, each a different test; the hunts found real app bugs every time (TB-28 boxes jump on open, pop-ups closed by typed Space or End). The rule now: #94 (build/next → main) is merged once every real app bug known is fixed, starting with the three in hand from run 46122961075 (parts-gallery-menus:323, paperInk:124, toolbarV8Tools:385); the hunt for new rare reds goes on after. This replaces “the live app still needs a clean run” in the line below. **The case against (said to the owner):** a rare unknown failure may still be in the app.
 - **27 Nov 2026 · Fable (G1, TB-37 ring): a Pencil tap is measured on the merged (coalesced) points, each averaged with the two before it; a move the browser did not merge is taken as it is.** Why: the merged points come at the Pencil's own rate (about 240 a second) and carry its tremble, which the 2 px noise floor and the 16 px / 300 ms tap rule were tuned for at the move-event rate; three points is about one move's time again. Lone points stay raw, because the C4 e2e scratch-out sends one point per stroke and averaging those would flatten it into a tap. Numbers: the owner's real taps at most 8.7 px, the synthetic trembling tap 4.9 px (kept as it is: the rule passes it, so there is no reason to weaken it), the quick ring 75 px, scratch-outs over 9 px and 5 px glyphs 29 and 17.4 px. Rejected: "stays within 4 px of its start" (real taps reach 5.5 px, a 5 px scratch-out stays within 5.4 px). The case against: a scratch-out over a 5 px glyph is now only just over the line (17.4 px against 16), so a smaller or shorter one could be taken for a tap and its delete refused. Manager, 27 Nov: the tiny merged scratch-out refusal is accepted as the safer error; issue #91.
 - **28 Nov 2026 · Owner (kind: `how`): the preview no longer waits for a fully clean full run (option B; replaces the 27 Nov option A).** Asked with the numbers: seven full runs with 2, 6, 1, 4, 2, 3, 3 rare reds, not shrinking, mostly ipad-webkit on slow hosted machines; the hunt found real app bugs (C22 restart button, TB-14 box not tappable after a drop, B11 lost stroke after Text, besides the four of 27 Nov). The rule now: slice/g1-test-causes goes into build/next (the preview) after a full run in which every red is a known rare red with its own helper and no real app fault is open; the hunt goes on in parallel. **The case against (said to the owner):** the preview may show a rare glitch. The live app still needs a clean run and the owner's yes.
@@ -1810,3 +1813,35 @@ Relayed by Fable to the phase manager, who applies them in M1, M2, M5, M8 and M9
 
 - **M-N4 discussed:** the rule changes of M8 were set at the start of stage 1, between the paused phase and the new one, by the owner's decisions of 21 and 22 Nov, not in the middle of a phase (Fable, METHOD-v2 changes log). Logged so the weekly card sees it.
 - **Manager slip:** my clash-3 instruction to M8 moved the "real use at iPad size" check to touch/Pencil tasks only; no decision supports that; the review caught it and it is reverted.
+
+### 10 Dec 2026 (conflicts audit, D10): owner override
+
+- **Old tests after a deepening:** owner chose the pstack version (an inside-wiring test may be removed, with a reason, a line in a removed-tests list, and a check at the retro; tests of what the user sees are never removed); the reason against was: a removed test no longer guards, so a break between removal and the retro goes unwarned, and Anthropic's prompting guidance says removing tests is unacceptable. Loosens R2 rule 1; applied only when the one rule book is written (phase end, owner's OK). Detail: docs/questions/conflicts-2026-12-09/README.md, D10.
+
+### 10 Dec 2026 (conflicts audit, D12): owner override
+
+- **Quick try-outs (/prototype):** owner chose Matt's way as it is (Claude may start logic or look try-outs; a look try-out runs in the real app on a throwaway branch kept out of main; the owner picks); the reason against was: try-outs the owner did not ask for cost tokens, and a picked look may skip the picture check unless the normal steps run. Applied only when the one rule book is written (phase end, owner's OK). Detail: docs/questions/conflicts-2026-12-09/README.md, D12.
+
+### 10 Dec 2026 (conflicts audit, D16): scope line
+
+- **Which look applies:** owner chose C: one line now in rules/architecture.md and docs/design/quality-standard.md (new screens follow V3's Sketchbook design, an existing screen keeps the old look until its move, never both on one screen); the full rewrite at the phase end. A clarification of which approved rule applies where, not a new rule. The case against: two looks stay live for a while.
+
+### 10 Dec 2026 (conflicts audit, D18): owner setting change (applied at the phase end)
+
+- **Weekly quota:** owner: "No need of 80 percent, I'll see it". The owner watches the week's usage; Claude neither checks nor warns at 80%. The reason against: a week can run out mid-phase if it is missed. Changes the CLAUDE.md owner setting "Weekly quota: 80% is a reference, not a cap" when the one rule book is written.
+
+### 10 Dec 2026 (conflicts audit, D21): owner override
+
+- **Lessons from look-backs (/chief-of-staff, /retro):** owner chose the pstack version (every change, check or rule, shown to the owner first and made at once on the yes; owner: "better for developing trust"); the reason against was: more small questions during the week, and a rule edited mid-phase breaks "rules change only at a phase end". Applied only when the one rule book is written (phase end, owner's OK). Detail: docs/questions/conflicts-2026-12-09/README.md, D21.
+
+### 10 Dec 2026 (conflicts audit, R2 rule 5): main is locked to pull requests
+
+- **How work reaches main:** owner chose A ("your pick") and made the change by hand: the GitHub ruleset "Lock main" (id 29131157) now has deletion, non_fast_forward and pull_request (0 approvals, no bypass). Checked through the API on 10 Dec, twice. The reason against: docs(state) commits and the owner's own pushes now need a pull request too; docs/STATE.md "Bookkeeping files are written on main" no longer works as a plain push. Logged late, by the audit of 10 Dec (sixth chat). Detail: docs/questions/conflicts-2026-12-09/README.md, R2 rule 5.
+
+### 10 Dec 2026 (conflicts audit, order): owner override
+
+- **Order of the remaining work:** owner chose C (the open decisions first, then the build-skill design) over Claude's pick A (design first); the reason against was: some answers may need redoing once the design exists. Logged late, by the audit of 10 Dec (sixth chat).
+
+### 10 Dec 2026 (conflicts audit, D19): owner's own version
+
+- **What always needs the owner:** owner chose their own list of five (money or usage credits; logins, secrets, Supabase; switching a part ON in the live app; anything that could lose data; dropping a feature or changing an approved picture) over Claude's pick C, which also kept real-device tests; the reason against was: an unplanned product question, or a fault only the iPad shows, is decided without the owner until the next look. Applied only when the one rule book is written (phase end, owner's OK). Logged late, by the audit of 10 Dec (sixth chat). Detail: docs/questions/conflicts-2026-12-09/README.md, D19.

@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Conflicts audit: last two questions</title>
+    <meta
+      name="claude:search"
+      content="A two-question worksheet for the Learning Notes conflicts audit. Each question shows the goal in plain retelling, the exact question, a first-grader story with an app example, one large picture of the choice, four options (Matt, pstack, Anthropic, Claude's pick) and a voice answer box. A Copy button gathers the answers."
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap"
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: light-dark(#f7f3ea, #14161c);
+        --card: light-dark(#fffdf8, #1d2028);
+        --ink: light-dark(#1f1d1a, #ece8df);
+        --soft: light-dark(#5d584f, #b5b0a6);
+        --line: light-dark(#d9d2c3, #353944);
+        --acc: light-dark(#2f6fe4, #7fa8ff);
+        --accs: light-dark(#e3ecfc, #22304d);
+        --ok: light-dark(#2f7d4f, #7fd1a0);
+        --bad: light-dark(#b8322a, #ff8a80);
+        --good: light-dark(#2f7d4f, #7fd1a0);
+      }
+      :root[data-theme='light'] {
+        color-scheme: light;
+      }
+      :root[data-theme='dark'] {
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+        min-width: 0;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          17px/1.6 'Atkinson Hyperlegible',
+          system-ui,
+          sans-serif;
+        overflow-x: clip;
+      }
+      main {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 28px 16px 90px;
+      }
+      h1 {
+        font-size: clamp(30px, 5vw, 44px);
+        line-height: 1.08;
+        margin: 0 0 10px;
+      }
+      h2 {
+        font-size: clamp(24px, 4vw, 30px);
+        line-height: 1.2;
+        margin: 4px 0 14px;
+      }
+      h3 {
+        font-size: 16px;
+        margin: 22px 0 8px;
+        color: var(--acc);
+        font-weight: 700;
+      }
+      p {
+        margin: 0 0 10px;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <style>
+        .lead {
+          color: var(--soft);
+          max-width: 64ch;
+        }
+        .steps {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 8px;
+          margin: 16px 0 26px;
+        }
+        .steps span {
+          background: var(--card);
+          border: 1px solid var(--line);
+          border-radius: 999px;
+          padding: 6px 12px;
+          font-size: 15px;
+        }
+      </style>
+      <h1>Last two questions of the conflicts audit</h1>
+      <p class="lead">
+        All ten points are answered. These two close the audit. My pick is
+        already ticked on each. Change it if you like, talk in the box (Wispr
+        Flow works there), then press Copy answers and paste into the chat.
+      </p>
+      <div class="steps">
+        <span>1 · what you want</span><span>2 · the exact question</span
+        ><span>3 · the simple story</span><span>4 · the picture</span
+        ><span>5 · pick</span><span>6 · talk</span>
+      </div>
+
+      <style>
+        .q {
+          background: var(--card);
+          border: 1px solid var(--line);
+          border-radius: 18px;
+          padding: 22px;
+          margin: 0 0 26px;
+        }
+        .num {
+          display: inline-block;
+          background: var(--acc);
+          color: #fff;
+          border-radius: 999px;
+          padding: 2px 12px;
+          font-size: 14px;
+          font-weight: 700;
+        }
+        .own {
+          border-left: 4px solid var(--acc);
+          padding: 4px 0 4px 14px;
+        }
+        .ste {
+          font-size: 15px;
+          background: var(--bg);
+          border: 1px solid var(--line);
+          border-radius: 12px;
+          padding: 12px 14px;
+        }
+        .kid {
+          background: var(--accs);
+          border-radius: 14px;
+          padding: 14px 16px;
+          font-size: 18px;
+        }
+        .pic {
+          border: 1px solid var(--line);
+          border-radius: 14px;
+          padding: 12px;
+          background: var(--bg);
+          overflow-x: auto;
+        }
+        .pic svg {
+          width: 100%;
+          min-width: 640px;
+          height: auto;
+          display: block;
+        }
+        .opts {
+          display: grid;
+          gap: 12px;
+        }
+        .opt {
+          display: block;
+          border: 2px solid var(--line);
+          border-radius: 14px;
+          padding: 14px 16px;
+          cursor: pointer;
+          background: var(--card);
+        }
+        .opt:has(input:checked) {
+          border-color: var(--acc);
+          background: var(--accs);
+        }
+        .opt input {
+          margin-right: 8px;
+          width: 20px;
+          height: 20px;
+          vertical-align: -4px;
+          accent-color: var(--acc);
+        }
+        .who {
+          display: inline-block;
+          font-size: 13px;
+          font-weight: 700;
+          border: 1px solid var(--line);
+          border-radius: 999px;
+          padding: 1px 9px;
+          margin-left: 6px;
+          color: var(--soft);
+        }
+        .pick {
+          background: var(--ok);
+          color: #fff;
+          border-color: var(--ok);
+        }
+        .opt b {
+          font-size: 18px;
+        }
+        .row {
+          display: grid;
+          grid-template-columns: 7em 1fr;
+          gap: 4px 10px;
+          margin-top: 8px;
+          font-size: 15px;
+        }
+        .row dt {
+          color: var(--soft);
+          font-weight: 700;
+        }
+        .row dd {
+          margin: 0;
+        }
+        textarea {
+          width: 100%;
+          min-height: 120px;
+          font:
+            16px/1.5 'Atkinson Hyperlegible',
+            sans-serif;
+          color: var(--ink);
+          background: var(--bg);
+          border: 1.5px solid var(--line);
+          border-radius: 12px;
+          padding: 12px;
+        }
+        textarea:focus,
+        .opt:focus-within,
+        button:focus {
+          outline: 3px solid var(--acc);
+          outline-offset: 2px;
+        }
+        @media (max-width: 560px) {
+          .row {
+            grid-template-columns: 1fr;
+          }
+        }
+      </style>
+
+      <section class="q" id="q1">
+        <span class="num">Question 1 of 2</span>
+        <h2>
+          The old wrong sentences in the audit files: what do we do with them?
+        </h2>
+
+        <h3>1 · What you want, in my own words</h3>
+        <p class="own">
+          You want the one rule book to be written only from your real answers,
+          so that no old, wrong sentence sneaks in and you never have to check
+          it again. And you want this to cost as few tokens as possible.
+        </p>
+
+        <h3>2 · The exact question (STE)</h3>
+        <p class="ste">
+          Decide what to do with about 75 wrong or outdated sentences in the
+          audit files (the decision sheet README.md, the handoff, audit-2,
+          research-a, research-b, merge-check, 5 detail files) before the one
+          rule book is written from the README section "Owner's answers". The
+          three most harmful: README line 189 says main is not guarded (main is
+          locked since 10 Dec); README line 132 still shows the 30,000-token
+          gate that D18 removed; README line 68 says V3 replaced Lucide. Rule
+          files and CLAUDE.md are not part of this question: they change with
+          the rule book.
+        </p>
+
+        <h3>3 · The simple story</h3>
+        <p class="kid">
+          You keep a page about tags in your notebook. On Monday you wrote "tags
+          are blue". On Friday you changed your mind: "tags are grey". But "tags
+          are blue" is still on the page too. Next week a helper copies your
+          page into a clean, new book. Which line does the helper copy? Maybe
+          the wrong one! So we must choose: rub out the old line, stick a note
+          on it saying "changed, see Friday", or leave it.<br /><br /><b
+            >A real one from our files:</b
+          >
+          the sheet still says "main is not locked". Main has been locked since
+          10 December.
+        </p>
+
+        <h3>4 · The picture</h3>
+        <div class="pic">
+          <svg
+            viewBox="0 0 900 470"
+            role="img"
+            aria-label="The decision sheet holds your new answers and about 75 old wrong lines. A helper copies the sheet into the rule book. Four choices show what happens to the wrong lines."
+          >
+            <defs>
+              <marker
+                id="ar"
+                viewBox="0 0 10 10"
+                refX="9"
+                refY="5"
+                markerWidth="8"
+                markerHeight="8"
+                orient="auto"
+              >
+                <path d="M0 0L10 5L0 10z" fill="currentColor" />
+              </marker>
+            </defs>
+            <g
+              font-family="Atkinson Hyperlegible,sans-serif"
+              fill="currentColor"
+            >
+              <text x="20" y="30" font-size="20" font-weight="700">Today</text>
+              <rect
+                x="20"
+                y="44"
+                width="300"
+                height="170"
+                rx="14"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              />
+              <text x="38" y="74" font-size="18" font-weight="700">
+                Decision sheet
+              </text>
+              <text x="38" y="106" font-size="17" fill="#2f7d4f">
+                ✓ your 10 new answers
+              </text>
+              <text x="38" y="136" font-size="17" fill="#b8322a">
+                ✗ about 75 old, wrong lines
+              </text>
+              <text x="38" y="162" font-size="15" fill="#b8322a">
+                e.g. "main is not locked"
+              </text>
+              <text x="38" y="194" font-size="15">
+                ✓ the case against each answer
+              </text>
+              <path
+                d="M330 129h170"
+                stroke="currentColor"
+                stroke-width="3"
+                marker-end="url(#ar)"
+              />
+              <text x="345" y="115" font-size="16">a helper copies it</text>
+              <rect
+                x="510"
+                y="60"
+                width="360"
+                height="140"
+                rx="14"
+                fill="none"
+                stroke="#2f6fe4"
+                stroke-width="3"
+              />
+              <text x="530" y="94" font-size="20" font-weight="700">
+                The one rule book
+              </text>
+              <text x="530" y="124" font-size="17">
+                Every Claude follows it
+              </text>
+              <text x="530" y="152" font-size="17" fill="#b8322a">
+                A wrong line here = a wrong rule
+              </text>
+              <text x="530" y="180" font-size="15">for every build after</text>
+              <text x="20" y="258" font-size="20" font-weight="700">
+                What each choice does with the 75 wrong lines
+              </text>
+              <g font-size="16">
+                <rect
+                  x="20"
+                  y="272"
+                  width="200"
+                  height="180"
+                  rx="12"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <text x="34" y="298" font-weight="700">A · Matt</text>
+                <text x="34" y="324">Leave them.</text>
+                <text x="34" y="348">Copy only from</text>
+                <text x="34" y="370">"Owner's answers".</text>
+                <text x="34" y="404" fill="#2f7d4f">about 0 tokens now</text>
+                <text x="34" y="430" fill="#b8322a">risk: helper trips</text>
+                <rect
+                  x="236"
+                  y="272"
+                  width="200"
+                  height="180"
+                  rx="12"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <text x="250" y="298" font-weight="700">B · pstack</text>
+                <text x="250" y="324">Rub out or fix</text>
+                <text x="250" y="348">all 75 now.</text>
+                <text x="250" y="404" fill="#b8322a">40,000 to 60,000</text>
+                <text x="250" y="430" fill="#b8322a">tokens</text>
+                <rect
+                  x="452"
+                  y="272"
+                  width="200"
+                  height="180"
+                  rx="12"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <text x="466" y="298" font-weight="700">C · Anthropic</text>
+                <text x="466" y="324">Fix only the lines</text>
+                <text x="466" y="348">that fight a newer</text>
+                <text x="466" y="370">answer.</text>
+                <text x="466" y="404">about 15,000</text>
+                <text x="466" y="430">tokens</text>
+                <rect
+                  x="668"
+                  y="272"
+                  width="212"
+                  height="180"
+                  rx="12"
+                  fill="none"
+                  stroke="#2f6fe4"
+                  stroke-width="3"
+                />
+                <text x="682" y="298" font-weight="700" fill="#2f6fe4">
+                  D · my pick
+                </text>
+                <text x="682" y="324">Fix the 3 worst +</text>
+                <text x="682" y="348">a sticky note on each</text>
+                <text x="682" y="370">replaced old answer.</text>
+                <text x="682" y="404" fill="#2f7d4f">about 5,000 tokens</text>
+                <text x="682" y="430">small lines wait</text>
+              </g>
+            </g>
+          </svg>
+        </div>
+
+        <h3>5 · Your choice (my pick is ticked)</h3>
+        <div class="opts">
+          <label class="opt"
+            ><input type="radio" name="q1" value="A · Matt's way" /><b
+              >A · Matt's way: write fresh, short records</b
+            ><span class="who">Matt</span>
+            <dl class="row">
+              <dt>What it is</dt>
+              <dd>
+                Matt has no rule for fixing old notes. He keeps decisions in
+                short decision records (ADRs) and a glossary, made only when
+                there is something to write. For us: leave the old lines, and
+                write the rule book only from "Owner's answers".
+              </dd>
+              <dt>Example</dt>
+              <dd>
+                "main is not locked" stays in the sheet; the rule book takes
+                "main is locked" from your answer.
+              </dd>
+              <dt>Cost</dt>
+              <dd>about 0 tokens now</dd>
+              <dt>Worry</dt>
+              <dd>the writer might still read an old line by mistake.</dd>
+            </dl></label
+          >
+          <label class="opt"
+            ><input type="radio" name="q1" value="B · pstack's way" /><b
+              >B · pstack's way: subtract before you add</b
+            ><span class="who">pstack</span>
+            <dl class="row">
+              <dt>What it is</dt>
+              <dd>
+                pstack's rule: remove what is dead first, then build on the
+                simpler base. For us: fix or delete all about 75 wrong lines
+                now, before the rule book.
+              </dd>
+              <dt>Example</dt>
+              <dd>
+                every old line in all 11 files is corrected, so nothing wrong is
+                left anywhere.
+              </dd>
+              <dt>Cost</dt>
+              <dd>40,000 to 60,000 tokens, over your 30,000 line</dd>
+              <dt>Worry</dt>
+              <dd>
+                most of these files are retired once the rule book exists, so
+                much of the work is thrown away.
+              </dd>
+            </dl></label
+          >
+          <label class="opt"
+            ><input type="radio" name="q1" value="C · Anthropic's way" /><b
+              >C · Anthropic's way: no instruction may fight another</b
+            ><span class="who">Anthropic</span>
+            <dl class="row">
+              <dt>What it is</dt>
+              <dd>
+                Anthropic's best-practices page: instructions should not point
+                at files that no longer exist or contradict each other (its
+                /doctor prompt-audit checks this). For us: fix only the lines
+                that contradict a newer answer.
+              </dd>
+              <dt>Example</dt>
+              <dd>
+                "main is not locked" fights your lock, so it is fixed; a wrong
+                line count in a side file is left.
+              </dd>
+              <dt>Cost</dt>
+              <dd>about 15,000 tokens</dd>
+              <dt>Worry</dt>
+              <dd>
+                finding every contradiction takes a careful read of all the
+                files.
+              </dd>
+            </dl></label
+          >
+          <label class="opt"
+            ><input type="radio" name="q1" value="D · my pick" checked /><b
+              >D · My pick: fix the 3 worst, stick a note on the rest</b
+            ><span class="who pick">my pick</span>
+            <dl class="row">
+              <dt>What it is</dt>
+              <dd>
+                Fix the 3 lines that would do the most harm (main lock, the
+                token gate, Lucide). Beside every older answer that your 10
+                points replaced, add a dated note: "changed, see Point N". Uses
+                Anthropic's "no contradictions" where it matters most, at a
+                fraction of the cost.
+              </dd>
+              <dt>Example</dt>
+              <dd>
+                D19's old line gets "changed 13 Dec, see Point 5" next to it, so
+                the writer jumps to your new answer.
+              </dd>
+              <dt>Cost</dt>
+              <dd>about 5,000 tokens</dd>
+              <dt>Worry</dt>
+              <dd>
+                small wrong lines in side files stay until the rule book
+                replaces them.
+              </dd>
+            </dl></label
+          >
+        </div>
+
+        <h3>6 · Say it in your words</h3>
+        <textarea
+          id="t1"
+          placeholder="Talk here with Wispr Flow, or leave empty"
+        ></textarea>
+      </section>
+
+      <section class="q" id="q2">
+        <span class="num">Question 2 of 2</span>
+        <h2>When does our finished work go into main?</h2>
+
+        <h3>1 · What you want, in my own words</h3>
+        <p class="own">
+          You want finished work to reach the real app safely, with you making
+          the last click, and without a big pile of work waiting so long that it
+          gets hard to check.
+        </p>
+
+        <h3>2 · The exact question (STE)</h3>
+        <p class="ste">
+          Decide when to open pull requests into main from two branches:
+          claude/handoff-conflicts-audit-yg7ocb (this audit: the ten answers,
+          the questionnaire pages) and claude/part-card-labels (labels Does /
+          Code / Used by on the 11 part cards and the template,
+          scripts/analyze.mjs check 7, 9 new tests, 25 of 25 pass). Main is
+          locked by the GitHub ruleset "Lock main": changes reach main only
+          through a pull request, and only the owner merges. Main's own analyze
+          check already failed before this work (2 v2 pages, ratchet 7/2), so a
+          pull request may show red for that old reason. Opening a pull request
+          is a two-way door; merging is the owner's click.
+        </p>
+
+        <h3>3 · The simple story</h3>
+        <p class="kid">
+          Your work sits in two side drawers. The big main drawer is locked, and
+          only you have the key. A pull request is a note you stick on the main
+          drawer: "please put these in, here is what they are". You read the
+          note, then you turn the key. Nobody else can.<br /><br /><b
+            >A real one:</b
+          >
+          the labels on the 11 part cards are finished and all 25 tests pass,
+          but they are still in a side drawer, so the app does not have them
+          yet.
+        </p>
+
+        <h3>4 · The picture</h3>
+        <div class="pic">
+          <svg
+            viewBox="0 0 900 480"
+            role="img"
+            aria-label="Two branches send a pull request; automatic checks run; you read and click merge; the work lands in locked main. Four choices show when this happens."
+          >
+            <defs>
+              <marker
+                id="ar2"
+                viewBox="0 0 10 10"
+                refX="9"
+                refY="5"
+                markerWidth="8"
+                markerHeight="8"
+                orient="auto"
+              >
+                <path d="M0 0L10 5L0 10z" fill="currentColor" />
+              </marker>
+            </defs>
+            <g
+              font-family="Atkinson Hyperlegible,sans-serif"
+              fill="currentColor"
+            >
+              <text x="20" y="30" font-size="20" font-weight="700">
+                How work gets into main
+              </text>
+              <rect
+                x="20"
+                y="48"
+                width="190"
+                height="64"
+                rx="12"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              />
+              <text x="34" y="74" font-size="17" font-weight="700">
+                Audit branch
+              </text>
+              <text x="34" y="98" font-size="15">your 10 answers</text>
+              <rect
+                x="20"
+                y="132"
+                width="190"
+                height="64"
+                rx="12"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              />
+              <text x="34" y="158" font-size="17" font-weight="700">
+                Labels branch
+              </text>
+              <text x="34" y="182" font-size="15">11 cards, 25/25 tests</text>
+              <path
+                d="M212 80C250 80 250 118 282 118M212 164C250 164 250 126 282 126"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                marker-end="url(#ar2)"
+              />
+              <rect
+                x="288"
+                y="88"
+                width="160"
+                height="70"
+                rx="12"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-dasharray="6 4"
+              />
+              <text x="302" y="116" font-size="17" font-weight="700">
+                1 Pull request
+              </text>
+              <text x="302" y="140" font-size="15">the note on the drawer</text>
+              <path
+                d="M450 123h36"
+                stroke="currentColor"
+                stroke-width="2.5"
+                marker-end="url(#ar2)"
+              />
+              <rect
+                x="490"
+                y="88"
+                width="150"
+                height="70"
+                rx="12"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              />
+              <text x="504" y="116" font-size="17" font-weight="700">
+                2 Checks run
+              </text>
+              <text x="504" y="140" font-size="15">tests in the cloud</text>
+              <path
+                d="M642 123h36"
+                stroke="currentColor"
+                stroke-width="2.5"
+                marker-end="url(#ar2)"
+              />
+              <rect
+                x="682"
+                y="72"
+                width="198"
+                height="102"
+                rx="12"
+                fill="none"
+                stroke="#2f6fe4"
+                stroke-width="3"
+              />
+              <text x="698" y="100" font-size="17" font-weight="700">
+                3 You click Merge
+              </text>
+              <text x="698" y="126" font-size="17">main 🔒 gets it</text>
+              <text x="698" y="150" font-size="15">only you hold the key</text>
+              <text x="20" y="252" font-size="20" font-weight="700">
+                When each choice does it
+              </text>
+              <g font-size="16">
+                <rect
+                  x="20"
+                  y="266"
+                  width="200"
+                  height="196"
+                  rx="12"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <text x="34" y="292" font-weight="700">A · Matt</text>
+                <text x="34" y="318">Open as drafts now.</text>
+                <text x="34" y="342">Mark ready after</text>
+                <text x="34" y="364">the review.</text>
+                <text x="34" y="398">steps 1, 2 now;</text>
+                <text x="34" y="420">3 later</text>
+                <rect
+                  x="236"
+                  y="266"
+                  width="200"
+                  height="196"
+                  rx="12"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <text x="250" y="292" font-weight="700">B · pstack</text>
+                <text x="250" y="318">Open now, checks</text>
+                <text x="250" y="342">run at once, land</text>
+                <text x="250" y="364">one at a time.</text>
+                <text x="250" y="398">steps 1, 2, 3</text>
+                <text x="250" y="420">this week</text>
+                <rect
+                  x="452"
+                  y="266"
+                  width="200"
+                  height="196"
+                  rx="12"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <text x="466" y="292" font-weight="700">C · Anthropic</text>
+                <text x="466" y="318">Finish the whole run</text>
+                <text x="466" y="342">(the rule book), then</text>
+                <text x="466" y="364">you approve once.</text>
+                <text x="466" y="398">all 3 steps after</text>
+                <text x="466" y="420">the rule book</text>
+                <rect
+                  x="668"
+                  y="266"
+                  width="212"
+                  height="196"
+                  rx="12"
+                  fill="none"
+                  stroke="#2f6fe4"
+                  stroke-width="3"
+                />
+                <text x="682" y="292" font-weight="700" fill="#2f6fe4">
+                  D · my pick
+                </text>
+                <text x="682" y="318">pstack's way, with</text>
+                <text x="682" y="342">Matt's note: picture,</text>
+                <text x="682" y="364">proof, door label.</text>
+                <text x="682" y="398">labels first,</text>
+                <text x="682" y="420">then the audit</text>
+              </g>
+            </g>
+          </svg>
+        </div>
+
+        <h3>5 · Your choice (my pick is ticked)</h3>
+        <div class="opts">
+          <label class="opt"
+            ><input type="radio" name="q2" value="A · Matt's way" /><b
+              >A · Matt's way: drafts now, ready after review</b
+            ><span class="who">Matt</span>
+            <dl class="row">
+              <dt>What it is</dt>
+              <dd>
+                Matt's /implement-spec opens a draft pull request early and
+                marks it ready after the code review. His /pr skill writes the
+                note with a small picture, before-and-after proof, and a one-way
+                or two-way door label.
+              </dd>
+              <dt>Example</dt>
+              <dd>
+                the labels pull request opens as a draft today; you merge it
+                after one more review.
+              </dd>
+              <dt>Cost</dt>
+              <dd>about 3,000 tokens</dd>
+              <dt>Worry</dt>
+              <dd>one more step (draft, then ready) before you can merge.</dd>
+            </dl></label
+          >
+          <label class="opt"
+            ><input type="radio" name="q2" value="B · pstack's way" /><b
+              >B · pstack's way: open now, land one at a time</b
+            ><span class="who">pstack</span>
+            <dl class="row">
+              <dt>What it is</dt>
+              <dd>
+                pstack opens the pull request early so the checks run alongside,
+                lands one pull request at a time, and nothing merges until the
+                checks are green on that exact version and the person clicks
+                Merge.
+              </dd>
+              <dt>Example</dt>
+              <dd>both open today; you merge labels, then the audit.</dd>
+              <dt>Cost</dt>
+              <dd>about 3,000 tokens</dd>
+              <dt>Worry</dt>
+              <dd>
+                main's old red check shows on both, which can look like our work
+                broke it.
+              </dd>
+            </dl></label
+          >
+          <label class="opt"
+            ><input type="radio" name="q2" value="C · Anthropic's way" /><b
+              >C · Anthropic's way: finish the run, approve at the end</b
+            ><span class="who">Anthropic</span>
+            <dl class="row">
+              <dt>What it is</dt>
+              <dd>
+                Anthropic's best-practices page: the parts that stay with you
+                are starting the work, deciding what "done" means, and approving
+                the merge at the end. For us: wait until the rule book is
+                written, then one pull request you approve once.
+              </dd>
+              <dt>Example</dt>
+              <dd>
+                the labels wait in the side drawer until the rule book is done.
+              </dd>
+              <dt>Cost</dt>
+              <dd>about 3,000 tokens, later</dd>
+              <dt>Worry</dt>
+              <dd>
+                finished work waits longer, and one big pull request is harder
+                to check.
+              </dd>
+            </dl></label
+          >
+          <label class="opt"
+            ><input type="radio" name="q2" value="D · my pick" checked /><b
+              >D · My pick: pstack's way with Matt's note</b
+            ><span class="who pick">my pick</span>
+            <dl class="row">
+              <dt>What it is</dt>
+              <dd>
+                Open both pull requests now, ready. Write each note Matt's /pr
+                way: a picture, the proof (25 of 25 tests), the door label
+                (two-way: easy to undo). Say plainly that main's check was red
+                before this work. Add one line to STATE.md: "main is locked,
+                changes come by pull request". You merge one at a time: labels
+                first, then the audit.
+              </dd>
+              <dt>Example</dt>
+              <dd>
+                today you get two notes to read; each tells you what changed and
+                why it is safe.
+              </dd>
+              <dt>Cost</dt>
+              <dd>about 4,000 tokens</dd>
+              <dt>Worry</dt>
+              <dd>you have two notes to read this week.</dd>
+            </dl></label
+          >
+        </div>
+
+        <h3>6 · Say it in your words</h3>
+        <textarea
+          id="t2"
+          placeholder="Talk here with Wispr Flow, or leave empty"
+        ></textarea>
+      </section>
+
+      <style>
+        .bar {
+          position: sticky;
+          bottom: 0;
+          background: var(--bg);
+          padding: 12px 0;
+          display: flex;
+          gap: 12px;
+          align-items: center;
+          flex-wrap: wrap;
+          border-top: 1px solid var(--line);
+        }
+        button {
+          font:
+            700 17px 'Atkinson Hyperlegible',
+            sans-serif;
+          min-height: 44px;
+          padding: 0 22px;
+          border-radius: 999px;
+          border: 0;
+          background: var(--acc);
+          color: #fff;
+          cursor: pointer;
+        }
+        #msg {
+          color: var(--soft);
+          font-size: 15px;
+        }
+        pre {
+          white-space: pre-wrap;
+          background: var(--card);
+          border: 1px solid var(--line);
+          border-radius: 12px;
+          padding: 12px;
+          font-size: 14px;
+        }
+      </style>
+      <div class="bar">
+        <button id="copy" type="button">Copy answers</button
+        ><span id="msg"
+          >Then paste into the chat. A doubt? Ask in the chat anytime.</span
+        >
+      </div>
+      <pre id="out" hidden></pre>
+    </main>
+    <script>
+      {
+        const ids = ['q1', 'q2'],
+          tx = ['t1', 't2'],
+          K = 'audit-last2-v2'
+        const load = () => {
+          try {
+            return JSON.parse(localStorage.getItem(K) || '{}')
+          } catch (e) {
+            return {}
+          }
+        }
+        const save = () => {
+          const s = {}
+          ids.forEach((q, i) => {
+            const r = document.querySelector(`input[name=${q}]:checked`)
+            s[q] = r ? r.value : ''
+            s[tx[i]] = document.getElementById(tx[i]).value
+          })
+          try {
+            localStorage.setItem(K, JSON.stringify(s))
+          } catch (e) {}
+        }
+        const s = load()
+        ids.forEach((q, i) => {
+          if (s[q]) {
+            for (const r of document.querySelectorAll(`input[name=${q}]`))
+              if (r.value === s[q]) r.checked = true
+          }
+          if (s[tx[i]]) document.getElementById(tx[i]).value = s[tx[i]]
+        })
+        document.addEventListener('input', save)
+        document.addEventListener('change', save)
+        const text = () =>
+          ids
+            .map((q, i) => {
+              const r = document.querySelector(`input[name=${q}]:checked`)
+              const n = document.getElementById(tx[i]).value.trim()
+              return `Question ${i + 1}: ${r ? r.value : '(no pick)'}${n ? '\nMy words: ' + n : ''}`
+            })
+            .join('\n\n')
+        document.getElementById('copy').addEventListener('click', async () => {
+          const t = text(),
+            o = document.getElementById('out'),
+            m = document.getElementById('msg')
+          o.textContent = t
+          o.hidden = false
+          try {
+            await navigator.clipboard.writeText(t)
+            m.textContent = 'Copied. Paste it into the chat.'
+          } catch (e) {
+            m.textContent =
+              'Copy blocked here: select the text below and copy it.'
+          }
+        })
+      }
+    </script>
+  </body>
+</html>

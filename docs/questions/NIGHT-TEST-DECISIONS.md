@@ -38,7 +38,7 @@ Rule for this file: an item already answered in D is not asked again. It is save
 
 ## Still open (not in D)
 
-3. Graphite as default theme. Pick: keep Day, offer Graphite. The audit says the old reason is wrong: no test pins Day.
-4. Open UI items: need the owner's eyes in the app (side panel at iPad width, toast over the status bar, "Plugins 0", "Saved" chip at 1200 px, slow graph, 2 of 9 Excalidraw fonts).
-5. Not testable in the cloud: iPad/WebKit and the full browser set, on the owner's PC or iPad.
-6. Reuse the workflow in the video editor. The audit says "works in any repo" is unproven and Spec Kit was not run end to end.
+- Item 3 · Graphite as default theme. Pick: keep Day, offer Graphite. The audit says the old reason is wrong: no test pins Day.
+- Item 6 · Open UI items: need the owner's eyes in the app (side panel at iPad width, toast over the status bar, "Plugins 0", "Saved" chip at 1200 px, slow graph, 2 of 9 Excalidraw fonts).
+- Item 7 · Not testable in the cloud: iPad/WebKit and the full browser set, on the owner's PC or iPad.
+- Item 8 · Reuse the workflow in the video editor. The audit says "works in any repo" is unproven and Spec Kit was not run end to end.

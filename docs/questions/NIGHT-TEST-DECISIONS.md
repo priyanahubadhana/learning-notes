@@ -71,18 +71,9 @@ Not skipped, only waiting. Each item waits for what it names; take it up again w
   - Item 6 · Open UI items: the owner's eyes in the app (side panel at iPad width, toast over the status bar, "Plugins 0", "Saved" chip at 1200 px, slow graph, 2 of 9 Excalidraw fonts).
   - Item 7 · The real iPad check (Point 6 moves the full browser set to GitHub Actions; a real iPad still needs the owner).
   - Item 2 · First-load size: measure first (owner's answer C): time the first screen on the PC and the iPad, then choose.
-- **Needs the one rule book first:** build the new Night (Graphite becomes Night), about 35,000 to 45,000 tokens, own branch.
+- **Needs the one rule book first:** build the new Night (Graphite becomes Night), only after the one rule book is applied, so it is built with the final flow; about 35,000 to 45,000 tokens, own branch; the Mac-style Night line goes into `docs/design/system.md` as part of the rule book.
 - **Needs the D11 design (later, owner, 13 Dec):** the three agent-file gaps (builder.md push step and check:dod, reviewer.md picture line, the empty approved-pictures lock), lessons 3 and 4, and the reviewer's scope-creep question (night-test finding 1).
 - **Answerable now:** none left; the lessons above were settled on 13 Dec.
-
-## Still open (not in D)
-
-- Item 6 · Open UI items: need the owner's eyes in the app (side panel at iPad width, toast over the status bar, "Plugins 0", "Saved" chip at 1200 px, slow graph, 2 of 9 Excalidraw fonts).
-- Item 7 · Not testable in the cloud: iPad/WebKit and the full browser set, on the owner's PC or iPad.
-
-## Waits for the one rule book
-
-- Build the new Night (item 3 follow-up: Graphite becomes Night). Owner, 13 Dec: build only after the one rule book is applied, so it is built with the final flow. About 35,000 to 45,000 tokens, own branch. Add the Mac-style Night line to `docs/design/system.md` as part of the rule book.
 
 ## Night-test lessons for the conflict audit (from `.scratch/RETRO.md`, 13 Dec)
 

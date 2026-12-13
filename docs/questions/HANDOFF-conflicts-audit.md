@@ -1,20 +1,28 @@
-# Handoff: conflicts audit of the skills merge (updated 13 Dec 2026, ninth chat, all ten points done; check git log on this branch before acting)
+# Handoff: conflicts audit of the skills merge (updated 13 Dec 2026, end of the ninth chat; check git log on main before acting)
 
-**To start the new chat, the owner types:** "Read docs/questions/HANDOFF-conflicts-audit.md on branch claude/handoff-conflicts-audit-yg7ocb in github.com/priyanahubadhana/learning-notes and continue. Start with its section \"Seventh chat (12 Dec)\" and the eighth chat lines under it. All ten points are answered and saved; do not ask them again. Next: the two yeses after the ten points (sheet wording fixes, one round of pull requests), asked on a questionnaire page (point 10). Ask the points one at a time, using examples from the app itself, and say what Matt, pstack and Anthropic say (in depth, reading pstack's original) before giving your pick. Save each answer with the case against it. Never push to main. Tokens are scarce: give a rough size and wait for my yes on any job over about 30,000 tokens." (The sixth chat worked on that branch; it holds everything from claude/focused-franklin-kr3y50 plus the sixth chat.)
+**To start the next chat, the owner types:** "Read docs/questions/HANDOFF-conflicts-audit.md on main in github.com/priyanahubadhana/learning-notes and continue with the D11 design. Read its section \"Ninth chat (13 Dec)\" first. Everything in the audit is answered; do not ask it again. Work on a new branch from main, never push to main. Give the size first and wait for my yes on any job over about 30,000 tokens. Ask questions on a questionnaire page in my format (README Point 10)."
 
 ## Goal
 
 One best rule book and one best skill set, merged from the owner's method (CLAUDE.md, the 26 Nov answers, V3), Matt Pocock's skills, the pstack skills and Spec Kit. Inside a few hard walls Claude uses its judgment; Anthropic's guidance comes first. Decision sheet: `docs/questions/conflicts-2026-12-09/README.md` (section "Owner's answers" holds every answer with its case against).
 
-## How the owner wants to be asked
+## How the owner wants to be asked (updated 13 Dec)
 
-- One question at a time. Status, Time left, Needs you first.
-- A plain everyday picture (the café works well), then my pick marked "(my pick)", why, and the one worry. Options A / B / C.
-- The owner usually asks "what do Matt, pstack and Anthropic say?" Check before answering: Matt's and pstack's skills are on branch `claude/handoff-split-s05-s12-fquvve` (`git fetch --depth=1 origin <branch>`, then `git show FETCH_HEAD:.claude/skills/<name>/SKILL.md`). Matt's own map of his flow is the `ask-matt` skill there. Quote Anthropic only from a page read in that chat.
-- pstack skill files carry our own "local lines"; never present them as pstack's view (D10 lesson).
-- The owner often talks by voice and steps away; keep messages short.
-- Fifth chat lessons: the owner often asks "explain like to a first grader" (use a homework or wall-painting picture) and then "don't lose depth": give the simple picture first, then the full detail on request; never drop facts to simplify. When they ask "what's best, guide me", give one clear pick with the next steps. Compare Anthropic / pstack / Matt / my pick in one table when asked. Read the original pstack file on github.com/michael-denyer/pstack-claude (raw.githubusercontent.com works; api.github.com gives 403) before saying what pstack does: our copy's local lines differ (D23: the original does pick an effort per job).
-- New account (owner, 10 Dec): the owner may open the next chat from a different Claude account. That account needs GitHub connected to the same GitHub user (priyanahubadhana) to reach this repo; if the repo is not reachable, ask the owner to connect GitHub there first.
+- **Questions go on a questionnaire page** (README Point 10 and its format note), not one at a time in chat; one at a time was tried on 13 Dec and was far too slow. Discuss the plan first, then one page. Each question, in order: the goal retold in Claude's own words; the exact STE question; a first-grader story with an example from the app itself (not a café or kitchen); one big, clear, labelled picture that explains itself; the options as our current way, Matt's way, pstack's way, Anthropic's way and Claude's pick (pick ticked by default; say when a source has no rule); an answer box for voice typing (Wispr Flow). Chat alongside only for doubts. Save a copy of each page in the repo and copy the answers into the README the same day.
+- Facts come from the sources read in that chat: Matt's and pstack's skills on branch `claude/handoff-split-s05-s12-fquvve`, pstack's original at github.com/michael-denyer/pstack-claude, Anthropic only from a page read in that chat. Our "local lines" are never presented as the author's view.
+- Show real pictures (the owner's own designs in the Design Rulebook doc HZhWJg57UkqbGy3bcsh3mo and the Obsidian vault; app screenshots), each item labelled; the owner judges from pictures, not words.
+- The owner often talks by voice: short, slow, simple; read no tables aloud.
+- Once the owner says yes, do it; never ask them to repeat it as a sentence. Merges into main only on the owner's explicit yes, after all checks pass (`npx prettier --check` on every changed file before opening a pull request).
+- Never change, replace or shadow a Claude Code built-in command or bundled skill; add our own skill on top (owner, 13 Dec).
+- New account (owner, 10 Dec): the next chat may be on another Claude account; it needs GitHub connected to the same GitHub user (priyanahubadhana).
+
+## Ninth chat (13 Dec): what happened, read first
+
+- **All ten points answered** (README "Point 1" to "Point 10"), plus the last two questions (Q1: every wrong wording fixed, pstack's way; Q2: pull requests opened) and **Part 3 complete** (our own `/explain` skill, merged as #103; the checker is `verify-app`, run after Claude Code's untouched /verify, automatically on every ticket).
+- **Merged into main on the owner's yes, all checks green:** #101 part-card labels (798527b4), #102 the audit (7c05e7c3), #103 /explain (cd2eb215), and this handoff's latest round (see git log).
+- **Still on branches, not in main:** the skills branch `claude/handoff-split-s05-s12-fquvve` (with today's verify-app commits d808f767); before its own pull request, format its files (many failed `prettier --check` before this work).
+- **Waits for the one rule book** (rule change: phase end, owner's OK): every "later, on the owner's yes" item in the README, listed under Pending item 7.
+- **Next: the D11 design** of the one merged build skill (about 70,000 to 90,000 tokens; ask the yes on size first). It must include: the read-back and ticket flow (Points 1, 4), the builder writes tests and the reviewer adds missing ones (Point 3), no extra owner stops (Point 5), local ticket checks plus the full set in GitHub Actions on every push and the Stop hook (Point 6), Fable only on the owner's choice (Point 7), thermos at release (Point 8), and /verify then /verify-app run automatically on every ticket with the proof in every report (Part 3 follow-up). Check there whether Claude can start the bundled /verify by itself.
 
 ## Answered (all in the README)
 

@@ -28,9 +28,16 @@ Rule for this file: an item already answered in D is not asked again. It is save
 - **Case against:** Every small fix to main now needs a pull request. Claude cannot change the ruleset (the session proxy refuses it, 403), so any change to the lock needs the owner's clicks.
 - _In simple words:_ Main already has a lock. Nobody can change it without a pull request.
 
+## Answered on 13 Dec
+
+### Item 2 · First-load size limit nearly full (318,488 of 320,000 B)
+
+- **Answer (owner, 13 Dec, typed): C, measure first.** Before lightening start-up or raising the limit, run one real test: time the first screen (the notes page) on the owner's PC and iPad, and record which files load at start. Then pick A (lighten start-up: load graph, Excalidraw and similar only when opened) or B (raise the limit).
+- **Case against:** It adds a step before the next feature. The test needs the owner's PC or iPad (the cloud cannot time an iPad), and until it is done any new feature in the copy fails the size check.
+- _In simple words:_ The app's bag is almost full. We weigh what is inside before we buy a bigger bag or take books out.
+
 ## Still open (not in D)
 
-2. First-load size limit nearly full (318,488 of 320,000 B): lighten start-up or raise the limit. The audit says measure first; the numbers so far are guesses.
 3. Graphite as default theme. Pick: keep Day, offer Graphite. The audit says the old reason is wrong: no test pins Day.
 4. Open UI items: need the owner's eyes in the app (side panel at iPad width, toast over the status bar, "Plugins 0", "Saved" chip at 1200 px, slow graph, 2 of 9 Excalidraw fonts).
 5. Not testable in the cloud: iPad/WebKit and the full browser set, on the owner's PC or iPad.

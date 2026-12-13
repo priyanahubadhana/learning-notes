@@ -2,6 +2,12 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 13 Dec 2026: our own /explain skill
+
+- **What:** `.claude/skills/explain/` (SKILL.md plus Matt's three /teach format files): explain one thing now, teach a topic over several sessions, or re-pitch a message that did not land, in the owner's style (STE line, first-grader layer with a project example, big labelled pictures, Archify for shaped ideas).
+- **Why:** the owner's answer to Part 3 of the conflicts audit (13 Dec), combining pstack's /teach and Matt's /teach with what the audit learned about explaining.
+- **Files:** .claude/skills/explain/*, docs/questions/conflicts-2026-12-09/README.md, docs/CHANGELOG.md.
+
 ### 12 Dec 2026: part card labels (analyze check 7)
 
 - **What:** each of the 11 part cards (and the template) now starts with a three-line label: Does (no word limit, owner 12 Dec: nothing a ticket does not need), Code (the file, "(planned)" until it exists), Used by. `scripts/analyze.mjs` check 7 fails a card whose label is missing a line or has an empty one, names a code file or page that does not exist, disagrees with the card's own table, or names a code file another card already owns (one piece, one card). Tests written first (9 new, red, then green; 25 of 25 in analyze.test.mjs).

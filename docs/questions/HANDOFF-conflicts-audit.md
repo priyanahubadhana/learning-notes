@@ -1,6 +1,6 @@
-# Handoff: conflicts audit of the skills merge (updated 13 Dec 2026, end of the ninth chat; check git log on main before acting)
+# Handoff: conflicts audit of the skills merge (updated 13 Dec 2026, end of the tenth chat; check git log on main before acting)
 
-**To start the next chat, the owner types:** "Read docs/questions/HANDOFF-conflicts-audit.md on main in github.com/priyanahubadhana/learning-notes and continue with the D11 design. Read its section \"Ninth chat (13 Dec)\" first. Everything in the audit is answered; do not ask it again. Work on a new branch from main, never push to main. Give the size first and wait for my yes on any job over about 30,000 tokens. Ask questions on a questionnaire page in my format (README Point 10)."
+**To start the next chat, the owner types:** "Read docs/questions/HANDOFF-conflicts-audit.md on main in github.com/priyanahubadhana/learning-notes. Read its section \"Tenth chat (13 Dec)\" first. The D11 design is paused. I am bringing the results of the test runs from my other projects; first compare them all with me, then we write the final rule book and the D11 design. Everything in the audit is answered; do not ask it again. Work on a new branch from main, never push to main. Give the size first and wait for my yes on any job over about 30,000 tokens. Ask questions on a questionnaire page in my format (README Point 10)."
 
 ## Goal
 
@@ -16,13 +16,21 @@ One best rule book and one best skill set, merged from the owner's method (CLAUD
 - Never change, replace or shadow a Claude Code built-in command or bundled skill; add our own skill on top (owner, 13 Dec).
 - New account (owner, 10 Dec): the next chat may be on another Claude account; it needs GitHub connected to the same GitHub user (priyanahubadhana).
 
+## Tenth chat (13 Dec): what happened, read first
+
+- **D11 design paused, not started** (owner, by voice). Size given first: about 70,000 to 90,000 tokens, or Part A (read the sources and talk the plan over, about 30,000) then Part B (questionnaire page, design file, pull request, about 45,000 to 55,000). No yes was given; nothing was built.
+- **Guidelines, not strict rules (owner, by voice):** the workflow gives Claude as much freedom as possible. Most of D11 and the rule book is a map (the usual way to build, what a good result looks like); Claude decides what to do on its own. Only a few hard walls never move (for example: never touch main without the owner's yes; always run the checks). Write D11 and the rule book that way.
+- **New step before the rule book:** in other projects the owner let Claude follow its own recommended workflow with auto-allow, and test runs went on in the background; the results are in. The owner will first compare them in those other chats, then bring the results here.
+- **Next, in this order:** (1) compare all those results with the owner; (2) fold what worked and what went wrong into the plan; (3) write the final rule book and the D11 design (ask the yes on size first). Claude's pick was to audit the results before the rule book, so it need not be torn up later; the owner agreed and will bring them.
+- What D11 is, in one line: the merged build skill (README D11, "B, widened"): Matt's ticket map and next ready ticket, pstack's four questions before a split, our check and review on every ticket, builders start at three and grow by measurement.
+
 ## Ninth chat (13 Dec): what happened, read first
 
 - **All ten points answered** (README "Point 1" to "Point 10"), plus the last two questions (Q1: every wrong wording fixed, pstack's way; Q2: pull requests opened) and **Part 3 complete** (our own `/explain` skill, merged as #103; the checker is `verify-app`, run after Claude Code's untouched /verify, automatically on every ticket).
 - **Merged into main on the owner's yes, all checks green:** #101 part-card labels (798527b4), #102 the audit (7c05e7c3), #103 /explain (cd2eb215), and this handoff's latest round (see git log).
 - **Still on branches, not in main:** the skills branch `claude/handoff-split-s05-s12-fquvve` (with today's verify-app commits d808f767); before its own pull request, format its files (many failed `prettier --check` before this work).
 - **Waits for the one rule book** (rule change: phase end, owner's OK): every "later, on the owner's yes" item in the README, listed under Pending item 7.
-- **Next: the D11 design** of the one merged build skill (about 70,000 to 90,000 tokens; ask the yes on size first). It must include: the read-back and ticket flow (Points 1, 4), the builder writes tests and the reviewer adds missing ones (Point 3), no extra owner stops (Point 5), local ticket checks plus the full set in GitHub Actions on every push and the Stop hook (Point 6), Fable only on the owner's choice (Point 7), thermos at release (Point 8), and /verify then /verify-app run automatically on every ticket with the proof in every report (Part 3 follow-up). Check there whether Claude can start the bundled /verify by itself.
+- **Next (superseded by the tenth chat: compare the other projects' results first): the D11 design** of the one merged build skill (about 70,000 to 90,000 tokens; ask the yes on size first). It must include: the read-back and ticket flow (Points 1, 4), the builder writes tests and the reviewer adds missing ones (Point 3), no extra owner stops (Point 5), local ticket checks plus the full set in GitHub Actions on every push and the Stop hook (Point 6), Fable only on the owner's choice (Point 7), thermos at release (Point 8), and /verify then /verify-app run automatically on every ticket with the proof in every report (Part 3 follow-up). Check there whether Claude can start the bundled /verify by itself.
 
 ## Answered (all in the README)
 

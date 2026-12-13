@@ -71,3 +71,26 @@ Rule for this file: an item already answered in D is not asked again. It is save
 ## Waits for the one rule book
 
 - Build the new Night (item 3 follow-up: Graphite becomes Night). Owner, 13 Dec: build only after the one rule book is applied, so it is built with the final flow. About 35,000 to 45,000 tokens, own branch. Add the Mac-style Night line to `docs/design/system.md` as part of the rule book.
+
+## Night-test lessons for the conflict audit (from `.scratch/RETRO.md`, 13 Dec)
+
+The owner takes these into the conflict audit and settles them there. Status is against D as of 13 Dec. Source of each: `.scratch/RETRO.md` on `sandbox/obsidian-hybrid-night-test`.
+
+1. **Lint checks for repeated review findings (open).** Add four ESLint rules: no `core/db` import from `*.tsx`; no hex colours and no `[NNpx]` values in `*.tsx` class names; no `text-left`, `text-right`, `pl-`, `pr-` (right-to-left); imports between feature folders only via core, app, i18n, help, settings (`import/no-restricted-paths`). Claude's pick: yes to all four, one small ticket after the rule book. Case against: old code may already break them; needs fixing first or a "block new, allow old" list.
+   - _In simple words:_ a spell-checker for code, so the reviewer stops circling the same mistakes.
+2. **Run the tests a change can break (partly covered: Point 6 runs the full set in GitHub Actions on every push).** Open part: a small local script that maps changed folders to the test folders that guard them (src/core → core, share, history, sync; src/plugins → every plugin spec), so breaks show before the push.
+   - _In simple words:_ if you change the kitchen pipes, also test the bathroom tap, not just the kitchen one.
+3. **Reviewer checks the privacy lock and the Standards axis (goes to the D11 design).** A real leak (locked page headings in the side panel) passed every review; only /thermos caught it. The copy's reviewer.md now checks locked pages for anything drawn outside the page.
+   - _In simple words:_ the reviewer must look for secrets showing where they shouldn't.
+4. **Builders get a short list of the mistakes that keep coming back (goes to the D11 design; links to Point 3).** Six lines in builder.md cut hard breaks from 5 to 1. Standards stay enforced at review; the short list stays until lesson 1 turns them into lint.
+   - _In simple words:_ give the builder a sticky note of the usual mistakes until the spell-checker exists.
+5. **Faster browser tests (open).** Each Playwright run rebuilds the app (about 2 min). Add a local mode that reuses a running server (`reuseExistingServer` when `PW_REUSE=1`) and `npm run e2e:clean` to free the port a killed run leaves behind.
+   - _In simple words:_ don't rebuild the whole app before every test; reuse the one already open.
+6. **Show the real build error (open).** When the test server's build fails, Playwright only prints "exit 2". A 3-line wrapper prints the build log.
+   - _In simple words:_ when something breaks, say what broke, not just "it broke".
+7. **Three one-page how-to guides (open).** "Add a Settings section" (6 searches in ticket 02), "add a database table" (written that night as a part card), "e2e may import src only with `.ts` extensions".
+   - _In simple words:_ short recipes for jobs builders do often, so they stop searching.
+8. **Slim CLAUDE.md (covered by R1, the one rule book).** 11 KB goes into every agent; keep pointers and hard rules, move method history to docs.
+   - _In simple words:_ the rule sheet every helper reads first should be short.
+
+Also for the conflict audit (already written into D's D11 list, 13 Dec): builder.md "push after each" and check:dod; reviewer.md picture line; the empty approved-pictures folder.

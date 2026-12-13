@@ -1,5 +1,9 @@
 # Part card: Colour selection bar
 
+> **Does:** Opens from the Colour button and applies one colour to what is selected.
+> **Code:** `src/design/parts/ColourPicker.tsx` (planned)
+> **Used by:** action-bar.md
+
 | Status | Stage | Code                                               | Used by                           | Replaces                                        | Last change     |
 | ------ | ----- | -------------------------------------------------- | --------------------------------- | ----------------------------------------------- | --------------- |
 | Draft  | `1`   | `src/design/parts/ColourPicker.tsx` (the one file) | [action-bar.md](../action-bar.md) | none named yet (see "Private copies to retire") | 23 Nov 2026, M9 |

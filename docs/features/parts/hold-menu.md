@@ -1,5 +1,9 @@
 # Part card: Hold menu
 
+> **Does:** The small menu a right-click or a hold opens at the pointer: the ending, Cut, Copy, Paste ▾, Delete, ⋯.
+> **Code:** `src/design/parts/HoldMenu.tsx` (planned)
+> **Used by:** action-bar.md, page-menus.md
+
 | Status | Stage | Code                                           | Used by                                                              | Replaces                                        | Last change     |
 | ------ | ----- | ---------------------------------------------- | -------------------------------------------------------------------- | ----------------------------------------------- | --------------- |
 | Draft  | `1`   | `src/design/parts/HoldMenu.tsx` (the one file) | [action-bar.md](../action-bar.md), [page-menus.md](../page-menus.md) | none named yet (see "Private copies to retire") | 23 Nov 2026, M9 |

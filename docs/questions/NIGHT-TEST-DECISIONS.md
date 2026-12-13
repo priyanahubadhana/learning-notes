@@ -67,3 +67,7 @@ Rule for this file: an item already answered in D is not asked again. It is save
 
 - Item 6 · Open UI items: need the owner's eyes in the app (side panel at iPad width, toast over the status bar, "Plugins 0", "Saved" chip at 1200 px, slow graph, 2 of 9 Excalidraw fonts).
 - Item 7 · Not testable in the cloud: iPad/WebKit and the full browser set, on the owner's PC or iPad.
+
+## Waits for the one rule book
+
+- Build the new Night (item 3 follow-up: Graphite becomes Night). Owner, 13 Dec: build only after the one rule book is applied, so it is built with the final flow. About 35,000 to 45,000 tokens, own branch. Add the Mac-style Night line to `docs/design/system.md` as part of the rule book.

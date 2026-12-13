@@ -47,13 +47,18 @@ Rule for this file: an item already answered in D is not asked again. It is save
 ### Item 3 follow-up · Night theme look
 
 - **Answer (owner, 13 Dec, typed: "choose the one we already answered"):** Night takes the owner's Mac-style look already chosen in the Design Rulebook: two charcoals, main area about #1E1E1E, a lighter side bar, not pure black and not purple-black. Graphite's colours already match it, so Night uses them. Not built yet: a token change in `src/design/tokens.css` plus a line in `docs/design/system.md`, done on its own branch with the contrast tests first.
-- **Not yet decided:** whether Graphite stays as a separate theme once Night has the same colours (it would be a near copy).
+- **Graphite:** decided below (the last piece).
 - **Case against:** The Night colours change for every screen, so the contrast tests and the dark-look screenshots must be re-run (pen colours, reading mode's own Night setting, recall cards). The rule lives today only in the Design Rulebook doc, not in the repo; until it is written into `docs/design/system.md`, a builder following the repo would keep the old Night.
 - _In simple words:_ The dark room gets painted in the colour you already picked. We then check that every pen and every card still shows up on it.
 
+### Item 3 follow-up, last piece · Graphite once Night has its colours
+
+- **Answer (owner, 13 Dec, typed): A. No second dark theme: the Obsidian one (Graphite) becomes the new Night.** Night takes Graphite's colours and its Obsidian-style file tree (compact rows, folder arrows, indent lines); Graphite is removed from the theme list, leaving Day, Night and Sepia. A saved "graphite" choice opens as Night. The rail's Day/Night button goes to this Night.
+- **Case against:** The side bar looks different in Day (plain) and Night (Obsidian-style), so switching may feel like two apps. The owner has not yet used the file tree in the app (an open UI item). Every dark screen needs the contrast tests and screenshots again.
+- _In simple words:_ Two dark rooms become one. It is painted in your Mac charcoal and keeps the Obsidian shelves.
+
 ## Still open (not in D)
 
-- Item 3 follow-up, last piece · Keep Graphite as a separate theme once Night uses its colours, or drop it.
 - Item 6 · Open UI items: need the owner's eyes in the app (side panel at iPad width, toast over the status bar, "Plugins 0", "Saved" chip at 1200 px, slow graph, 2 of 9 Excalidraw fonts).
 - Item 7 · Not testable in the cloud: iPad/WebKit and the full browser set, on the owner's PC or iPad.
 - Item 8 · Reuse the workflow in the video editor. The audit says "works in any repo" is unproven and Spec Kit was not run end to end.

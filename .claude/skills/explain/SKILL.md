@@ -1,0 +1,66 @@
+---
+name: explain
+description: "Explain something so the owner really understands it: a part of the app, a change, a decision, a rule or a skill (explain now), or teach a topic over several sessions with lessons, a cheat sheet and a record of what was learned (teach). Uses the owner's style: a precise STE line, then a first-grader explanation with an example from the project, and big clear pictures. Use for /explain, 'explain this', 'teach me', 'help me understand', 'how does X work and why', or when the owner says a message did not land."
+disable-model-invocation: true
+argument-hint: "What should I explain? Add 'teach' to learn it over several sessions."
+---
+
+# Explain
+
+Our own skill (13 Dec 2026). Built from pstack's /teach (Lauren Tan, MIT: explain a body of work now, using /how and /why) and Matt Pocock's /teach and /wait-what (MIT: teach over several sessions; re-pitch in Simplified Technical English), plus the owner's own way of explaining, settled in the conflicts audit (docs/questions/conflicts-2026-12-09/README.md, Points 4c and 10). Where a rule here differs from pstack or Matt, the line says "Local".
+
+**Goal:** the owner understands the thing well enough to decide, change it or teach it back. Nothing is changed while explaining. Done means the owner can say in their own words what it is, how it works and why it is that way.
+
+## Pick the mode
+
+- **Explain now** (default): one thing, in this chat. A part of the app, a change, a decision, a rule, a skill, a bug.
+- **Teach** (the owner says "teach", or wants to learn a topic over several sessions): Matt's teaching workspace. See [Teach mode](#teach-mode).
+- **Re-pitch** (the owner says "I didn't understand", "it's hard to understand", "simplify it"): explain the last message again, simpler, with more context, using the words in GLOSSARY.md. Do not repeat the same words louder.
+
+## Explain now
+
+1. **Retell the question in your own words first** (pstack /in-your-own-words). One or two sentences: what the owner wants to understand and why it matters to them now (about to decide, about to change it, confused by it). Read this from the conversation; do not quiz the owner.
+2. **Dig before you explain.** Facts come from the sources, not from memory.
+   - How it works: read the code and docs yourself, or run pstack's `/how` for a subsystem.
+   - Why it is that way: read the record (docs/DECISIONS.md, the conflicts-audit README "Owner's answers", docs/CHANGELOG.md, commit messages and pull requests), or run pstack's `/why`. Cite what the record says, mark your own guesses as guesses, and say what the record does not answer. Keep `/why`'s hedges: they are findings.
+   - Skills: read the original file (pstack: github.com/michael-denyer/pstack-claude; Matt: the skills branch). Our copies carry local lines; never present a local line as the author's view.
+   - Anthropic: quote only from a page read in this chat.
+3. **Two layers, always in this order.**
+   - **STE line:** one precise, complete sentence or short paragraph in Simplified Technical English, with every detail and exact names (files, settings, numbers). This is the layer Claude and the rule book use.
+   - **First-grader layer:** simple words, a little story or comparison, and an **example from the project itself** (a tag, a notebook, the side rail, a ticket, a part card), never an unrelated picture like a café or a kitchen. Feynman technique: if a first grader could not follow it, simplify again.
+   - Local (differs from pstack, which says "the concrete mechanism, not a metaphor"): the owner learns from stories and comparisons, so the first-grader layer may use them. The STE layer stays concrete.
+4. **Smallest complete answer first**, then stop and let the owner lead (pstack). A sentence or two per layer, not a wall of text. Offer to go deeper. No quizzes in this mode, no "pause", no "the key insight", no "this is the tricky part": just say it.
+5. **Show it with pictures** (see [Pictures](#pictures)). For three or more moving parts, build the picture up step by step (pstack): A to B, then redraw with C added, then the return path.
+6. **When a choice is involved**, lay out what Matt does, what pstack does, what Anthropic says, and Claude's pick, each with an app example, the cost in tokens and the worry. Say plainly where a source has no rule. Several choices at once go on a questionnaire page (Point 10), Claude's pick ticked by default.
+7. **Close with the case against** when the explanation recommends something, in one line.
+
+### Words and style
+
+- Plain spoken English. Normal sentence case. No em dashes. Short sentences; split when clauses pile up. One name per idea, kept the whole way (the GLOSSARY.md name if it has one).
+- Numbers come with their unit and where they came from.
+- Reply as the explanation itself, never a report about what you did.
+- **Voice** (the owner often talks by voice and may not see the screen): speak slowly and simply, short sentences, no tables or code read aloud, read the picture's main point out in words, and ask any question in plain words.
+
+## Pictures
+
+The owner understands from pictures; words alone often do not land. A design or document piece shown for approval always comes with its picture.
+
+- **One big, clear picture** per idea that shows on its own what it is for, what each part means and, for a choice, what is being chosen. Large text, every box and icon labelled, nothing smaller than the reader can read on a phone. A small sketch is not enough.
+- **Real pictures first** when they exist: a screenshot of the app, the owner's own design (the Design Rulebook doc, the Obsidian vault designs), each item labelled. Rebuilt look-alikes are labelled as rebuilt.
+- **Build-up series** for flows: each picture redraws the last and adds one part (pstack).
+- **Diagrams with Archify** (the owner's skill, github.com/tt-a1i/archify) only when the idea has a shape: `workflow` for steps and gates, `lifecycle` for states, `dataflow` for where data goes, `architecture` for what something is made of. At most one Archify diagram per answer, small (main path and needed branches), everyday labels, exported as a static day/night SVG on the page. Archify needs Node and Chrome, so it runs in Claude Code on the owner's PC; elsewhere, hand-draw a simple SVG or a mermaid diagram instead. Keep `[archify explainer: on-demand]` so Archify never adds pages by itself.
+- A single simple point needs no picture.
+
+## Teach mode
+
+Matt's /teach, kept as written (see its format files beside this skill: [MISSION-FORMAT.md](MISSION-FORMAT.md), [LEARNING-RECORD-FORMAT.md](LEARNING-RECORD-FORMAT.md), [RESOURCES-FORMAT.md](RESOURCES-FORMAT.md)), with our style added.
+
+- The current directory is the teaching workspace: `MISSION.md` (why the owner wants to learn this; ask first if it is unclear), `RESOURCES.md` (trusted sources; never trust memory), `./lessons/0001-<name>.html` (one short lesson each, one tangible win, tied to the mission), `./reference/*.html` (cheat sheets and a glossary), `./learning-records/0001-<name>.md` (what the owner has shown they know, prior knowledge, misconceptions corrected), `./assets/` (a shared stylesheet and reusable parts), `NOTES.md` (how the owner likes to learn).
+- Teach the knowledge first, then practise the skill with a tight feedback loop. Build long-term memory, not just fluency: recall from memory, spacing, mixing related topics. Quiz answers are the same length, the right answer moves around, and nothing gives it away.
+- Each lesson cites its sources, recommends one best primary source, links to other lessons and reference sheets, and reminds the owner to ask follow-up questions.
+- Local: every lesson uses the two layers (STE line, then first-grader with a project example) and the [Pictures](#pictures) rules; a lesson is a page the owner can read on a phone and hear by voice.
+- For wisdom (real practice), point to a trusted community; respect the owner's wish if they would rather not join one.
+
+## Cost
+
+Explaining reads files and may run /how and /why. Before a job above about 30,000 tokens (a whole subsystem, a teach workspace from scratch), give a rough size and wait for the owner's yes.

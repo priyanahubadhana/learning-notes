@@ -7,6 +7,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 ## A. Tests, review, build mechanics
 
 ### DEEPENING deletes old unit tests; no local line added (pstack got one)
+
 - Kind: rule-clash / local-edit
 - Severity: high
 - Status: NEW (in the combined workflow: S19 has no Clash line; it is only a "watch-out" in LOCAL-CHANGES.md:20)
@@ -17,6 +18,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: A now, C as the written escape hatch, because the skill's idea (tests at the interface, not past it) is genuinely better and C keeps it without breaking M-N5. Case against: C adds a review step per retired test.
 
 ### Our absolute "never delete a test" over-constrains a real refactor
+
 - Kind: over-constraint
 - Severity: medium
 - Status: NEW
@@ -27,6 +29,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: B (rule change, so owner OK at a phase end). Case against: any softer wording is a door a builder under pressure may push.
 
 ### /implement and /implement-spec: a second review in place of (or on top of) "review once" by the Opus reviewer
+
 - Kind: rule-clash / duplicate
 - Severity: high
 - Status: NEW
@@ -37,6 +40,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C, because the two-axis split and the smell baseline catch things our reviewer brief does not, while "review once" stays true for the counted review. Case against: more tokens per task and two lists that can disagree.
 
 ### mp-code-review auto-loads and overlaps four other reviewers
+
 - Kind: auto-load / duplicate
 - Severity: medium
 - Status: NEW
@@ -47,6 +51,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C. Case against: three review tools still exist and need a one-line "which one when" in HOW-WE-BUILD.
 
 ### mp-code-review and implement-spec need an issue tracker setup that does not exist, and point the owner at a skill that edits CLAUDE.md
+
 - Kind: missing-dependency / rule-clash
 - Severity: medium
 - Status: NEW
@@ -57,6 +62,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: B (smallest, no CLAUDE.md change). Case against: one more local edit to keep in LOCAL-CHANGES.md when updating from upstream.
 
 ### mp-code-review asks the owner for a "fixed point"
+
 - Kind: over-constraint (skill over-asks)
 - Severity: low
 - Status: NEW
@@ -67,6 +73,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C. Case against: on a stacked branch the guess can include someone else's commits.
 
 ### /implement-spec: integration branch, max concurrency, and worktree clean-up vs our code line
+
 - Kind: rule-clash
 - Severity: high
 - Status: NEW (S01 lists only the "delegate all work" clash)
@@ -77,6 +84,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C (keep the good idea: ready frontier from blocking edges). Case against: two ways of reading the same task list can drift.
 
 ### /implement-spec opens a draft PR with `gh pr`, which cloud sessions refuse
+
 - Kind: missing-dependency
 - Severity: medium
 - Status: NEW
@@ -87,6 +95,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C, it is already conditional. Case against: an agent may still decide "the tracker closes via PRs" because GitHub Issues can.
 
 ### /implement-spec and /implement do not name the builder model
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -97,6 +106,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: A. Case against: hard-wires our agent name into a vendored skill (one more local edit to carry).
 
 ### /implement-spec "delegate all debugging" vs the ladder
+
 - Kind: rule-clash
 - Severity: medium
 - Status: ALREADY-LISTED (S01, 04-0022) with a NEW nuance
@@ -107,6 +117,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: A plus C (C is already in CLAUDE.md:24 "no new try ... without new evidence"). Case against: three tries cost more than two on hard faults.
 
 ### /implement: commits but never pushes; runs the full suite at the end
+
 - Kind: rule-clash
 - Severity: medium
 - Status: ALREADY-LISTED for "full suite once at the end" (S11, 01-0056); NEW for push and for the three-way test-set conflict
@@ -117,6 +128,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: A + C. Case against: a cross-feature break can wait until the nightly run.
 
 ### /implement fetches "tickets" from a tracker we do not use for tasks
+
 - Kind: missing-dependency
 - Severity: low
 - Status: NEW
@@ -127,6 +139,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C. Case against: silent guessing; a one-line local edit is clearer.
 
 ### /diagnosing-bugs: "no correct seam, no regression test" vs "each bug gets a new test"
+
 - Kind: over-constraint (our rule)
 - Severity: medium
 - Status: NEW
@@ -137,6 +150,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C, because our scenario tests through the screen are the seam the skill is asking for. Case against: e2e tests are slow; some timing bugs only show on the real iPad.
 
 ### /diagnosing-bugs auto-loads; fine, but its user checkpoint goes to a beginner
+
 - Kind: rule-clash (asking the owner)
 - Severity: low
 - Status: NEW
@@ -151,6 +165,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 ## B. Prototypes, design, docs
 
 ### /prototype auto-loads and would build UI variants in `src/` instead of our mock-up path
+
 - Kind: auto-load / rule-clash
 - Severity: high
 - Status: NEW (S05 lists "skip the polish" and "throw the rest away", not auto-load or the code location)
@@ -161,6 +176,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: A + C. Case against: the skill's "butting up against the real app" (UI.md:16) gives truer pictures than a stand-alone mock-up.
 
 ### /prototype "hide in production" uses `process.env.NODE_ENV`; our app has switches
+
 - Kind: missing-dependency
 - Severity: low
 - Status: NEW
@@ -171,6 +187,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C. Case against: Sonnet builders copy pseudo-code literally more often than Opus.
 
 ### /prototype keeps prototypes on a throwaway branch out of main; ours live in the repo the site renders
+
 - Kind: rule-clash
 - Severity: medium
 - Status: ALREADY-LISTED (S05, 08-0149 / 15-1375) for losing variants; NEW for where the kept copy lives
@@ -181,6 +198,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C. Case against: main gains files that rot; the skill's warning (UI.md:105) is real.
 
 ### /prototype "no tests" and DESIGN-IT-TWICE / exhaust-the-design-space all do "build N variants"
+
 - Kind: duplicate
 - Severity: low
 - Status: NEW
@@ -191,6 +209,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C. Case against: none worth more than a line.
 
 ### /perfect-docs auto-loads on any docs work and would reshape our docs site
+
 - Kind: auto-load / rule-clash
 - Severity: medium
 - Status: NEW (S34 says "no use yet" but not that it auto-loads)
@@ -201,6 +220,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: A. Case against: none; it stays callable by name.
 
 ### /improve-codebase-architecture: report in the OS temp dir, opened with xdg-open, full of jargon
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -211,6 +231,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C. Case against: committing reports adds files to the repo the owner may never read.
 
 ### Architecture skills read ADRs in docs/adr/; our decisions live elsewhere, so they will re-litigate them
+
 - Kind: rule-clash / missing-dependency
 - Severity: medium
 - Status: NEW
@@ -221,6 +242,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: A + C. Case against: rules/architecture.md lines carry no "why", so Claude cannot judge if the friction is "real enough to reopen".
 
 ### /improve-codebase-architecture mid-phase vs scope freeze
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -231,6 +253,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C. Case against: a refactor that would unblock the current part waits two weeks.
 
 ### /domain-modeling auto-loads and creates GLOSSARY.md and docs/adr/: second homes for words and decisions
+
 - Kind: rule-clash / auto-load
 - Severity: medium
 - Status: partly ALREADY-LISTED (S04: ADR bar 09-0018, delete old ADR 14-0012); NEW for the new homes and auto-load
@@ -241,6 +264,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: A + C. Case against: several Matt skills hard-code `GLOSSARY.md` at the root (pr:37, diagnosing-bugs:10, improve-codebase-architecture:25); a non-root path needs edits in each, or a root stub that points onward.
 
 ### /domain-modeling asks the owner to settle code-vs-words contradictions
+
 - Kind: rule-clash (asking the owner)
 - Severity: low
 - Status: NEW
@@ -255,6 +279,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 ## C. Questions, grilling, handoffs, context
 
 ### /grilling round size: three answers in our own sources
+
 - Kind: rule-clash
 - Severity: medium
 - Status: ALREADY-LISTED (S03 16-0019, S33) for V3 vs Matt; NEW: CLAUDE.md is a third answer
@@ -265,6 +290,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C (it is V3's own "heavy questions one at a time" plus CLAUDE.md's cap). Case against: "judgment" sizes drift toward more questions per message.
 
 ### /grilling "nothing left silently assumed" vs "safest option, logged"
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -275,6 +301,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: A + C. Case against: a "safe" leaf can hide a product decision.
 
 ### /grilling has no "case against" and no "what I heard"
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW
@@ -285,6 +312,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C (CLAUDE.md already binds). Case against: an unedited format is copied literally by other skills (triage, wayfinder, loop-me).
 
 ### /grilling and others fan out sub-agents freely
+
 - Kind: rule-clash (tokens)
 - Severity: low
 - Status: NEW
@@ -295,6 +323,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C. Case against: the main window fills faster.
 
 ### /handoff and /claude-handoff: three homes for one handoff, and temp files are lost
+
 - Kind: rule-clash / duplicate
 - Severity: high
 - Status: ALREADY-LISTED (S06, 04-0040) for V3 Claude Docs vs temp; NEW: rules/sessions.md is a third home, and temp loss
@@ -305,6 +334,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C. Case against: a branch dossier is public (repo is public: AGENTS.md:30), so redaction must be strict.
 
 ### /handoff "narrow" (ask-matt) vs "handoff at the end of every chat" (V3)
+
 - Kind: skill-vs-rule
 - Severity: low
 - Status: NEW
@@ -315,6 +345,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C. Case against: "already says everything" is a judgment that can be wrong once.
 
 ### /claude-handoff launches a background agent with no model, outside the manager
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -325,6 +356,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: A. Case against: `--bg` sessions survive the parent chat, which our sub-agents do not.
 
 ### /ask-matt makes /compact the default at a boundary; our rules say compaction never
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW (S01 records it only as a "Fit")
@@ -335,6 +367,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C: Matt's "rule out Continue first" is a real improvement over an automatic clear at every part boundary when two parts share reasoning. Case against: "Continue" lets the manager window grow past the 100K plan.
 
 ### "Phase" means two different things
+
 - Kind: skill-vs-rule (vocabulary)
 - Severity: medium
 - Status: NEW
@@ -345,6 +378,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: A. Case against: diverges from upstream wording in two files.
 
 ### /ask-matt's main flow is a second pipeline beside METHOD-v2 and Spec Kit
+
 - Kind: duplicate / rule-clash
 - Severity: medium
 - Status: partly ALREADY-LISTED (S02 01-0033 grill order); NEW for confirm sheet and the three pipelines
@@ -355,6 +389,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: A + C. Case against: a lighter pipeline might suit tiny fixes; METHOD-v2 row 2 already said no to skipping steps.
 
 ### /chief-of-staff: "decide yourself ... then pursue them" vs its own "starts as an offer" and our rule-change rule
+
 - Kind: rule-clash (and an internal contradiction)
 - Severity: high
 - Status: NEW (S32 lists only wiki vs workflow doc)
@@ -365,6 +400,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: A + C. Case against: lessons wait up to two weeks.
 
 ### /chief-of-staff "recurring job" vs our /loop limits
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW
@@ -375,6 +411,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C (it is only an offer). Case against: offers add to the owner's question load.
 
 ### /loop-me writes workflows/ and NOTES.md at the repo root and deletes specs
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW (S33 lists only the round size)
@@ -385,6 +422,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: C. Case against: the skill's file-per-workflow is easier for an implementer agent than one big doc.
 
 ### Owner-facing skill messages skip the Status line and plain words
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW (S06 lists it only for pstack ketchup)
@@ -399,6 +437,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 ## D. Install-type skills
 
 ### /git-guardrails-claude-code blocks `git push`, duplicates our guards, and needs bash + jq
+
 - Kind: rule-clash / duplicate / missing-dependency / auto-load
 - Severity: high
 - Status: ALREADY-LISTED (S27) for push; NEW for duplicate, dependency and auto-load
@@ -409,6 +448,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Pick: A + C. Case against: our deny list is prefix-matching and misses `git -C path reset --hard`, which the skill's grep catches.
 
 ### /migrate-to-shoehorn auto-loads and installs a package
+
 - Kind: auto-load / rule-clash
 - Severity: medium
 - Status: NEW (LOCAL-CHANGES.md:22 watch-out; S30 says "use only if")
@@ -423,6 +463,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 ## E. Cross-library notes (no action needed beyond a line)
 
 ### /pr overlaps pstack technical-writing and blast-radius; PRs are not our merge path
+
 - Kind: duplicate / missing-dependency
 - Severity: low
 - Status: NEW

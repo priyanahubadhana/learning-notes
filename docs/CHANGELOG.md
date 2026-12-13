@@ -3,27 +3,35 @@
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
 ### 12 Dec 2026: conflicts audit, seventh chat (point 1 answered)
+
 What: point 1 of the ten (tickets and part cards) answered with the owner's own version: the part cards stay, one file each, with a three-line label at the top (what it does, where it lives in the code, which screens use it), checked by analyze (done on branch claude/part-card-labels) and later by the reviewer (waits for the one rule book); tickets name the pieces they use. The Tickets answer was corrected on the owner's word. Why: the owner settles the ten points one at a time; Matt's and pstack's skills were checked first. Files: docs/questions/conflicts-2026-12-09/README.md, docs/questions/HANDOFF-conflicts-audit.md, docs/CHANGELOG.md.
 
 ### 10 Dec 2026: conflicts audit, sixth chat (the piece-by-piece check)
+
 What: on the owner's word ("check piece by piece"), seven fresh checkers (Opus, medium) each checked one slice claim by claim: the fourth chat's answers, the fifth chat's answers, the nine 9 Dec answers, the earlier fact-check's wrong-fact rows, its 39 uncovered clashes, the manager's own first-pass report, and the handoff plus every answer against every other. 618 claims, 618 rows: 460 OK, 47 wrong, 7 stale, 4 line moved, 1 not found, 99 not checkable. A fresh merger wrote one page with ten points for the owner. The manager's first-pass report had 8 wrong claims, corrected in place. No rule, skill or setting changed; no wording in the decision sheet changed (that waits for the owner's yes). Why: the first pass was one long sitting; the owner asked for fresh eyes on each piece. Files: docs/questions/conflicts-2026-12-09/audit-3/ (BRIEF, slice-1 to slice-7, MERGED), audit-2-2026-12-10.md, docs/questions/HANDOFF-conflicts-audit.md, docs/STATE.md.
 
 ### 10 Dec 2026: conflicts audit, sixth chat (audit of the whole audit)
+
 What: a second-pass audit of the conflicts-audit work on the owner's ask ("do an audit and check everything"): 8 points that change what gets built (the Tickets answer mixes "parts" with "part cards"; main is locked but STATE still says "write on main"; D19's list; the confirm-sheet programs; two spec writers; R3 against the build skill; D4 against D20; three corrections to the D23 proposal), 8 wrong or stale facts, 3 gaps in the decision log (filled). The earlier word-by-word fact-check, left on a side branch, was brought in unchanged. No rule, skill or setting changed. Why: the owner asked for a full check before going on. Files: docs/questions/conflicts-2026-12-09/audit-2-2026-12-10.md (new), audit/ and audit-prompt.md (from branch claude/handoff-conflicts-audit-cdj1i6), docs/DECISIONS.md, docs/questions/HANDOFF-conflicts-audit.md, docs/STATE.md.
 
 ### 10 Dec 2026: conflicts audit, fifth chat (order)
+
 What: owner chose C: the 8 open decisions before the build-skill design. D12 answered: Matt's /prototype as it is (owner override, logged in docs/DECISIONS.md). D15 answered: A, artifacts only for things the owner looks at and answers. D16 answered: C; scope line added to rules/architecture.md and docs/design/quality-standard.md. D18 answered: no token gate on approved parts; ask for unplanned large jobs; no 80% check (owner watches usage). D19 answered: five always-ask items. D21 answered: pstack version (owner override logged). D23 discussed, open; the next chat asks it again (handoff). docs/STATE.md points to the handoff. Why: the owner wants the small things first. Files: docs/questions/conflicts-2026-12-09/README.md, docs/questions/HANDOFF-conflicts-audit.md, docs/DECISIONS.md, rules/architecture.md, docs/design/quality-standard.md.
 
 ### 10 Dec 2026: conflicts audit, fourth chat (D11, D20 and tickets answered)
+
 What: Tickets answered: tickets only (Matt's /to-tickets with pstack's files, result and proof lines), replacing part cards; rule change waits for a phase end. D20 /triage half answered: B, Matt's way as it is (owner override, logged in docs/DECISIONS.md), plus pstack's six root-cause steps for the bug flow (owner's idea). D20 /to-spec half answered: A2 (read-back at the end of the questions, no separate confirm sheet; rule change waits for a phase end). D11 answered: B widened (one merged build skill from Matt's ticket graph, our per-ticket check and pstack's four questions; builder limit starts at three and moves by measurement). No rule or skill file edited; the design is shown to the owner first. Why: the owner's point that small tickets allow more builders. Files: docs/questions/conflicts-2026-12-09/README.md, docs/questions/HANDOFF-conflicts-audit.md, docs/DECISIONS.md.
 
 ### 10 Dec 2026: conflicts audit, third chat (answers only)
+
 What: R2 rules 5 to 7, R3, D5 to D10 answered; GitHub "Lock main" now requires a pull request (owner's clicks); D10 owner override logged. Why: the owner is settling the merge one question at a time. Files: docs/questions/conflicts-2026-12-09/README.md, docs/questions/HANDOFF-conflicts-audit.md, docs/DECISIONS.md.
 
 ### 9 Dec 2026: conflicts audit, research and merge check
+
 What: Anthropic-guided research for each decision, a file-by-file merge check, the sheet updated with the owner's earlier 9 Dec answers, and a handoff. Why: the owner asked for the best solution per question and suspected unmerged files. Files: docs/questions/conflicts-2026-12-09/ (README, research-a, research-b, merge-check), docs/questions/HANDOFF-conflicts-audit.md.
 
 ### 9 Dec 2026: conflicts audit of the skills merge (read only)
+
 What: a full audit of every conflict between our rules, Matt Pocock's 40 skills, the 42 pstack skills and the 9 Spec Kit skills; 229 findings (33 high) grouped into 3 root and 24 big decisions for the owner. Why: the owner asked to find every conflict and decide each one before the merge. Files: docs/questions/conflicts-2026-12-09/ (README plus 7 detail files). Nothing else changed.
 
 ### 27 Nov 2026: G1, two rare reds of run 46013460259 (r8a)

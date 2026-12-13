@@ -4,31 +4,32 @@ Scope: same job done by two or more skills or agents, opposite advice, auto-trig
 
 Skill families by job (from the front matter, then read in full where they overlap):
 
-| Job | Matt | pstack | speckit | Ours |
-| --- | --- | --- | --- | --- |
-| Asking / grilling | grilling, grill-me, grill-with-docs, loop-me, to-questionnaire | (interrogate, left out) | clarify, specify (3 markers) | CLAUDE.md "When you must ask", METHOD-v2 questionnaire |
-| Restating | wait-what | bro, in-your-own-words, reframe, sharpen | - | "what I heard" (CLAUDE.md) |
-| Specs | to-spec | architect | specify, plan, checklist | docs/features/_TEMPLATE.md (two layers) |
-| Tickets / tasks | to-tickets, wayfinder | - | tasks, (converge, disabled) | phase page, part cards |
-| Tests | tdd | principle-test-behavior, principle-sequence-verifiable-units, (tdd, left out) | tasks ("tests optional") | builder step 2, rules/testing.md |
-| Implementation | implement, implement-spec | - | (implement, disabled) | builder, phase-manager |
-| Code review | mp-code-review | thermos, thermo-nuclear-review, thermo-nuclear-code-quality-review, blast-radius, deslop | analyze | reviewer, outside auditors; built-in /code-review, /simplify |
-| Architecture | codebase-design, improve-codebase-architecture | architect, how, principle-foundational-thinking, -minimize-reader-load, -laziness-protocol, -redesign, -subtract | plan | rules/architecture.md |
-| Domain model | domain-modeling | principle-model-the-domain, reframe | clarify (terminology) | docs/DECISIONS.md, owner-decisions.md |
-| Debugging | diagnosing-bugs | principle-fix-root-causes, principle-attack-the-premise, why | - | escalation ladder |
-| Writing | wait-what, writing-for-agents, writing-beats/fragments/shape, pr | unslop, technical-writing, bro | - | CLAUDE.md plain words, Status line; plugin humanizer |
-| Handoff / catch-up | handoff, claude-handoff, chief-of-staff | ketchup, (recall, left out) | - | /next, STATE.md, HANDOFF-<task>.md dossier |
-| Proof | - | principle-prove-it-works, create/maintain-verification-skill, benchmark-checklist, principle-explain-the-number | checklist | "Proof before done", builder checklist |
-| Prototypes | prototype | principle-exhaust-the-design-space, architect | - | "Artifact first", approved pictures |
-| Retro / lessons | retro, chief-of-staff | correct, principle-encode-lessons-in-structure, (reflect, left out) | - | phase-end retrospective, weekly card |
-| Context / tokens | chief-of-staff, implement-spec | principle-guard-the-context-window | - | CLAUDE.md "Tokens", "Windows" |
-| Triage | triage | - | - | GitHub Issues = bugs, IDEAS.md |
+| Job                | Matt                                                             | pstack                                                                                                           | speckit                      | Ours                                                         |
+| ------------------ | ---------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | ---------------------------- | ------------------------------------------------------------ |
+| Asking / grilling  | grilling, grill-me, grill-with-docs, loop-me, to-questionnaire   | (interrogate, left out)                                                                                          | clarify, specify (3 markers) | CLAUDE.md "When you must ask", METHOD-v2 questionnaire       |
+| Restating          | wait-what                                                        | bro, in-your-own-words, reframe, sharpen                                                                         | -                            | "what I heard" (CLAUDE.md)                                   |
+| Specs              | to-spec                                                          | architect                                                                                                        | specify, plan, checklist     | docs/features/_TEMPLATE.md (two layers)                      |
+| Tickets / tasks    | to-tickets, wayfinder                                            | -                                                                                                                | tasks, (converge, disabled)  | phase page, part cards                                       |
+| Tests              | tdd                                                              | principle-test-behavior, principle-sequence-verifiable-units, (tdd, left out)                                    | tasks ("tests optional")     | builder step 2, rules/testing.md                             |
+| Implementation     | implement, implement-spec                                        | -                                                                                                                | (implement, disabled)        | builder, phase-manager                                       |
+| Code review        | mp-code-review                                                   | thermos, thermo-nuclear-review, thermo-nuclear-code-quality-review, blast-radius, deslop                         | analyze                      | reviewer, outside auditors; built-in /code-review, /simplify |
+| Architecture       | codebase-design, improve-codebase-architecture                   | architect, how, principle-foundational-thinking, -minimize-reader-load, -laziness-protocol, -redesign, -subtract | plan                         | rules/architecture.md                                        |
+| Domain model       | domain-modeling                                                  | principle-model-the-domain, reframe                                                                              | clarify (terminology)        | docs/DECISIONS.md, owner-decisions.md                        |
+| Debugging          | diagnosing-bugs                                                  | principle-fix-root-causes, principle-attack-the-premise, why                                                     | -                            | escalation ladder                                            |
+| Writing            | wait-what, writing-for-agents, writing-beats/fragments/shape, pr | unslop, technical-writing, bro                                                                                   | -                            | CLAUDE.md plain words, Status line; plugin humanizer         |
+| Handoff / catch-up | handoff, claude-handoff, chief-of-staff                          | ketchup, (recall, left out)                                                                                      | -                            | /next, STATE.md, HANDOFF-<task>.md dossier                   |
+| Proof              | -                                                                | principle-prove-it-works, create/maintain-verification-skill, benchmark-checklist, principle-explain-the-number  | checklist                    | "Proof before done", builder checklist                       |
+| Prototypes         | prototype                                                        | principle-exhaust-the-design-space, architect                                                                    | -                            | "Artifact first", approved pictures                          |
+| Retro / lessons    | retro, chief-of-staff                                            | correct, principle-encode-lessons-in-structure, (reflect, left out)                                              | -                            | phase-end retrospective, weekly card                         |
+| Context / tokens   | chief-of-staff, implement-spec                                   | principle-guard-the-context-window                                                                               | -                            | CLAUDE.md "Tokens", "Windows"                                |
+| Triage             | triage                                                           | -                                                                                                                | -                            | GitHub Issues = bugs, IDEAS.md                               |
 
 ---
 
 ## A. Asking and restating
 
 ### Four different rules for how many questions to ask at once
+
 - Kind: skill-vs-skill
 - Severity: high
 - Status: NEW (S03 lists only V3 vs /grilling; the CLAUDE.md, speckit-clarify and speckit-specify sides are not listed)
@@ -39,6 +40,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C, because V3 is the owner's latest word and speckit-clarify has the best single-question format for a beginner; grilling's "until the frontier is empty" beats clarify's hard cap of 5. Case against: changing CLAUDE.md is a rule change and waits for the phase end.
 
 ### Ask the owner, or never block on the owner: skills give opposite advice
+
 - Kind: skill-vs-skill
 - Severity: medium
 - Status: NEW
@@ -49,16 +51,18 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C, because it keeps the CLAUDE.md "Do it yourself" list as the single referee and still lets Claude show its reasoning. Case against: the owner loses a chance to learn about seams; the "How you can help" line can offer that instead.
 
 ### "What I heard" in the owner's words vs /in-your-own-words in Claude's words
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW (S37 lists only when it runs, not this)
 - Skill says: `S/in-your-own-words/SKILL.md:6` "Restate in your own words what you think the user's goals are"
 - Our rule / other skill says: `CLAUDE.md:35` "five lines of 'what I heard', in the owner's words"
 - Why it matters: the owner's words stop drift; Claude's own words expose a misunderstanding. Both help, and each rule forbids the other.
-- Options: A owner's words only / B Claude's words only / C four lines in the owner's words for *what*, one line in Claude's words for *what you are really after*; Claude may add the fifth line only when the goal is not obvious
+- Options: A owner's words only / B Claude's words only / C four lines in the owner's words for _what_, one line in Claude's words for _what you are really after_; Claude may add the fifth line only when the goal is not obvious
 - Pick: C, because it catches the misunderstanding the owner's words hide. Case against: one more line to read.
 
 ### /bro and /wait-what do the same job in opposite styles
+
 - Kind: duplicate
 - Severity: low
 - Status: ALREADY-LISTED (S25, for V3 vs STE; the bro-vs-wait-what duplicate is new)
@@ -73,6 +77,7 @@ Skill families by job (from the front matter, then read in full where they overl
 ## B. Specs, tasks and the Spec Kit pipeline
 
 ### Spec Kit plan/tasks/analyze/checklist assume a folder of files; our spec is one file
+
 - Kind: missing-dependency
 - Severity: high
 - Status: NEW (Spec Kit is not in the combined workflow)
@@ -83,6 +88,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C, because it keeps the useful parts (clarify's ambiguity scan) at zero file churn. Case against: METHOD-v2 line 138 names plan, tasks, analyze and checklist as "used"; that line changes at the phase end.
 
 ### Spec Kit scripts are PowerShell only; cloud sessions have no pwsh
+
 - Kind: missing-dependency
 - Severity: medium
 - Status: NEW
@@ -93,6 +99,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: A, because it is the upstream-supported fix and free. Case against: it changes the pinned install; check the manifest diff.
 
 ### Spec Kit says tests are optional; our rules say tests first
+
 - Kind: rule-clash
 - Severity: high
 - Status: NEW
@@ -103,6 +110,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: B if the pipeline finding goes with C; otherwise C. Case against: none strong; this is a stock default that never matched our method.
 
 ### Speckit skills auto-load on ordinary requests and skip "what I heard"
+
 - Kind: auto-load
 - Severity: medium
 - Status: NEW
@@ -113,6 +121,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C, because Opus must still reach specify and clarify by itself inside the loop. Case against: a sharper description is a soft guard, not a hard one.
 
 ### Three ways to write a spec: to-spec, speckit-specify, our two-layer template
+
 - Kind: duplicate
 - Severity: medium
 - Status: NEW
@@ -123,6 +132,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C, because both sides are right for their layer. Case against: one more rule line for brief writers.
 
 ### Three ways to break work into tasks: to-tickets, speckit-tasks, our phase page and part cards
+
 - Kind: duplicate
 - Severity: medium
 - Status: NEW
@@ -133,6 +143,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C, because "blocked by" and expand-contract are real gaps in our cards. Case against: a template change is a rule-level edit for the phase end.
 
 ### Matt's tracker-based skills need a setup that was never run
+
 - Kind: missing-dependency
 - Severity: medium
 - Status: NEW
@@ -147,6 +158,7 @@ Skill families by job (from the front matter, then read in full where they overl
 ## C. Tests and implementation
 
 ### Matt tdd vs pstack tdd vs our rules (left-out check)
+
 - Kind: skill-vs-skill
 - Severity: medium
 - Status: NEW (LOCAL-CHANGES says only "Matt's skills of the same name are already installed")
@@ -157,6 +169,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C, because the escape hatch is the real reason to leave pstack's out, and the seam line removes Matt's only owner-blocking step. Case against: pstack's "prefer no test over a bad test" is wise for flaky e2e; our "broken once on purpose" rule already guards test quality.
 
 ### Diagnosing-bugs allows a fix with no regression test
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -167,6 +180,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C, because it keeps the rule and Matt's honesty about weak seams. Case against: e2e tests are slower than unit tests.
 
 ### Our builder writes its own tests; V3 says the builder never marks its own exam
+
 - Kind: rule-clash
 - Severity: high
 - Status: NEW (S11 lists V3 vs Matt, not V3 vs our builder agent)
@@ -177,6 +191,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C, because it matches V3 and phase 1M and still lets the builder test its own internals. Case against: more Opus tokens per task.
 
 ### Our builder runs ipad-webkit per task; CLAUDE.md says nightly and before release
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -187,6 +202,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C. Case against: an iPad-only fault found nightly costs a day.
 
 ### Builder stops after 2 red tries; the ladder says 3
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW
@@ -197,6 +213,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C. Case against: none.
 
 ### /implement-spec runs many implementers at full concurrency on the inherited model
+
 - Kind: rule-clash
 - Severity: medium
 - Status: ALREADY-LISTED (S01, "Delegate all hands-on work"; concurrency and model choice are new)
@@ -211,6 +228,7 @@ Skill families by job (from the front matter, then read in full where they overl
 ## D. Review
 
 ### Seven reviewers for one job; which one fires on "review my branch"
+
 - Kind: auto-load
 - Severity: high
 - Status: NEW (S38 places thermos at release, but auto-trigger overlap is not listed)
@@ -221,6 +239,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C, because our reviewer knows our bar (picture, reuse gate, checks) and Matt's smell list is the best part of his review. Case against: the owner must type /thermos at release.
 
 ### Ambition vs smallest diff: thermo, redesign and laziness give opposite advice
+
 - Kind: skill-vs-skill
 - Severity: medium
 - Status: NEW
@@ -231,6 +250,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C, because "code judo" that makes the task smaller fits the scope freeze. Case against: "shrinks the diff" can be gamed; the reviewer checks it.
 
 ### Skills that delete one-adapter seams vs our deliberate extension points
+
 - Kind: rule-clash
 - Severity: high
 - Status: NEW
@@ -241,6 +261,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C, because the rule is good everywhere else. Case against: four local edits to maintain.
 
 ### /how spawns a subagent for every "how does X work" question
+
 - Kind: auto-load
 - Severity: low
 - Status: NEW
@@ -255,6 +276,7 @@ Skill families by job (from the front matter, then read in full where they overl
 ## E. Architecture, domain and design exploration
 
 ### Four ways to "try several designs"
+
 - Kind: duplicate
 - Severity: low
 - Status: NEW (S05 lists only "Skip the polish")
@@ -265,6 +287,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C. Case against: the artifact-vs-no-artifact line still needs the owner's word.
 
 ### ADRs and GLOSSARY.md vs our DECISIONS.md and design docs
+
 - Kind: missing-dependency
 - Severity: medium
 - Status: ALREADY-LISTED (S04, for "delete old ADR" and the ADR bar; the missing files and the second home are new)
@@ -275,6 +298,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C. Case against: one more file to keep current.
 
 ### principle-model-the-domain and domain-modeling share a word, not a job
+
 - Kind: auto-load
 - Severity: low
 - Status: NEW
@@ -289,6 +313,7 @@ Skill families by job (from the front matter, then read in full where they overl
 ## F. Writing
 
 ### Three always-on writing skills for one job: unslop, technical-writing, humanizer
+
 - Kind: duplicate
 - Severity: medium
 - Status: NEW (S44 covers unslop and technical-writing as a pair; the humanizer plugin is not listed)
@@ -299,6 +324,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C, because unslop has stable rule ids other skills cite (technical-writing, teach, blast-radius). Case against: humanizer's list is longer.
 
 ### Real names vs no paths: technical-writing and ketchup/bro disagree
+
 - Kind: skill-vs-skill
 - Severity: low
 - Status: NEW
@@ -309,6 +335,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C. Case against: some docs serve both readers; the two-layer spec already splits them.
 
 ### unslop bans words our project uses as names
+
 - Kind: skill-vs-skill
 - Severity: low
 - Status: NEW
@@ -319,6 +346,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: A. Case against: none.
 
 ### writing-for-agents and /retro push CLAUDE.md to pointers only
+
 - Kind: over-constraint
 - Severity: medium
 - Status: NEW
@@ -333,6 +361,7 @@ Skill families by job (from the front matter, then read in full where they overl
 ## G. Handoff, catch-up, retro
 
 ### Three homes for a handoff: OS temp, branch dossier, Claude Docs
+
 - Kind: rule-clash
 - Severity: medium
 - Status: ALREADY-LISTED (S06, V3 vs Matt; our rules/sessions.md dossier is the third home and is new)
@@ -343,6 +372,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C. Case against: dossiers add files to the branch (they are deleted at merge if the owner agrees).
 
 ### /chief-of-staff runs retros and acts on them by itself
+
 - Kind: rule-clash
 - Severity: medium
 - Status: ALREADY-LISTED (S32, wiki location only; the self-applied retro is new)
@@ -353,6 +383,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C. Case against: lessons wait up to two weeks.
 
 ### /correct auto-loads on every correction
+
 - Kind: auto-load
 - Severity: medium
 - Status: ALREADY-LISTED (S39 for test deletion; the auto-trigger is new)
@@ -363,6 +394,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C. Case against: the owner must remember it exists (ask-matt-style router helps).
 
 ### Retro vs correct vs reflect vs encode-lessons: one job, four tools
+
 - Kind: duplicate
 - Severity: low
 - Status: NEW
@@ -377,6 +409,7 @@ Skill families by job (from the front matter, then read in full where they overl
 ## H. Our own agents
 
 ### reviewer and phase-manager point at retired or forbidden files
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -391,16 +424,18 @@ Skill families by job (from the front matter, then read in full where they overl
 ## I. Left-out pstack skills (checked against `up/plugins/pstack/skills/`)
 
 ### pstack teach vs Matt teach: different jobs, the owner would want both
+
 - Kind: duplicate
 - Severity: medium
 - Status: NEW
 - Skill says: `up/.../teach/SKILL.md:3` "Explain a body of work plainly so a person actually understands it. Runs the `how` and `why` skills"; `:23` "No quizzes. No pacing theater."
 - Our rule / other skill says: Matt `S/teach/SKILL.md:8` "they intend to learn the topic over multiple sessions" (lessons, quizzes, MISSION.md in the current directory); `rules/phase-end.md:7` "Full plain-language explanation of what was built, with examples"; phase 1M-11 "three teaching lines"
-- Why it matters (honest compare): Matt's teach builds a course on any topic (spaced practice, quizzes) and writes `lessons/` into whatever folder it runs in. pstack's teach explains *this code or this change* now, diagram by diagram, using how and why, which are installed. Our phase-end explanation and the owner's "Claude coaches" rule fit pstack's version better. They give opposite advice on quizzes because they teach different things.
+- Why it matters (honest compare): Matt's teach builds a course on any topic (spaced practice, quizzes) and writes `lessons/` into whatever folder it runs in. pstack's teach explains _this code or this change_ now, diagram by diagram, using how and why, which are installed. Our phase-end explanation and the owner's "Claude coaches" rule fit pstack's version better. They give opposite advice on quizzes because they teach different things.
 - Options: A add pstack's as `explain` (user-invoked), keep Matt's / B swap / C A; Matt's teach runs only in a folder outside the repo
 - Pick: C, because the jobs do not overlap and the name clash was the only reason to leave it out. Case against: it calls an image tool we do not have (skip that step) and adds one more skill to remember.
 
 ### interrogate: right to leave out; keep its one rule
+
 - Kind: missing-dependency
 - Severity: low
 - Status: NEW
@@ -411,6 +446,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Pick: C. Case against: some look findings cannot be "run"; a screenshot counts.
 
 ### reflect, recall, what-did-i-get-done, figure-it-out, no-prose, show-me-your-work, automate-me
+
 - Kind: local-edit
 - Severity: low
 - Status: NEW
@@ -425,6 +461,7 @@ Skill families by job (from the front matter, then read in full where they overl
 ## J. Verification skill name
 
 ### Local edit renames the driver skill `verify-app`; our own plan says `verify`
+
 - Kind: local-edit
 - Severity: medium
 - Status: ALREADY-LISTED (S40; the phase 1M conflict and the wrong premise are new)

@@ -10,24 +10,24 @@ Decision names: R1 to R3 and D1 to D24 are the decisions in README.md. Part 3 is
 
 Slices 1-8 (one row per finding, or per fact sentence in slice 8):
 
-| verdict | run S | run D |
-|---|---|---|
-| OK | 280 | 305 |
-| LINE MOVED | 43 | 47 |
-| WRONG | 11 | 15 |
-| NOT FOUND | 1 | 2 |
-| LOCAL LINE | 6 | 7 |
-| NOT CHECKABLE | 61 | 57 |
-| rows | 402 | 433 |
-| MISSED (slices 1-9) | 24 | 33 |
+| verdict             | run S | run D |
+| ------------------- | ----- | ----- |
+| OK                  | 280   | 305   |
+| LINE MOVED          | 43    | 47    |
+| WRONG               | 11    | 15    |
+| NOT FOUND           | 1     | 2     |
+| LOCAL LINE          | 6     | 7     |
+| NOT CHECKABLE       | 61    | 57    |
+| rows                | 402   | 433   |
+| MISSED (slices 1-9) | 24    | 33    |
 
 Slice 9, the sweep (is every skill, rule file and V3 file named by at least one finding?):
 
-| verdict | run S | run D |
-|---|---|---|
-| COVERED | 100 | 107 |
-| NOT COVERED | 4 | 12 |
-| rows | 104 | 119 |
+| verdict     | run S | run D |
+| ----------- | ----- | ----- |
+| COVERED     | 100   | 107   |
+| NOT COVERED | 4     | 12    |
+| rows        | 104   | 119   |
 
 Per slice, S / D: 1: 36/36 rows, missed 3/2. 2: 21/21, missed 4/4. 3: 22/22, missed 2/6. 4: 41/41, missed 3/2. 5: 41/41, missed 3/3. 6: 37/37, missed 1/2. 7: 31/31, missed 4/7. 8: 173/204, missed 3/4. 9: 104/119, missed 1/3.
 
@@ -39,30 +39,30 @@ In short, neither run found a core clash that was false. Most problems are wrong
 
 ### 2a. WRONG and NOT FOUND (a fact is false or missing)
 
-| where | what is wrong | touches | found by |
-|---|---|---|---|
-| README:26-27 (R07 / RM-07) | "81 of 82 skills and all 9 Spec Kit can start by themselves" is false. 24 of 82 already have disable-model-invocation: true, so 58 of 82 can. 3 of 9 Spec Kit are already user-only, so 6 of 9 can. The pick still stands, but the problem is smaller. | R3 | both |
-| research-a:46 (RA-13) | "82 descriptions are a lot of trigger surface" uses the same wrong number. | R3 | D |
-| README:57-58 (R18 / RM-25) | "/implement-spec does a recursive worktree delete" is false. The skill says "Clean up all implementer subagent worktrees", with no forced or recursive delete. The owner section (README:128) already corrects this, but Part 2 still has the old wording. | D11 | both |
-| research-a:86 (RA-24) | The same false "recursive clean-up risks data loss". | D11 | D |
-| README:68 (R23 / RM-31) | "rules/ has violet, glass, Sepia, Lucide" is wrong on Lucide: no file in rules/ names Lucide, and V3 keeps Lucide (V3 09:34, :132). The other three are right. | D16 | both |
-| README:177 (R79 / RM-99) | "Lock main stops force-push and deletion only" is out of date. Since 10 Dec the ruleset also requires a pull request (README:117 and :140 say so). The README contradicts itself. | R2 rule 5 | both |
-| research-a:28-31 (A07 / RA-08) | "push to main is guarded by deny rules + push-guard + pre-push" is false. No deny rule names main. The pre-push hook calls a Windows path, and hooksPath is not set. | R2 rule 5 | both |
-| merge-check:45-47 (M26 / MC-23) | "Agents: only the model line was removed" has it backwards. Our copy ADDS model: opus and drops the pstack: prefix. | D23, Part 3 | S (D marked it NOT CHECKABLE, but D's note shows the same fact) |
-| README:82 (RM-40), README:167 (RM-88) | git-guardrails adds THREE blocks beyond our guards, not two: branch -D, checkout . and restore . The 9 Dec answer's list of "new" blocks is also off. | D22 | D (S found the same in F4-39) |
-| F4-39 | The same "only two it adds" error inside the finding's option C. | D22 | S as WRONG; D as OK with a note |
-| README:92 (RM-44) | "verify/ in four places": the skill folder has 3 lines with verify/ (5 mentions). Minor. | Part 3 | D (S said "close enough") |
-| README:140 (RM-59) | Commit c86f76e is labelled docs(state); it is "docs: owner rule for live...". Minor. | R2 rule 5 | D |
-| README:150 (RM-71) | "27 non-test files import mapping.ts": D counted 41 (26 outside src/editor, 15 inside; corrected by the 10 Dec check). D opened src/, which was outside the allowed sources; S marked it NOT CHECKABLE. | D9 | D |
-| research-b:43 (RB-13) | "HOW-WE-BUILD says 5 for Opus" names the wrong file. The words are in CLAUDE.md:48. | D2 | D |
-| research-b:62 (RB-19) | "never marks its own exam" is called the owner's 26 Nov word. It is V3 01:89 (8 Dec). | D4 | D |
-| README:62 (RM-29) | NOT FOUND: the handoff "may be out of date" stamp. S found the meaning at handoff:10 ("may have moved on"), so it is a paraphrase, not missing. | D13 | D (S is right: OK) |
-| F2-10 | "Four principle bodies were cut short in our port; restore them from upstream" is false. The files are the same as upstream, which shortened them itself (upstream CHANGES.md:407). LOCAL-CHANGES.md:35 repeats the same wrong claim. | Part 3 | both |
-| F4-11 | The figure "33-43 min" is cited to testing.md:11-12, but it is not there. D's slice 7 found it at HOW-WE-BUILD.md:62, so it is in the wrong file. | D17 | S as NOT FOUND; D as OK with a note |
-| F5-02 | "Three spec shapes, including a Spec Kit default" is wrong on the third. SPEC-KIT.md:6 says there is one template, and Spec Kit reads a copy of _TEMPLATE.md. | D7, D6 | S |
-| F6-28 [F4] | "CLAUDE.md, about 90 dense lines": it has 69. | Part 3 | S as WRONG; D as OK with a note |
-| F7-00 | "Every clash line follows V3 except S27 and S42" overstates. S38, S39, S40 and S45 settle another way. The finding also cites V3/13:43, which should be :44. | R1 | S as WRONG; D as LINE MOVED with the same note |
-| F6-36 [I3] | "Never open a PR or push" in upstream reflect: S says it is at line 49, not 44. D's search found no match. | Part 3 | S as LINE MOVED, D as NOT FOUND |
+| where                                 | what is wrong                                                                                                                                                                                                                                              | touches     | found by                                                        |
+| ------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- | --------------------------------------------------------------- |
+| README:26-27 (R07 / RM-07)            | "81 of 82 skills and all 9 Spec Kit can start by themselves" is false. 24 of 82 already have disable-model-invocation: true, so 58 of 82 can. 3 of 9 Spec Kit are already user-only, so 6 of 9 can. The pick still stands, but the problem is smaller.     | R3          | both                                                            |
+| research-a:46 (RA-13)                 | "82 descriptions are a lot of trigger surface" uses the same wrong number.                                                                                                                                                                                 | R3          | D                                                               |
+| README:57-58 (R18 / RM-25)            | "/implement-spec does a recursive worktree delete" is false. The skill says "Clean up all implementer subagent worktrees", with no forced or recursive delete. The owner section (README:128) already corrects this, but Part 2 still has the old wording. | D11         | both                                                            |
+| research-a:86 (RA-24)                 | The same false "recursive clean-up risks data loss".                                                                                                                                                                                                       | D11         | D                                                               |
+| README:68 (R23 / RM-31)               | "rules/ has violet, glass, Sepia, Lucide" is wrong on Lucide: no file in rules/ names Lucide, and V3 keeps Lucide (V3 09:34, :132). The other three are right.                                                                                             | D16         | both                                                            |
+| README:177 (R79 / RM-99)              | "Lock main stops force-push and deletion only" is out of date. Since 10 Dec the ruleset also requires a pull request (README:117 and :140 say so). The README contradicts itself.                                                                          | R2 rule 5   | both                                                            |
+| research-a:28-31 (A07 / RA-08)        | "push to main is guarded by deny rules + push-guard + pre-push" is false. No deny rule names main. The pre-push hook calls a Windows path, and hooksPath is not set.                                                                                       | R2 rule 5   | both                                                            |
+| merge-check:45-47 (M26 / MC-23)       | "Agents: only the model line was removed" has it backwards. Our copy ADDS model: opus and drops the pstack: prefix.                                                                                                                                        | D23, Part 3 | S (D marked it NOT CHECKABLE, but D's note shows the same fact) |
+| README:82 (RM-40), README:167 (RM-88) | git-guardrails adds THREE blocks beyond our guards, not two: branch -D, checkout . and restore . The 9 Dec answer's list of "new" blocks is also off.                                                                                                      | D22         | D (S found the same in F4-39)                                   |
+| F4-39                                 | The same "only two it adds" error inside the finding's option C.                                                                                                                                                                                           | D22         | S as WRONG; D as OK with a note                                 |
+| README:92 (RM-44)                     | "verify/ in four places": the skill folder has 3 lines with verify/ (5 mentions). Minor.                                                                                                                                                                   | Part 3      | D (S said "close enough")                                       |
+| README:140 (RM-59)                    | Commit c86f76e is labelled docs(state); it is "docs: owner rule for live...". Minor.                                                                                                                                                                       | R2 rule 5   | D                                                               |
+| README:150 (RM-71)                    | "27 non-test files import mapping.ts": D counted 41 (26 outside src/editor, 15 inside; corrected by the 10 Dec check). D opened src/, which was outside the allowed sources; S marked it NOT CHECKABLE.                                                    | D9          | D                                                               |
+| research-b:43 (RB-13)                 | "HOW-WE-BUILD says 5 for Opus" names the wrong file. The words are in CLAUDE.md:48.                                                                                                                                                                        | D2          | D                                                               |
+| research-b:62 (RB-19)                 | "never marks its own exam" is called the owner's 26 Nov word. It is V3 01:89 (8 Dec).                                                                                                                                                                      | D4          | D                                                               |
+| README:62 (RM-29)                     | NOT FOUND: the handoff "may be out of date" stamp. S found the meaning at handoff:10 ("may have moved on"), so it is a paraphrase, not missing.                                                                                                            | D13         | D (S is right: OK)                                              |
+| F2-10                                 | "Four principle bodies were cut short in our port; restore them from upstream" is false. The files are the same as upstream, which shortened them itself (upstream CHANGES.md:407). LOCAL-CHANGES.md:35 repeats the same wrong claim.                      | Part 3      | both                                                            |
+| F4-11                                 | The figure "33-43 min" is cited to testing.md:11-12, but it is not there. D's slice 7 found it at HOW-WE-BUILD.md:62, so it is in the wrong file.                                                                                                          | D17         | S as NOT FOUND; D as OK with a note                             |
+| F5-02                                 | "Three spec shapes, including a Spec Kit default" is wrong on the third. SPEC-KIT.md:6 says there is one template, and Spec Kit reads a copy of _TEMPLATE.md.                                                                                              | D7, D6      | S                                                               |
+| F6-28 [F4]                            | "CLAUDE.md, about 90 dense lines": it has 69.                                                                                                                                                                                                              | Part 3      | S as WRONG; D as OK with a note                                 |
+| F7-00                                 | "Every clash line follows V3 except S27 and S42" overstates. S38, S39, S40 and S45 settle another way. The finding also cites V3/13:43, which should be :44.                                                                                               | R1          | S as WRONG; D as LINE MOVED with the same note                  |
+| F6-36 [I3]                            | "Never open a PR or push" in upstream reflect: S says it is at line 49, not 44. D's search found no match.                                                                                                                                                 | Part 3      | S as LINE MOVED, D as NOT FOUND                                 |
 
 ### 2b. LOCAL LINE (the quote is our own line, not the author's)
 

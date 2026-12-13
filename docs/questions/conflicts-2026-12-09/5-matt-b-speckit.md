@@ -7,6 +7,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 ## A. Spec and tickets: Matt, Spec Kit and our method
 
 ### to-spec publishes a spec as a ready-to-build GitHub issue, skipping the confirm sheet
+
 - Kind: rule-clash
 - Severity: high
 - Status: NEW
@@ -17,6 +18,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: A (with C's judgment), because the "no re-interview" synthesis is useful after "what I heard" and the questionnaire. Case against: a local edit to a forked skill drifts from upstream.
 
 ### Two spec shapes: Matt's to-spec template vs template v2 (Spec Kit has no shape of its own here: SPEC-KIT.md line 6, it reads a copy of _TEMPLATE.md)
+
 - Kind: duplicate
 - Severity: medium
 - Status: NEW
@@ -27,6 +29,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C, because template v2 is owner-confirmed and program-checked, and "prior art" is a cheap, good addition. Case against: any template change is a rule change and waits for a phase end.
 
 ### to-tickets publishes tasks as GitHub issues or `.scratch/` files, not into the spec and part cards
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -37,6 +40,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C, because Matt's slicing advice is the best of the three task makers and blocking edges help the two-lane plan. Case against: needs a local edit to the skill (output target).
 
 ### "No file paths in briefs" (Matt) vs "the brief names the files it may touch" (ours)
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -47,6 +51,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C, because both reasons are true at different time scales. Case against: one more judgment call for Sonnet; keep it in the manager's hands, not the builder's.
 
 ### Skills ask the beginner owner engineering questions (seams, ticket granularity, blocking edges)
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -57,6 +62,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C, because scenarios already are the agreed seams and the owner stays in product questions only. Case against: Opus confirming its own plan loses the "second pair of eyes" Matt intended.
 
 ### speckit-tasks makes tests optional
+
 - Kind: rule-clash
 - Severity: high
 - Status: NEW
@@ -67,6 +73,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: A, because it fixes the gap where it lives. Case against: a local edit inside Spec Kit's generated skill is overwritten on upgrade (SPEC-KIT.md says re-run and review the diff; add it to that checklist).
 
 ### speckit-tasks writes a second task list with its own "Phase" meaning
+
 - Kind: duplicate
 - Severity: medium
 - Status: NEW
@@ -77,6 +84,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C, because one list in the spec matches "two layers, one file" and vertical slices beat Spec Kit's Setup→Models→Services order (`:215`). Case against: Spec Kit's analyze then cannot find tasks.md (see the analyze finding).
 
 ### speckit-specify writes specs to `specs/NNN-name/`, the chain expects that folder
+
 - Kind: local-edit
 - Severity: medium
 - Status: NEW
@@ -87,6 +95,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: A, because M-01 and the site depend on docs/features. Case against: Spec Kit's scripts assume one folder per feature; a single-file spec needs a script or a symlink-free mapping, tested on upgrade.
 
 ### Spec Kit's scripts are PowerShell; cloud sessions have no `pwsh`
+
 - Kind: missing-dependency
 - Severity: medium
 - Status: NEW
@@ -97,6 +106,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: A, because the scripts are free and both shells then work. Case against: two script sets to keep in step on upgrade.
 
 ### speckit-specify's quality loop would strip template v2's bottom layer
+
 - Kind: rule-clash
 - Severity: high
 - Status: NEW
@@ -107,6 +117,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C, because those items are real quality checks the template lacks. Case against: edits Spec Kit's generated file again (upgrade checklist).
 
 ### speckit-clarify and speckit-specify ask questions in a way that fits neither CLAUDE.md nor template v2
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW (the V3 "one at a time" vs CLAUDE.md "2 to 5 at once" split itself is ALREADY-LISTED for grilling, S03)
@@ -117,6 +128,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C, because Spec Kit's coverage taxonomy (`:78-126`) is a good gap finder and the mapping fix is small. Case against: the owner must first settle one-at-a-time vs 2-5 (it is a real conflict between V3 and CLAUDE.md).
 
 ### Two "analyze" steps: Spec Kit's LLM report vs our analyze program
+
 - Kind: duplicate
 - Severity: medium
 - Status: NEW
@@ -127,6 +139,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C, because a pre-build LLM read catches wording gaps a program cannot. Case against: one more pass costs tokens for every spec; use it on risky specs only, Claude judges.
 
 ### The pointer constitution makes Spec Kit's "constitution gates" hollow
+
 - Kind: missing-dependency
 - Severity: medium
 - Status: NEW
@@ -137,6 +150,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: B, because it gives the gate something to check without a second copy. Case against: a changed rule id breaks the pointer silently; the link check should cover it.
 
 ### speckit-constitution would overwrite the pointer file with rule text
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW
@@ -147,6 +161,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: B, because the resolver then produces our pointer file even if someone runs it. Case against: one more override to keep in sync.
 
 ### speckit-plan creates four extra files and fans out research agents
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -157,6 +172,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C. Case against: Claude's judgment on "earns its place" is not checkable by analyze.
 
 ### speckit-checklist duplicates the Design and quality check and forbids its kind of item
+
 - Kind: duplicate
 - Severity: low
 - Status: NEW
@@ -167,6 +183,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C. Case against: changing the template is a rule change, phase end only.
 
 ### Spec Kit commands auto-load; Matt's equivalents do not
+
 - Kind: auto-load
 - Severity: medium
 - Status: NEW
@@ -177,6 +194,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: A, because the loop order is a hard rule and these write files. Case against: a model-disabled skill cannot be reached by another skill (writing-for-agents SKILL-MECHANICS.md:10), so any future orchestrating skill must name them for the human.
 
 ### Spec Kit's chain has no row-by-row confirm sheet
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -187,6 +205,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C. Case against: editing workflow.yml again (upgrade checklist).
 
 ### Dead next steps and PR steps in Spec Kit and Matt
+
 - Kind: missing-dependency
 - Severity: low
 - Status: NEW
@@ -197,6 +216,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C. Case against: none worth noting.
 
 ### Matt's /implement adds a second review (mp-code-review) on top of review-once
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW (its "full test suite once at the end" is ALREADY-LISTED, S11)
@@ -207,6 +227,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C. Case against: mp-code-review does not check the picture or the DQ check, so Opus must add those.
 
 ### tdd's loop lacks "broken once on purpose"
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW
@@ -217,6 +238,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: A. Case against: one more step per cycle (small).
 
 ### tdd vs V3: tests written ahead by Opus
+
 - Kind: rule-clash
 - Severity: medium
 - Status: ALREADY-LISTED (S11)
@@ -231,6 +253,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 ## B. Setup and infrastructure skills
 
 ### setup-pre-commit would switch off our push guard and break a linked working copy
+
 - Kind: rule-clash
 - Severity: high
 - Status: NEW (LOCAL-CHANGES.md lists it only as "installs npm packages … commit by themselves")
@@ -241,6 +264,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C. Case against: none strong; the skill adds nothing our push guard lacks.
 
 ### setup-ts-deep-modules: wrong folder shape for us, but the idea is better than our rule
+
 - Kind: over-constraint
 - Severity: medium
 - Status: NEW
@@ -251,6 +275,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C, because a program beats a reviewer for a mechanical rule (retro/SKILL.md:19 says the same). Case against: many current files may break the rule on day one; needs a ratchet like `check:ratchet`.
 
 ### setup-matt-pocock-skills: edits CLAUDE.md and creates labels that clash with ours
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -261,6 +286,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C. Case against: Matt's skills then read a hand-written config that his upgrades will not know about.
 
 ### Matt's skills point at files and setup that do not exist here
+
 - Kind: missing-dependency
 - Severity: medium
 - Status: NEW
@@ -271,6 +297,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C. Case against: a glossary is one more file to keep current.
 
 ### scaffold-exercises auto-loads in a learning app
+
 - Kind: auto-load
 - Severity: medium
 - Status: NEW (LOCAL-CHANGES.md notes only that it commits by itself)
@@ -281,6 +308,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: A (S31 already says "no use"). Case against: none.
 
 ### wizard writes GitHub Actions secrets; our Action uses only GitHub's own token
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -291,6 +319,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C, because a guided script for logins fits "ask the owner only for logins". Case against: a PowerShell port is extra work Matt's template does not cover.
 
 ### software-factory assumes PRs, bots and paid runners
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW
@@ -305,6 +334,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 ## C. Issues, planning, research, teaching, writing
 
 ### triage's agent brief becomes the contract and skips the scenario change
+
 - Kind: rule-clash
 - Severity: high
 - Status: NEW
@@ -315,6 +345,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C. Case against: "wontfix" still needs the owner's yes (a real product decision), which triage expects from a "maintainer" who reads code summaries; keep the summary in plain words.
 
 ### wayfinder puts decision tickets on the bug tracker and plans outside the planning talk
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -325,6 +356,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: A. Case against: the local tracker loses GitHub's "frontier" view; the plan page has to show it.
 
 ### research auto-launches a background agent with no model or reading limit
+
 - Kind: over-constraint
 - Severity: medium
 - Status: NEW (the Haiku-for-readers point is ALREADY-LISTED, S42)
@@ -335,6 +367,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C, because research is the one helper whose job is reading. Case against: an M-N7 exception is a rule change (phase end).
 
 ### retro's view of CLAUDE.md is better than ours, but acting on it is a rule change
+
 - Kind: over-constraint
 - Severity: low
 - Status: NEW
@@ -345,6 +378,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C. Case against: two retros (pace numbers and environment) in one phase end adds reading for the owner; keep it to the top 3.
 
 ### teach writes a lesson workspace into the app repo
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW
@@ -355,6 +389,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C, because the owner then learns inside the app they are building (spaced recall is what teach asks for, `:41-45`). Case against: notebooks cannot hold teach's interactive HTML quizzes.
 
 ### to-questionnaire: repo root and open questions without options
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW
@@ -365,6 +400,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C. Case against: none.
 
 ### writing-for-agents auto-loads on every CLAUDE.md edit and pushes pruning
+
 - Kind: auto-load
 - Severity: medium
 - Status: NEW
@@ -375,6 +411,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C. Case against: auto-load costs its description in every window (small).
 
 ### writing-beats and writing-shape do the same job two ways
+
 - Kind: duplicate
 - Severity: low
 - Status: NEW
@@ -385,6 +422,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C. Case against: two skills to keep.
 
 ### wait-what talks in STE, not beginner words
+
 - Kind: rule-clash
 - Severity: low
 - Status: ALREADY-LISTED (S25)
@@ -395,6 +433,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C. Case against: none.
 
 ### Skill reports ignore the status line and plain words
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW (S06 lists this for pstack's ketchup only)
@@ -405,6 +444,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: A, because one rule covers every skill. Case against: none.
 
 ### V3 names the wrong Matt skill for ticket cutting
+
 - Kind: skill-vs-skill
 - Severity: low
 - Status: NEW
@@ -415,6 +455,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Pick: C. Case against: none.
 
 ### speckit-converge's checks would help the reviewer (it is disabled)
+
 - Kind: over-constraint
 - Severity: low
 - Status: NEW

@@ -3,6 +3,7 @@
 Paths are relative to the repo copy `wt`. None of the 14 skills in this batch has `disable-model-invocation: true` in its front matter. Three have `user-invocable: false` (the principles), so all 14 can load by themselves.
 
 ### deslop removes comments, but our code rule asks for commented code
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -13,16 +14,18 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A, because it keeps deslop's real value (cutting noise comments) and the owner's rule. Case against: "repeats the code" is still a judgment call, so some comments a beginner would want may go.
 
 ### deslop removes "defensive checks", which can include our data-safety guards
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
 - Skill says: `.claude/skills/deslop/SKILL.md:13` "Defensive checks or try/catch blocks that are abnormal for trusted code paths"
 - Our rule says: `rules/security.md:3` "Validate inputs (including imported data and settings values)"; `rules/global.md:7` "never lose existing data"; `rules/architecture.md:24` "Blocks the editor can't show are hidden, never deleted."
-- Why it matters: in this app, data read from IndexedDB (Dexie), imports and old schema versions *are* boundaries. A guard there looks "abnormal" in one file but protects notes.
+- Why it matters: in this app, data read from IndexedDB (Dexie), imports and old schema versions _are_ boundaries. A guard there looks "abnormal" in one file but protects notes.
 - Options: A local line: "data from Dexie, imports, settings, sync and the editor mapping are boundaries; never remove a guard there" / B leave it to Claude's judgment with principle-boundary-discipline / C do not use deslop on `core/`, `editor/mapping.ts` and the importers.
 - Pick: A, because it names our boundaries once, and that helps deslop and boundary-discipline both. Case against: one more local line to maintain.
 
 ### deslop diffs against "the default branch", and our default branch is not the task's base
+
 - Kind: missing-dependency
 - Severity: medium
 - Status: NEW (LOCAL-CHANGES has a related watch-out: "deslop edits the branch: only the files of the task in hand")
@@ -33,6 +36,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A, and keep C's "show the file list first" as Claude's own check. Case against: none of weight.
 
 ### deslop names a "driver skill" that does not exist yet
+
 - Kind: missing-dependency
 - Severity: low
 - Status: NEW
@@ -43,6 +47,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A until verify-app exists. Case against: it must be updated again once verify-app is made.
 
 ### deslop overlaps Claude Code's built-in /simplify and pstack's thermo quality review
+
 - Kind: duplicate
 - Severity: low
 - Status: NEW
@@ -53,6 +58,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A, because deslop has the "revert any edit whose check fails" guardrail and a narrow AI-slop focus. Case against: /simplify is maintained by Anthropic and updates itself.
 
 ### /how's subagent brief has no limit on what it reads (M-N7) and gives an invalid tool flag
+
 - Kind: rule-clash + missing-dependency
 - Severity: medium
 - Status: NEW (S42 lists only the Haiku clash)
@@ -63,6 +69,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: C, with A's rules whenever a subagent is used. Case against: a subagent per question still costs a full context window.
 
 ### /how's output is written for a "senior engineer" and must not be rewritten
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -73,6 +80,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: B, because the right reader depends on who asked (owner or another agent), and Claude can tell. Case against: it edits pstack's text, not just adds a line.
 
 ### /how is the same job as V3's "readers" and Matt's /research
+
 - Kind: duplicate
 - Severity: low
 - Status: ALREADY-LISTED (S42, Haiku angle only; the overlap itself is NEW)
@@ -83,6 +91,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A. Case against: the owner's V3 picks Haiku for readers for cost. This keeps the CLAUDE.md "no Haiku in the build" line instead (owner decides).
 
 ### blast-radius needs `gh pr` and `arena`, which we do not have
+
 - Kind: missing-dependency
 - Severity: low
 - Status: NEW in the combined workflow (both are listed in LOCAL-CHANGES watch-outs, not in the skill file)
@@ -93,6 +102,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A. Case against: for a truly wide change, a second reader would catch more.
 
 ### blast-radius and thermos add a second review, but our rule is "review once"
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW (S38 says they "add depth ... do not replace" the review, but no Clash line)
@@ -103,6 +113,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: C with A as the guide, because it stays inside the reviewer's one visit and Claude has judgment. Case against: "per part" choices are hard to measure in the weekly card.
 
 ### blast-radius "prove it with a script" may leave scripts in the repo
+
 - Kind: over-constraint (low risk)
 - Severity: low
 - Status: NEW
@@ -113,6 +124,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A. Case against: a good proof thrown away is lost. If it caught a real bug, quality.md section 7 says to keep it as a test, and A allows that.
 
 ### benchmark-checklist points at playbooks and tools we do not have
+
 - Kind: missing-dependency
 - Severity: low
 - Status: NEW
@@ -123,6 +135,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: B plus the one fix that "artifact" means a notes file. The seven questions are general and Claude adapts tools well. Case against: a Sonnet builder may lose time trying `perf` and `strace` in the cloud box.
 
 ### benchmark-checklist duplicates principle-explain-the-number
+
 - Kind: duplicate
 - Severity: low
 - Status: NEW
@@ -133,6 +146,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A. They chain on purpose and the principle is about 10 lines. Case against: a little extra context on every perf talk.
 
 ### architect asks for `arena`, which is not installed
+
 - Kind: missing-dependency
 - Severity: low
 - Status: NEW (in LOCAL-CHANGES watch-outs only)
@@ -143,6 +157,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A. Case against: none of weight.
 
 ### architect auto-loads for builders and lets them redesign a planned part
+
 - Kind: rule-clash / auto-load
 - Severity: medium
 - Status: NEW
@@ -153,6 +168,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A, because architect's "keep the sketch current, record who accepted a deviation" fits our part cards well. Case against: a builder who finds the part card's shape wrong must still stop and escalate, not fix it.
 
 ### architect's "saved sketch" has no home here, and it overlaps Matt's design skills and speckit-plan
+
 - Kind: duplicate
 - Severity: low
 - Status: NEW
@@ -163,6 +179,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A. Case against: it needs a line in two skills to point at the same place.
 
 ### correct: the local line is too broad and may block the bug test quality.md asks for
+
 - Kind: local-edit / over-constraint
 - Severity: medium
 - Status: ALREADY-LISTED (S39, for test deletion and rule edits); this angle is NEW
@@ -173,6 +190,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A, because it keeps the owner's control over rules and lets /correct do its main job. Case against: the line between "lint" and "type" may blur, so some calls still need judgment.
 
 ### correct: "Fix or delete any test" vs never delete: our rule may be too strict for truly useless tests
+
 - Kind: over-constraint
 - Severity: low
 - Status: ALREADY-LISTED (S39)
@@ -183,6 +201,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A. Rewriting covers nearly every case. Case against: a duplicate test then stays forever.
 
 ### correct auto-loads on every owner correction, mid-phase
+
 - Kind: auto-load
 - Severity: medium
 - Status: NEW
@@ -193,6 +212,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A, because the phase end is when rules change anyway (rules/phase-end.md "Rule and memory tidy-up"). Case against: a correction made mid-phase may be forgotten unless it is logged. B's log line covers that, so take both.
 
 ### correct duplicates principle-encode-lessons-in-structure and Matt's /retro
+
 - Kind: duplicate
 - Severity: low
 - Status: NEW
@@ -203,6 +223,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A. Case against: one more local line.
 
 ### create-verification-skill: the local line says "verify-app", but the body still says "verify" four times
+
 - Kind: local-edit
 - Severity: medium
 - Status: ALREADY-LISTED (S40, the name clash); the incomplete edit is NEW
@@ -213,6 +234,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: depends on the next finding. If the name stays verify-app, then A. Case against A: it edits pstack's body text in more places.
 
 ### create-verification-skill: the reason for "verify-app" may be backwards
+
 - Kind: over-constraint / local-edit
 - Severity: low
 - Status: ALREADY-LISTED (S40) with a new reason
@@ -223,6 +245,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A, because it matches V3 and the skill's design. Case against: the built-in /verify's own behaviour is lost (owner decides; S40 already marks the final name as theirs).
 
 ### create/maintain-verification-skill: our app needs a sign-in the cloud box does not have
+
 - Kind: missing-dependency
 - Severity: medium
 - Status: NEW
@@ -233,6 +256,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: B if the e2e suite already signs in a test user (reuse beats new), else A. Case against B: create-verification-skill's own proof standard says "not internal setters or test-only endpoints".
 
 ### create-verification-skill overlaps our Playwright e2e suite and the built-in `run` skill
+
 - Kind: duplicate
 - Severity: low
 - Status: NEW
@@ -243,6 +267,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A. It is what the skill already prefers, and it gives "the verify recipe" one home. Case against: e2e helpers are written for tests, not for interactive driving.
 
 ### maintain-verification-skill fans out one subagent per feature
+
 - Kind: rule-clash (tokens/fan-out)
 - Severity: medium
 - Status: NEW
@@ -253,6 +278,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: C with A's "only touched features" default. It scales with real change, and Claude can judge. Case against: an untouched feature can still drift through shared code.
 
 ### maintain-verification-skill: "one PR" and "record it for the user" do not match our flow
+
 - Kind: missing-dependency / rule-clash
 - Severity: low
 - Status: NEW (the local line covers only "not main")
@@ -263,6 +289,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A. Case against: none.
 
 ### ketchup lists every item and has no cap, but our rule is 2 to 5 questions
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW (S06 lists only the opening-sentence clash)
@@ -273,6 +300,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: C, then A for any rest. Grouping is ketchup's own tool and keeps our cap. Case against: a grouped call can hide one risky item. Ketchup's "riskiest first" bullet order reduces that.
 
 ### ketchup treats "merge" and "approve" as owner calls
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -283,6 +311,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A. One line, and it matches the skill's own definition read with our list. Case against: none of weight.
 
 ### ketchup hides the proof and has no "How you can help" line
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW (S06 lists only the first-line clash)
@@ -293,6 +322,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A. One plain number is not jargon, and the screenshots ketchup already asks for give the other proof. Case against: slightly longer replies.
 
 ### in-your-own-words says "your own words", but our rule says "the owner's words"
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW (S37 lists only the timing clash)
@@ -303,6 +333,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A. A paraphrase finds misunderstandings that mirroring hides, so each has a real job. Case against: two restatements in one message is longer for the owner.
 
 ### in-your-own-words: the installed description differs from V3's, and it can auto-load
+
 - Kind: auto-load / local-edit
 - Severity: low
 - Status: ALREADY-LISTED (S37, timing); the description mismatch is NEW
@@ -313,6 +344,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A, because it is the owner's own wording and lets Claude still offer it when asked. Case against: wording alone may not fully stop auto-loading; B is stricter.
 
 ### bro and Matt's /wait-what do the same job
+
 - Kind: duplicate
 - Severity: low
 - Status: ALREADY-LISTED (S25 places them side by side; the STE clash is listed)
@@ -323,6 +355,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A. Case against: the owner must remember which is which. A one-line note in S25 fixes that.
 
 ### Skill reply formats skip the Status / Time left / Needs you lines
+
 - Kind: rule-clash
 - Severity: low
 - Status: ALREADY-LISTED for ketchup (S06); NEW for the others
@@ -333,6 +366,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A, because it is one line instead of fourteen and it covers future skills too. Case against: it is a rule change, so it waits for the owner and a phase end.
 
 ### principle-build-the-lever auto-loads on "any non-trivial work" and requires a new file every time
+
 - Kind: rule-clash / auto-load
 - Severity: medium
 - Status: NEW (LOCAL-CHANGES watch-out covers only "commit the tool")
@@ -343,6 +377,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A, because it keeps the principle for the work it helps (migrations, audits, checks) and points everyday work at tests. Case against: "the scenario test is the lever" may excuse hand work on a real bulk edit. Claude should still build the codemod then.
 
 ### principle-boundary-discipline: our data at rest counts as a boundary; overlaps two other skills
+
 - Kind: duplicate / rule-clash (mild)
 - Severity: low
 - Status: NEW
@@ -353,6 +388,7 @@ Paths are relative to the repo copy `wt`. None of the 14 skills in this batch ha
 - Pick: A. Case against: three files carry the same line (or point to one note).
 
 ### principle-attack-the-premise and our escalation ladder: they fit, but count failures differently
+
 - Kind: skill-vs-rule (overlap)
 - Severity: low
 - Status: NEW

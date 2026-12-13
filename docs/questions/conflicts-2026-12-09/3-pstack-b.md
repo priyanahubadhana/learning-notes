@@ -3,6 +3,7 @@
 All paths are relative to the repo copy `wt`.
 
 ### Thermo agents still default the diff base to `main`
+
 - Kind: local-edit
 - Severity: high
 - Status: NEW
@@ -13,6 +14,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because it is a two-line fix that matches the thermos edit. Case against: it hard-codes `build/next`, which changes when the code line changes.
 
 ### "Opus at medium effort" is claimed but not set on the thermo agents
+
 - Kind: local-edit
 - Severity: medium
 - Status: ALREADY-LISTED (S38, first Clash: "pinned to Opus, no effort field")
@@ -23,6 +25,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because it makes the file match the rule and our reviewer agent. Case against: a release-level deep audit may be the one place where high effort earns its cost. Option C covers that if the owner wants it.
 
 ### The thermo agents can edit files, but our reviewers are read-only
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -33,6 +36,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A plus B, because they match `reviewer.md` and remove the risk without weakening the review. Case against: the code-quality report needs Write, and Write can still change repo files. The local line has to carry that limit.
 
 ### Code-quality review pushes restructuring past the task's scope
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW (LOCAL-CHANGES.md "Watch-outs" mentions it, but there is no Clash line and the skill file has no local line)
@@ -43,6 +47,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because it keeps the skill's sharp eye and routes its big ideas through the scope freeze. Case against: real structural debt that slows the next phase gets deferred. The phase-end retro must actually read those IDEAS entries.
 
 ### Code-quality report format clashes with our report limits and locations
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW (LOCAL-CHANGES.md watch-out covers `/tmp` only, and the file is unchanged)
@@ -53,6 +58,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because it keeps the evidence on disk and the chat short. Case against: 15 lines can hide a serious structural finding. The pointer has to be read.
 
 ### Thermo skills need `gh pr` and `glab`, which are refused or missing here
+
 - Kind: missing-dependency
 - Severity: low
 - Status: NEW (LOCAL-CHANGES.md "Watch-outs" mentions it, but there is no Clash line)
@@ -63,6 +69,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because the step adds value, and our auditors' reports and issue comments live on GitHub. Case against: it adds repo-specific text to a third-party file, which makes the next upstream update harder.
 
 ### Thermo reviews auto-load on "deep review" and start two Opus agents
+
 - Kind: auto-load
 - Severity: medium
 - Status: ALREADY-LISTED in part (S38 Clash "use it at release, not per task", but nothing enforces it)
@@ -73,6 +80,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because the release step can call `/thermos` by name. Case against: Claude loses the ability to reach for a deep audit by itself on a risky security change. B is the softer choice if the owner wants that judgment kept.
 
 ### Four overlapping code reviewers with no stated order
+
 - Kind: duplicate
 - Severity: medium
 - Status: ALREADY-LISTED in part (S38 "Fit": "They add depth to the single review in S12; they do not replace it")
@@ -83,6 +91,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because thermo-nuclear-review is the most rigorous and already pinned to Opus. Case against: it costs two Opus runs per phase, and the built-in `/security-review` may find the same holes for less.
 
 ### Unslop and technical-writing would rewrite the owner's own words
+
 - Kind: rule-clash
 - Severity: high
 - Status: NEW
@@ -93,6 +102,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because the skills stay useful for our own new prose and the owner's words stay safe. Case against: it adds a list of protected files that must be kept current.
 
 ### Technical-writing targets engineers, but the owner is a beginner
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW (the related STE clash for `wait-what` is ALREADY-LISTED in S25. S44 has no Clash line.)
@@ -103,6 +113,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because it matches V3's own split (16-0011 for Claude, 16-0012 for the owner). Case against: some files have both readers, so the spec template's two layers must mark which is which.
 
 ### Technical-writing's "one document, one mode" vs our two-layer spec
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW
@@ -113,6 +124,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because it keeps the useful mode discipline for real docs and protects the template. Case against: one more local line to maintain.
 
 ### Three writing skills could load at once for one doc edit
+
 - Kind: duplicate
 - Severity: low
 - Status: NEW
@@ -123,6 +135,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because it removes overlap without losing a skill. Case against: humanizer is a plugin outside the repo, so "unused" is advice, not a switch.
 
 ### "No speculative validators" vs our input-validation rule
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -133,6 +146,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because it states the line between the two skills that agree once the boundary is named. Case against: none worth noting. The type-system skill already says "Don't re-validate deep in call chains" (`typescript-best-practices/references/patterns.md:280`).
 
 ### "Design for observed usage" vs planning ahead for sync and scale
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW
@@ -143,6 +157,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because one line prevents a costly mistake on data shape. Case against: B is arguably enough, and the extra line is a small cost.
 
 ### Subtract's local line protects only CLAUDE.md and rules/
+
 - Kind: local-edit
 - Severity: medium
 - Status: ALREADY-LISTED in part (S45 Clash: "six got a local line that defers to CLAUDE.md")
@@ -153,6 +168,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: B, because it stays correct when the rule file list changes. Case against: it is less clear to a reader than an explicit list.
 
 ### Test-behavior body still says "delete", and the local line gives no test for "stronger"
+
 - Kind: local-edit
 - Severity: low
 - Status: ALREADY-LISTED (S45 Clash: "some principles push deleting old tests ... six got a local line")
@@ -163,6 +179,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because it reuses a step we already run and gives Claude a clear way to improve brittle tests. Case against: implementation-pinned tests that guard a real internal invariant, such as fractional-index order keys, might get rewritten too loosely. The reviewer still checks.
 
 ### Shared CHANGELOG written by parallel helpers
+
 - Kind: over-constraint
 - Severity: low
 - Status: NEW
@@ -173,6 +190,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because it uses files we already have (the HANDOFF dossier) and needs no new folder. Case against: it is a rule change (sessions.md) and waits for a phase end.
 
 ### Why skill reads PR threads and "other sources", but our record lives elsewhere
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW (LOCAL-CHANGES.md watch-out names `gh pr` only)
@@ -183,6 +201,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because it points the skill at where our reasons actually live. Case against: one more local line.
 
 ### Reframe rewrites the owner's description in expert words
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -193,6 +212,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A, because it keeps both the learning and the owner's words. Case against: two versions of the same description can drift. The spec must say which one wins (the owner's).
 
 ### Reframe, sharpen, why and technical-writing have no `disable-model-invocation`
+
 - Kind: auto-load
 - Severity: low
 - Status: NEW
@@ -203,6 +223,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A plus B, because the descriptions already say they are commands, and B covers the owner calling sharpen mid-phase. Case against: Claude loses a self-start "deepen this" move during planning, which is where sharpen helps most.
 
 ### TypeScript skill points at skill names that do not exist, and at a schema library we do not have
+
 - Kind: missing-dependency
 - Severity: low
 - Status: NEW
@@ -213,6 +234,7 @@ All paths are relative to the repo copy `wt`.
 - Pick: A now, and C as an IDEAS entry, because guards for imported notebooks are exactly where a schema library pays off. Case against: zod adds about 12 KB to a bundle with a 320,000 B first-load budget.
 
 ### TypeScript skill loads on every .ts file read
+
 - Kind: auto-load
 - Severity: low
 - Status: NEW

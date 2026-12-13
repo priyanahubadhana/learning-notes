@@ -1,12 +1,13 @@
 # F7: conflicts inside OUR rules that the skills merge exposes
 
-Read only. Sources: CLAUDE.md, rules/*.md, docs/METHOD-v2.md, AGENTS.md, docs/HOW-WE-BUILD.md, .claude/agents/{builder,phase-manager,reviewer}.md, V3 (`docs/tools/matt-pocock-skills/merge/v3-source/`, files 01 to 07, 13, 14, 16 in full, the rest grepped). Also checked every `- **Clash:**` line in docs/combined-workflow/S*.md (23 lines), the combined-workflow README and merge/notes/P1.md.
+Read only. Sources: CLAUDE.md, rules/_.md, docs/METHOD-v2.md, AGENTS.md, docs/HOW-WE-BUILD.md, .claude/agents/{builder,phase-manager,reviewer}.md, V3 (`docs/tools/matt-pocock-skills/merge/v3-source/`, files 01 to 07, 13, 14, 16 in full, the rest grepped). Also checked every `- **Clash:**` line in docs/combined-workflow/S_.md (23 lines), the combined-workflow README and merge/notes/P1.md.
 
 Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-skills/merge/v3-source/04-principles-management.md`.
 
 ## Read this first: three layers of "our rules" disagree with each other
 
 ### F7-00 Our rules exist in three versions, and nothing says which one wins
+
 - Kind: rule-clash
 - Severity: high
 - Status: NEW
@@ -19,6 +20,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 ## Counts, models and efforts
 
 ### F7-01 How many failed tries before the next model takes over: 2, 3, or "3 then 5"
+
 - Kind: rule-clash
 - Severity: high
 - Status: ALREADY-LISTED (S01, but framed as V3 vs /implement-spec; the real clash is internal)
@@ -29,6 +31,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C, with the number the owner picks (A or B). Case against: a pointer is one more hop for a Sonnet builder.
 
 ### F7-02 Haiku readers vs "no Haiku in the build"
+
 - Kind: rule-clash
 - Severity: medium
 - Status: ALREADY-LISTED (S42), but the resolution is incomplete
@@ -39,6 +42,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: B, because it saves tokens where errors are cheap and caught. Case against: Haiku summaries can drop the one line that matters, and the manager may not notice.
 
 ### F7-03 Who reviews code: Opus (us) vs Sonnet (V3), and how many times
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -49,6 +53,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C, because it is what reviewer.md and phase-manager.md already do in practice. Case against: "once" in CLAUDE.md then needs rewording, and that is a rule change.
 
 ### F7-04 Effort for the thermo reviewers is not actually pinned
+
 - Kind: local-edit
 - Severity: low
 - Status: ALREADY-LISTED (S38), but the resolution is wrong
@@ -59,6 +64,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: A, because it makes the file match the rule it quotes. Case against: a release audit is exactly where high effort may pay off.
 
 ### F7-05 When Fable is used: planning partner, automatic escalation, or "only when I say so"
+
 - Kind: rule-clash
 - Severity: high
 - Status: NEW
@@ -69,6 +75,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C, because it keeps hard bugs moving when the owner is away and caps the cost. Case against: V3 is the owner's newest word and says the opposite.
 
 ### F7-06 Who writes the tests: the Sonnet builder vs an Opus test-writer
+
 - Kind: rule-clash
 - Severity: high
 - Status: ALREADY-LISTED (S11, 01-0055 and 05-0007), but the conflict with our own agent file is not named
@@ -79,6 +86,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C, because it keeps "the builder never marks its own exam" for what the owner cares about, and still lets /tdd's red-green rhythm work inside. Case against: two test authors per part means more coordination.
 
 ### F7-07 Context window limits: 80K, 100K, 120K or 150K
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -89,6 +97,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C. Case against: it is one more table to keep current.
 
 ### F7-08 V3's "ask before any job over 30,000 tokens" blocks non-stop building
+
 - Kind: over-constraint
 - Severity: high
 - Status: NEW
@@ -101,6 +110,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 ## When and how to ask the owner
 
 ### F7-09 Questions: 2 to 5 at once, one at a time, the whole frontier, or at most 5 one by one
+
 - Kind: rule-clash
 - Severity: high
 - Status: ALREADY-LISTED (S03, S33), but the CLAUDE.md side is missing
@@ -111,6 +121,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: A, because it is the owner's newest and most specific word (9 Dec, with a reason). Case against: one at a time is slow when the owner is away for hours between answers.
 
 ### F7-10 What needs the owner: four things (V3) vs six (CLAUDE.md) vs other lists
+
 - Kind: rule-clash
 - Severity: high
 - Status: NEW
@@ -121,6 +132,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C, because data loss and feature drops cannot be undone, and V3's own hard rules and "Nothing lost" imply them. Case against: a longer list means more stops.
 
 ### F7-11 V3's builder "makes no real choices" vs "flexible on how"
+
 - Kind: over-constraint
 - Severity: medium
 - Status: NEW
@@ -133,6 +145,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 ## Status, reports and messages
 
 ### F7-12 The status line: every message, morning and evening, every hour, or at the end of work
+
 - Kind: rule-clash
 - Severity: medium
 - Status: ALREADY-LISTED (S06, 16-0007), but the clash line misquotes V3 (see audit table)
@@ -143,6 +156,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: B, because it is newer and saves tokens. Case against: the owner set "every message" so they never miss a Needs you. V3 keeps that through "repeated in every message until I answer".
 
 ### F7-13 Report length caps disagree, and some cannot be met
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW
@@ -153,6 +167,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C, because V3/01:219 already turned word limits into guides. Case against: helper reports inflate the manager's context.
 
 ### F7-14 "Short lines": twelve words vs twenty
+
 - Kind: over-constraint
 - Severity: low
 - Status: NEW
@@ -165,6 +180,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 ## Tests and release
 
 ### F7-15 Full test runs: every save vs nightly, and 20 of 20 vs dropped
+
 - Kind: rule-clash
 - Severity: high
 - Status: ALREADY-LISTED (S11, 01-0056), but the clash line names the wrong opponent
@@ -175,6 +191,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C, because it meets V3's goal without the PC limit, and it is what the owner approved in 2b. Case against: CI minutes. Check whether the plan's free minutes cover a 33 to 43 minute full set on every push (money rule).
 
 ### F7-16 The owner's tests: once per phase vs after each small group of fixes vs per scenario
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -185,6 +202,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C. Case against: the "Verified" status per part loses its meaning, so analyze must change.
 
 ### F7-17 Status labels: six program-set states vs two labels
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW
@@ -195,6 +213,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C. Case against: two names for one thing break "one word for one thing" (V3/16:205).
 
 ### F7-18 Feedback in batches vs one issue at a time within a day
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -207,6 +226,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 ## Where things live
 
 ### F7-19 Handoffs: in the branch, in Claude Docs, or in /tmp
+
 - Kind: rule-clash
 - Severity: high
 - Status: ALREADY-LISTED (S06, 04-0040), but our own sessions.md rule is not named
@@ -217,6 +237,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C, because each reader gets the handoff where it already works. Case against: two homes for handoffs.
 
 ### F7-20 Decisions and open points: DECISIONS.md, PENDING.md, Claude Docs + Notion, ADRs, or a wiki
+
 - Kind: rule-clash
 - Severity: high
 - Status: ALREADY-LISTED in part (S32 vs /chief-of-staff; S04 vs ADRs), but the clash with DECISIONS.md and M-N6 is missing
@@ -227,6 +248,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C. Case against: Matt's ADR format (one file per decision) is easier to link than one long file.
 
 ### F7-21 Pages for the owner: Claude artifacts vs "no Claude artifacts"
+
 - Kind: rule-clash
 - Severity: high
 - Status: NEW
@@ -237,6 +259,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: A, because the two rules then cover different jobs. Case against: a decision made in an artifact comment must still reach the repo, or it is lost.
 
 ### F7-22 State file and paths: STATE.md vs BUILD-STATE.md; Windows paths in a cloud session
+
 - Kind: missing-dependency
 - Severity: medium
 - Status: NEW
@@ -247,6 +270,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C. Case against: none worth naming, since this is cleanup.
 
 ### F7-23 Rules point into the archive that CLAUDE.md forbids reading
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW
@@ -259,6 +283,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 ## Design rules
 
 ### F7-24 The design system in our rules is the one V3 replaced
+
 - Kind: rule-clash
 - Severity: high
 - Status: NEW
@@ -269,6 +294,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C, because it avoids a mid-phase rule change and stops new work on a dead design. Case against: two design systems live at once for a while.
 
 ### F7-25 Order of planning: picture first vs spec first
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -279,6 +305,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C, because V3/04:113 already says "The picture fits the case". Case against: a fixed order is easier to check.
 
 ### F7-26 Confirm sheet row by row vs one yes
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -291,6 +318,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 ## Rules that block good judgment
 
 ### F7-27 "A helper reads no more than the files its brief names" (M-N7)
+
 - Kind: over-constraint
 - Severity: medium
 - Status: NEW
@@ -301,6 +329,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C, because it keeps the token goal and allows investigation. Case against: briefs get lazier when helpers can find things themselves.
 
 ### F7-28 "Use plan mode (no file changes) while discussing"
+
 - Kind: over-constraint
 - Severity: low
 - Status: NEW
@@ -311,6 +340,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C. Case against: plan mode is a hard guard against accidental code edits.
 
 ### F7-29 Rules change only at a phase end, but V3 adds rules daily and the skills merge is itself a rule change
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -321,6 +351,7 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 - Pick: C. Case against: the owner's daily V3 updates show the owner prefers changing as they learn.
 
 ### F7-30 V3's "every new skill via /skill-creator with evals first" vs the local edits
+
 - Kind: local-edit
 - Severity: low
 - Status: NEW
@@ -332,31 +363,31 @@ Paths are relative to the repo copy `wt`. "V3/04" means `docs/tools/matt-pocock-
 
 ## Audit of every `- **Clash:**` line (23)
 
-| # | Where | Stated resolution | Correct? | Cite right? | Note |
-|---|---|---|---|---|---|
-| 1 | S01 04-0022 | follow V3 (two fails) | Misframed | Quote exists (implement-spec/SKILL.md:15) | /implement-spec delegating debugging does not contradict "manager takes over": the manager can take over through an Opus subagent, as phase-manager.md:16 does. The real clash is 2 vs 3 fails with CLAUDE.md:24 (F7-01), and that is not named. |
-| 2 | S02 01-0033 | follow V3 | OK | OK (ask-matt/SKILL.md:19) | |
-| 3 | S03 16-0019 | V3 in chat | OK for V3 vs Matt | OK | Leaves CLAUDE.md:45 "2 to 5 questions at once" and speckit-clarify unnamed (F7-09). |
-| 4 | S04 09-0018..0029 | follow V3 | Partly | Range is colour notes, which is fine | Does not say where the decisions go (ADR vs DECISIONS.md, M-N6) (F7-20). |
-| 5 | S04 14-0012 | follow V3 | OK | Weak: 14-0012 is only the heading "#### History". The text is 14-0013 "Looks and rules tried, then removed or replaced." | Cite 14-0013 (and 08-0149 "Never delete a look"). |
-| 6 | S05 13-0074 | V3 for owner pictures | OK | OK | |
-| 7 | S05 08-0149..0154, 15-1375 | follow V3 | OK | OK | |
-| 8 | S06 16-0007 | three lines first, then ketchup | Resolution OK | **Wrong**: says "V3 says every report starts with Status, Time left and Needs you". V3 16-0007 says the three lines come "when a piece of work ends". "Every message" is CLAUDE.md:41. | Same error in notes/P1.md:6 (F7-12). |
-| 9 | S06 04-0040 | follow V3 (Claude Docs) | Incomplete | OK | Contradicts rules/sessions.md:4 `HANDOFF-<task>.md` in the branch (F7-19). |
-| 10 | S11 01-0055 | follow V3 | Partly | OK (tdd/SKILL.md:32) | Writing tests per ticket by Opus need not be "horizontal" across the whole spec. Builder.md:17 still says the builder writes tests (F7-06). Should cite the owner's Q5 of 26 Nov. |
-| 11 | S11 05-0007 | follow V3 | Same as #10 | OK (implement-spec/SKILL.md:31) | |
-| 12 | S11 01-0056 | follow V3 | Misframed | Quote OK (implement/SKILL.md:13) | /implement's local "full suite at the end" and V3's "full checks on every save" (CI) can coexist. The real clash is CLAUDE.md:26 nightly and the measured one-ipad-webkit limit (F7-15). |
-| 13 | S25 16-0011 | follow V3 | OK | OK | |
-| 14 | S27 CLAUDE.md | follow ours | OK | OK (CLAUDE.md:50) | |
-| 15 | S32 04-0038 | follow V3 | Incomplete | OK | V3's home is Claude Docs + Notion. Ours is docs/DECISIONS.md, and METHOD-v2:165 says Notion only with a cost check (F7-20). |
-| 16 | S33 16-0019 | follow V3 | OK | OK (loop-me/SKILL.md:8) | Same gap as #3. |
-| 17 | S37 01-0037 | follow V3 | OK | OK | |
-| 18 | S38 04-0015 | Opus, no effort field | Incomplete | OK | No effort field does not mean medium. Add `effort: medium` to the thermo agents (F7-04). |
-| 19 | S38 04-0048 | removed test always reported | OK | OK (item 4 of 04-0048) | |
-| 20 | S39 04-0048 | local line | OK | **Partly wrong**: "rules change only with the owner's OK" is not in V3 04-0048 (its four hard rules are money, secrets, live changes, tests). It is CLAUDE.md:51 / METHOD M-N4. | Cite CLAUDE.md:51 for that half. |
-| 21 | S40 01-0054 | name it verify-app | OK as a precaution | Unverified claim: "Claude Code has its own /verify". No /verify is in this session's skill list (there is a built-in /run). | Check before relying on it. The rename is harmless either way. |
-| 22 | S42 04-0017 | CLAUDE.md for builds | Incomplete | OK | Readers are not "builds", so the gap stays open (F7-02). |
-| 23 | S45 04-0048 | two left out, "six got a local line" | Count **wrong** | OK | Only **five** principle-* skills carry a local line (experience-first, never-block-on-the-human, redesign-from-first-principles, subtract-before-you-add, test-behavior-not-implementation). LOCAL-CHANGES.md lists 8 files in total, including correct and the two verification skills. |
+| #   | Where                      | Stated resolution                    | Correct?           | Cite right?                                                                                                                                                                            | Note                                                                                                                                                                                                                                                                                     |
+| --- | -------------------------- | ------------------------------------ | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | S01 04-0022                | follow V3 (two fails)                | Misframed          | Quote exists (implement-spec/SKILL.md:15)                                                                                                                                              | /implement-spec delegating debugging does not contradict "manager takes over": the manager can take over through an Opus subagent, as phase-manager.md:16 does. The real clash is 2 vs 3 fails with CLAUDE.md:24 (F7-01), and that is not named.                                         |
+| 2   | S02 01-0033                | follow V3                            | OK                 | OK (ask-matt/SKILL.md:19)                                                                                                                                                              |                                                                                                                                                                                                                                                                                          |
+| 3   | S03 16-0019                | V3 in chat                           | OK for V3 vs Matt  | OK                                                                                                                                                                                     | Leaves CLAUDE.md:45 "2 to 5 questions at once" and speckit-clarify unnamed (F7-09).                                                                                                                                                                                                      |
+| 4   | S04 09-0018..0029          | follow V3                            | Partly             | Range is colour notes, which is fine                                                                                                                                                   | Does not say where the decisions go (ADR vs DECISIONS.md, M-N6) (F7-20).                                                                                                                                                                                                                 |
+| 5   | S04 14-0012                | follow V3                            | OK                 | Weak: 14-0012 is only the heading "#### History". The text is 14-0013 "Looks and rules tried, then removed or replaced."                                                               | Cite 14-0013 (and 08-0149 "Never delete a look").                                                                                                                                                                                                                                        |
+| 6   | S05 13-0074                | V3 for owner pictures                | OK                 | OK                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                          |
+| 7   | S05 08-0149..0154, 15-1375 | follow V3                            | OK                 | OK                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                          |
+| 8   | S06 16-0007                | three lines first, then ketchup      | Resolution OK      | **Wrong**: says "V3 says every report starts with Status, Time left and Needs you". V3 16-0007 says the three lines come "when a piece of work ends". "Every message" is CLAUDE.md:41. | Same error in notes/P1.md:6 (F7-12).                                                                                                                                                                                                                                                     |
+| 9   | S06 04-0040                | follow V3 (Claude Docs)              | Incomplete         | OK                                                                                                                                                                                     | Contradicts rules/sessions.md:4 `HANDOFF-<task>.md` in the branch (F7-19).                                                                                                                                                                                                               |
+| 10  | S11 01-0055                | follow V3                            | Partly             | OK (tdd/SKILL.md:32)                                                                                                                                                                   | Writing tests per ticket by Opus need not be "horizontal" across the whole spec. Builder.md:17 still says the builder writes tests (F7-06). Should cite the owner's Q5 of 26 Nov.                                                                                                        |
+| 11  | S11 05-0007                | follow V3                            | Same as #10        | OK (implement-spec/SKILL.md:31)                                                                                                                                                        |                                                                                                                                                                                                                                                                                          |
+| 12  | S11 01-0056                | follow V3                            | Misframed          | Quote OK (implement/SKILL.md:13)                                                                                                                                                       | /implement's local "full suite at the end" and V3's "full checks on every save" (CI) can coexist. The real clash is CLAUDE.md:26 nightly and the measured one-ipad-webkit limit (F7-15).                                                                                                 |
+| 13  | S25 16-0011                | follow V3                            | OK                 | OK                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                          |
+| 14  | S27 CLAUDE.md              | follow ours                          | OK                 | OK (CLAUDE.md:50)                                                                                                                                                                      |                                                                                                                                                                                                                                                                                          |
+| 15  | S32 04-0038                | follow V3                            | Incomplete         | OK                                                                                                                                                                                     | V3's home is Claude Docs + Notion. Ours is docs/DECISIONS.md, and METHOD-v2:165 says Notion only with a cost check (F7-20).                                                                                                                                                              |
+| 16  | S33 16-0019                | follow V3                            | OK                 | OK (loop-me/SKILL.md:8)                                                                                                                                                                | Same gap as #3.                                                                                                                                                                                                                                                                          |
+| 17  | S37 01-0037                | follow V3                            | OK                 | OK                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                          |
+| 18  | S38 04-0015                | Opus, no effort field                | Incomplete         | OK                                                                                                                                                                                     | No effort field does not mean medium. Add `effort: medium` to the thermo agents (F7-04).                                                                                                                                                                                                 |
+| 19  | S38 04-0048                | removed test always reported         | OK                 | OK (item 4 of 04-0048)                                                                                                                                                                 |                                                                                                                                                                                                                                                                                          |
+| 20  | S39 04-0048                | local line                           | OK                 | **Partly wrong**: "rules change only with the owner's OK" is not in V3 04-0048 (its four hard rules are money, secrets, live changes, tests). It is CLAUDE.md:51 / METHOD M-N4.        | Cite CLAUDE.md:51 for that half.                                                                                                                                                                                                                                                         |
+| 21  | S40 01-0054                | name it verify-app                   | OK as a precaution | Unverified claim: "Claude Code has its own /verify". No /verify is in this session's skill list (there is a built-in /run).                                                            | Check before relying on it. The rename is harmless either way.                                                                                                                                                                                                                           |
+| 22  | S42 04-0017                | CLAUDE.md for builds                 | Incomplete         | OK                                                                                                                                                                                     | Readers are not "builds", so the gap stays open (F7-02).                                                                                                                                                                                                                                 |
+| 23  | S45 04-0048                | two left out, "six got a local line" | Count **wrong**    | OK                                                                                                                                                                                     | Only **five** principle-* skills carry a local line (experience-first, never-block-on-the-human, redesign-from-first-principles, subtract-before-you-add, test-behavior-not-implementation). LOCAL-CHANGES.md lists 8 files in total, including correct and the two verification skills. |
 
 Missing clash lines (no `Clash:` line exists, but a real clash does): F7-05 Fable, F7-08 30K tokens, F7-10 the ask list, F7-21 artifacts, F7-24 design system, F7-26 confirm sheet, F7-27 M-N7. None of the combined workflow's clash lines compares V3 with CLAUDE.md, except S27 and S42.
 
@@ -373,6 +404,7 @@ Missing clash lines (no `Clash:` line exists, but a real clash does): F7-05 Fabl
 - P1.md:28 (S39): cites 04-0048 for "rules change only with the owner's OK". **Wrong cite** (CLAUDE.md:51).
 
 ## Severity count
+
 High 12 (F7-00, 01, 05, 06, 08, 09, 10, 15, 19, 20, 21, 24). Medium 12 (F7-02, 03, 07, 11, 12, 16, 18, 22, 25, 26, 27, 29). Low 7 (F7-04, 13, 14, 17, 23, 28, 30). Total 31 findings. Clash-line audit: 23 lines; 2 wrong quotes or cites (#8, #20), 1 wrong count (#23), 1 weak cite (#5), 1 unverified claim (#21), 7 misframed or incomplete (#1, 4, 9, 12, 15, 18, 22). P1.md: 3 wrong facts and 1 unverified; README counts correct.
 
-Checked: CLAUDE.md, rules/architecture.md, building.md, global.md, phase-end.md, planning.md, quality.md, scalability.md, security.md, sessions.md, testing.md, docs/METHOD-v2.md, AGENTS.md, docs/HOW-WE-BUILD.md, .claude/agents/builder.md, phase-manager.md, reviewer.md, thermo-*.md (front matter), V3 01, 02, 03, 04, 05, 06, 07, 16 (full), 13 (lines 1 to 60 and 100 to 125), 08/12/14 (grepped), docs/plans/rule-changes-2026-11-26.md, docs/combined-workflow/README.md, all 23 Clash lines, notes/P1.md, docs/tools/pstack/LOCAL-CHANGES.md; skill files spot-checked for quotes: implement-spec, ask-matt, grilling, domain-modeling (+ADR-FORMAT), prototype (+UI.md), handoff, claude-handoff, tdd, implement, wait-what, git-guardrails-claude-code, chief-of-staff, loop-me, correct, ketchup, thermos, speckit-clarify, speckit-implement, the five principle-* local lines, create/maintain-verification-skill.
+Checked: CLAUDE.md, rules/architecture.md, building.md, global.md, phase-end.md, planning.md, quality.md, scalability.md, security.md, sessions.md, testing.md, docs/METHOD-v2.md, AGENTS.md, docs/HOW-WE-BUILD.md, .claude/agents/builder.md, phase-manager.md, reviewer.md, thermo-_.md (front matter), V3 01, 02, 03, 04, 05, 06, 07, 16 (full), 13 (lines 1 to 60 and 100 to 125), 08/12/14 (grepped), docs/plans/rule-changes-2026-11-26.md, docs/combined-workflow/README.md, all 23 Clash lines, notes/P1.md, docs/tools/pstack/LOCAL-CHANGES.md; skill files spot-checked for quotes: implement-spec, ask-matt, grilling, domain-modeling (+ADR-FORMAT), prototype (+UI.md), handoff, claude-handoff, tdd, implement, wait-what, git-guardrails-claude-code, chief-of-staff, loop-me, correct, ketchup, thermos, speckit-clarify, speckit-implement, the five principle-_ local lines, create/maintain-verification-skill.

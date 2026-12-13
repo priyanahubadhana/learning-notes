@@ -3,6 +3,7 @@
 Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each (no reference, script or agent files in their folders).
 
 ### Several competing prototypes vs "artifact first, owner approves one, no new UI where one is approved"
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -13,6 +14,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: C with A's line, because comparing options really is better for architecture, and for UI it fits V3 "show clearly different options". Case against: three prototypes cost three times the tokens on every "novel" choice.
 
 ### Three skills do "build several designs and compare"
+
 - Kind: duplicate
 - Severity: low
 - Status: NEW
@@ -23,6 +25,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: A, because the principle loads by itself and Matt's skills hold the method. Case against: one more local edit to keep in step with upstream.
 
 ### experience-first: the local line does not reach the description, and two more lines clash
+
 - Kind: local-edit
 - Severity: medium
 - Status: ALREADY-LISTED (S45, "shipping less") for the main clash; the gaps below are NEW
@@ -33,6 +36,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: A, because it is a small edit that closes the gap where Claude actually reads first. Case against: changing upstream descriptions makes later updates harder to merge.
 
 ### laziness-protocol says "Bias toward deletion" with no local line
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW (S45 names other principles only)
@@ -43,6 +47,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: A, because the core idea (small diffs, no needless layers) is good and the line removes the only risk. Case against: one more local edit.
 
 ### laziness-protocol "minimize the diff" vs redesign-from-first-principles "redesign, don't bolt on"
+
 - Kind: skill-vs-skill
 - Severity: medium
 - Status: NEW
@@ -53,6 +58,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: A, because our scope freeze already says a part builds only what it lists, so the smallest diff is the default and a redesign is a planned task. Case against: small diffs over time can pile up the "bolted on" design that the other skill warns about.
 
 ### never-block-on-the-human: the local line misses several "ask the owner" cases
+
 - Kind: local-edit
 - Severity: medium
 - Status: ALREADY-LISTED (S45, "asking less") for the clash; the gaps are NEW
@@ -63,6 +69,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: B, because a pointer does not go stale when the list changes. Case against: a pointer is easier to skip than a written list.
 
 ### never-block "proceed, don't ask" vs the owner's coaching rule
+
 - Kind: over-constraint
 - Severity: medium
 - Status: NEW
@@ -73,6 +80,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: A, because one line keeps both behaviours and removes the mixed signal. Case against: the description is already narrow, so the risk may be small.
 
 ### never-block "log it and fix it in the next round" vs stop the line and "scenario before code"
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -83,6 +91,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: A, because these are hard rules (stop the line, M-N3). Case against: none worth naming.
 
 ### encode-lessons-in-structure: a new lint or check, and dropping instruction text, is a rule change
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW (the related /correct clash is ALREADY-LISTED in S39)
@@ -93,6 +102,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: A, because it keeps the skill's good idea and the owner's control. Case against: lessons wait up to two weeks before they block anything.
 
 ### Four principle bodies are short in the port (corrected: they are the same as upstream, which shortened them itself, upstream CHANGES.md line 407); one is visibly broken
+
 - Kind: local-edit
 - Severity: low
 - Status: NEW (noted in `docs/tools/pstack/LOCAL-CHANGES.md:35` as a watch-out, not as a clash)
@@ -103,6 +113,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Corrected after the check: upstream has the same short bodies (upstream CHANGES.md line 407), so there is nothing to restore; the rule lives in the one-line description by pstack's own choice. Original pick, kept for the record: A, because a skill that reads as a fragment invites guessing. Case against: the full text may carry more poteto-mode references and clashes.
 
 ### guard-the-context-window "route bulk to subagents": Haiku, M-N7 and fan-out cost
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW for this skill (the V3 "readers on Haiku" clash is ALREADY-LISTED in S42)
@@ -113,6 +124,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: A, because the owner's rule is explicit and V3 already conflicts with it (S42). Case against: Haiku readers are cheaper; the owner may want B for pure reading.
 
 ### guard-the-context-window overlaps our "Windows" rule, and V3 gives a different limit
+
 - Kind: duplicate
 - Severity: low
 - Status: NEW
@@ -123,6 +135,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: A, because the skill still helps outside builds. Case against: two sources on one topic can drift.
 
 ### minimize-reader-load (and Matt's DEEPENING) say to inline one-caller adapters; our architecture keeps them on purpose
+
 - Kind: rule-clash
 - Severity: high
 - Status: NEW
@@ -133,6 +146,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: A, because these seams are a written architecture decision, not an accident. Case against: some service wrappers may truly be pure forwarding; A protects those too.
 
 ### fix-root-causes "find every place with the same fault" vs a builder's brief and scope
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW
@@ -143,6 +157,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: A plus C, because it keeps the root-cause habit without breaking briefs. Case against: a slower fix for a known bug.
 
 ### fix-root-causes overlaps Matt's diagnosing-bugs and V3 "5 whys"
+
 - Kind: duplicate
 - Severity: low
 - Status: NEW
@@ -153,6 +168,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: A, because each adds something. Case against: one more cross-link to keep up.
 
 ### foundational-thinking "scaffold first, after removing dead code" vs the phase page and frozen files
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW
@@ -163,6 +179,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: A, because Pencil code behind its switches looks dead and is not. Case against: one more local edit.
 
 ### redesign-from-first-principles: "read all affected files" and "propagate through rationale sections"
+
 - Kind: rule-clash
 - Severity: medium
 - Status: NEW (its local line covers features, scope and replan only)
@@ -173,6 +190,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: A, because history and spec-first are hard rules. Case against: longer local lines dilute the upstream text.
 
 ### model-the-domain duplicates two other principles and shares a name with Matt's domain-modeling
+
 - Kind: duplicate
 - Severity: low
 - Status: NEW
@@ -183,6 +201,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: A, because each has a different trigger and they are short. Case against: more skill descriptions in every session's context.
 
 ### explain-the-number "across trials and models" can mean running Haiku or Fable
+
 - Kind: rule-clash
 - Severity: low
 - Status: NEW
@@ -193,6 +212,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: C, because the case is rare and the owner rules already cover it. Case against: an eval run could slip into Haiku without anyone noticing.
 
 ### prove-it-works is stricter than our "red first", and that is better
+
 - Kind: over-constraint
 - Severity: low
 - Status: NEW
@@ -203,6 +223,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Pick: B now, A at the phase end (rules change only then). Case against: until then two texts say slightly different things.
 
 ### The principle skills are hidden from the slash menu, but the combined workflow lists them as slash commands
+
 - Kind: auto-load
 - Severity: low
 - Status: NEW

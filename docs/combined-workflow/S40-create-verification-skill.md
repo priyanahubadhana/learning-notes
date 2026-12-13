@@ -11,7 +11,7 @@
 
 - **Fit:** V3 asks for /verify: the AI runs the checks and shows proof before "done" ([01-0054](S12-mp-code-review/01-review-steps.md#b01-0054), [01-0059](S12-mp-code-review/01-review-steps.md#b01-0059)). /create-verification-skill writes that skill for this app once (launch, drive like a user, screenshot); /maintain-verification-skill keeps it true before each release.
 - **Plain:** A test drive script, written once and checked before each sale.
-- **Clash:** [01-0054](S12-mp-code-review/01-review-steps.md#b01-0054) V3 calls it /verify / Claude Code has its own /verify → local line: the generated skill is named verify-app; owner decides the final name.
+- **Clash:** [01-0054](S12-mp-code-review/01-review-steps.md#b01-0054) V3 calls it /verify / Claude Code has its own /verify → owner decided (13 Dec, conflicts audit Part 3): the generated skill is named `verify`; it replaces Claude Code's bundled /verify at the repo root on purpose.
 
 <sub>Note from ticket P1.</sub>
 

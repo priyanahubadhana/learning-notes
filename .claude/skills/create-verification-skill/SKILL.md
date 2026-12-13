@@ -3,7 +3,7 @@ name: create-verification-skill
 description: "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for this repo\", \"make a driver skill for this repo\", or when a project has no scripted way to prove UI/CLI/service behavior."
 ---
 
-**In this project (local line):** name the generated skill `verify`, as pstack and plan 1M-05 do; at our repo root it replaces Claude Code's bundled /verify on purpose (owner, 13 Dec, conflicts audit Part 3). Build it to plan 1M-05's recipe: dev server, Test notebook seed, the spec's scenario ids, result JSON. A PR or push goes to our own branch, never main.
+**In this project (local line):** name the generated skill `verify-app`, never `verify`: Claude Code's bundled /verify stays untouched, and ours runs after it (`/verify /verify-app <what changed>`). Owner, 13 Dec, conflicts audit Part 3: never change or replace a Claude Code built-in; add our own skill on top. Build it to plan 1M-05's recipe: dev server, Test notebook seed, the spec's scenario ids, result JSON. Teach Claude's /run and /verify how to start the app with their own /run-skill-generator (it records `.claude/skills/run-<name>/` and replaces nothing). Never keep a `.claude/skills/verify/` folder at the repo root: it would replace the bundled /verify. A PR or push goes to our own branch, never main.
 
 # Create a verification skill
 

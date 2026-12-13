@@ -44,9 +44,16 @@ Rule for this file: an item already answered in D is not asked again. It is save
 - **Case against Day as default:** The hybrid is meant to feel like Obsidian, which opens dark; starting on Day may make it feel like the old app.
 - _In simple words:_ Everyone starts on white pages. You switch to dark yourself, from the rail, Settings or the command palette.
 
+### Item 3 follow-up · Night theme look
+
+- **Answer (owner, 13 Dec, typed: "choose the one we already answered"):** Night takes the owner's Mac-style look already chosen in the Design Rulebook: two charcoals, main area about #1E1E1E, a lighter side bar, not pure black and not purple-black. Graphite's colours already match it, so Night uses them. Not built yet: a token change in `src/design/tokens.css` plus a line in `docs/design/system.md`, done on its own branch with the contrast tests first.
+- **Not yet decided:** whether Graphite stays as a separate theme once Night has the same colours (it would be a near copy).
+- **Case against:** The Night colours change for every screen, so the contrast tests and the dark-look screenshots must be re-run (pen colours, reading mode's own Night setting, recall cards). The rule lives today only in the Design Rulebook doc, not in the repo; until it is written into `docs/design/system.md`, a builder following the repo would keep the old Night.
+- _In simple words:_ The dark room gets painted in the colour you already picked. We then check that every pen and every card still shows up on it.
+
 ## Still open (not in D)
 
-- Item 3 follow-up · Night theme look: the app's Night (#0f0e13, near black, purple tint) does not match the owner's Mac-style charcoals; Graphite does. Asked 13 Dec.
+- Item 3 follow-up, last piece · Keep Graphite as a separate theme once Night uses its colours, or drop it.
 - Item 6 · Open UI items: need the owner's eyes in the app (side panel at iPad width, toast over the status bar, "Plugins 0", "Saved" chip at 1200 px, slow graph, 2 of 9 Excalidraw fonts).
 - Item 7 · Not testable in the cloud: iPad/WebKit and the full browser set, on the owner's PC or iPad.
 - Item 8 · Reuse the workflow in the video editor. The audit says "works in any repo" is unproven and Spec Kit was not run end to end.

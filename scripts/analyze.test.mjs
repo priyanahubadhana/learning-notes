@@ -285,11 +285,15 @@ describe('analyze check 7: part card labels', () => {
 
   it('a code file that does not exist must say (planned), and only on a Draft or Confirmed card', () => {
     expect(
-      labelFails({ 'demo.md': card({ code: '`src/design/parts/Demo.tsx`' }) })[0],
-    ).toMatch(/src\/design\/parts\/Demo\.tsx does not exist; mark it "\(planned\)"/)
-    expect(
-      labelFails({ 'demo.md': card({ status: 'Built' }) })[0],
-    ).toMatch(/is still "\(planned\)" but the card says Built/)
+      labelFails({
+        'demo.md': card({ code: '`src/design/parts/Demo.tsx`' }),
+      })[0],
+    ).toMatch(
+      /src\/design\/parts\/Demo\.tsx does not exist; mark it "\(planned\)"/,
+    )
+    expect(labelFails({ 'demo.md': card({ status: 'Built' }) })[0]).toMatch(
+      /is still "\(planned\)" but the card says Built/,
+    )
   })
 
   it('a code file that exists passes without (planned)', () => {
@@ -314,28 +318,28 @@ describe('analyze check 7: part card labels', () => {
     ])
   })
 
-  it('a label that disagrees with the card\'s own table fails', () => {
+  it("a label that disagrees with the card's own table fails", () => {
     expect(
       labelFails({
         'demo.md': card({ tableCode: '`src/design/parts/Other.tsx`' }),
       })[0],
-    ).toMatch(/"Code" says src\/design\/parts\/Demo\.tsx but the table says src\/design\/parts\/Other\.tsx/)
+    ).toMatch(
+      /"Code" says src\/design\/parts\/Demo\.tsx but the table says src\/design\/parts\/Other\.tsx/,
+    )
     expect(
       labelFails({ 'demo.md': card({ tableUsedBy: '[x.md](../x.md)' }) })[0],
     ).toMatch(/"Used by" says demo\.md but the table says x\.md/)
   })
 
   it('a second card for the same piece of code fails', () => {
-    expect(
-      labelFails({ 'demo.md': card(), 'demo-copy.md': card() }),
-    ).toEqual([
+    expect(labelFails({ 'demo.md': card(), 'demo-copy.md': card() })).toEqual([
       'docs/features/parts/demo.md: src/design/parts/Demo.tsx already has a card (docs/features/parts/demo-copy.md); one piece, one card',
     ])
   })
 
   it('the template is not checked', () => {
-    expect(labelFails({ '_TEMPLATE-part.md': '# Part card: <Part name>\n' })).toEqual(
-      [],
-    )
+    expect(
+      labelFails({ '_TEMPLATE-part.md': '# Part card: <Part name>\n' }),
+    ).toEqual([])
   })
 })

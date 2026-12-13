@@ -262,8 +262,7 @@ export function checkLabels(root = ROOT) {
       const m = line.match(/^>\s*\*\*(Does|Code|Used by):\*\*\s*(.*)$/)
       if (m && !(m[1] in label)) label[m[1]] = m[2].trim()
     }
-    for (const k of LABEL)
-      if (!label[k]) fail(`label line "${k}" is missing`)
+    for (const k of LABEL) if (!label[k]) fail(`label line "${k}" is missing`)
     const head = parsePage(md, 'part').header
     const status = (head['Status'] ?? '').trim().split(/[\s(]/)[0]
     if (label['Code']) {
@@ -340,7 +339,12 @@ export function analyze(root = ROOT) {
     else computed = word === 'Confirmed' ? 'Confirmed' : 'Draft'
     rows.push({ name, kind, header: word || '?', computed, failed })
   }
-  return { rows, skipped, ratchet: checkRatchet(root), labels: checkLabels(root) }
+  return {
+    rows,
+    skipped,
+    ratchet: checkRatchet(root),
+    labels: checkLabels(root),
+  }
 }
 
 function table(headers, rows) {

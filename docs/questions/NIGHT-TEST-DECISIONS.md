@@ -36,9 +36,17 @@ Rule for this file: an item already answered in D is not asked again. It is save
 - **Case against:** It adds a step before the next feature. The test needs the owner's PC or iPad (the cloud cannot time an iPad), and until it is done any new feature in the copy fails the size check.
 - _In simple words:_ The app's bag is almost full. We weigh what is inside before we buy a bigger bag or take books out.
 
+### Item 3 · Graphite as default theme
+
+- **Answer (already decided, owner, 22 Nov 2026, Q14; checked 13 Dec):** Day is the default for everyone; it does not follow the device and is not Night (`docs/design/system.md` line 41). Graphite stays a choice in the theme list. The night test's ticket 01 ("Graphite default in the sandbox") and its reason ("a test pins Day") were both wrong; the real reason is the owner's 22 Nov answer.
+- **Checked 13 Dec:** the theme can be switched in three places: the Day/Night button on the rail (flips Day and Night only, never Graphite), the theme list in Settings (Day, Night, Sepia, Graphite), and the command palette ("Switch theme").
+- **Checked 13 Dec:** the owner's stated dark look (Design Rulebook) is the Mac-style mix of two charcoals (main area about #1E1E1E, lighter side bar), not pure black. Graphite matches it (#1e1e1e main, #262626 surfaces). The app's Night theme does not (#0f0e13, near black with a purple tint). This is not yet written in the repo; see the open follow-up below.
+- **Case against Day as default:** The hybrid is meant to feel like Obsidian, which opens dark; starting on Day may make it feel like the old app.
+- _In simple words:_ Everyone starts on white pages. You switch to dark yourself, from the rail, Settings or the command palette.
+
 ## Still open (not in D)
 
-- Item 3 · Graphite as default theme. Pick: keep Day, offer Graphite. The audit says the old reason is wrong: no test pins Day.
+- Item 3 follow-up · Night theme look: the app's Night (#0f0e13, near black, purple tint) does not match the owner's Mac-style charcoals; Graphite does. Asked 13 Dec.
 - Item 6 · Open UI items: need the owner's eyes in the app (side panel at iPad width, toast over the status bar, "Plugins 0", "Saved" chip at 1200 px, slow graph, 2 of 9 Excalidraw fonts).
 - Item 7 · Not testable in the cloud: iPad/WebKit and the full browser set, on the owner's PC or iPad.
 - Item 8 · Reuse the workflow in the video editor. The audit says "works in any repo" is unproven and Spec Kit was not run end to end.

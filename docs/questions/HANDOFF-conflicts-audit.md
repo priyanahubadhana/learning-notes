@@ -18,6 +18,15 @@ One best rule book and one best skill set, merged from the owner's method (CLAUD
 - Before asking about a workflow change (owner, 13 Dec; our rules, skills, checks, hooks, templates, the way we build; not everyday app work): check pstack, Matt, Anthropic and our own goals, guidelines and approved answers deeply first; bring only a change that is still needed; most questions turned out unnecessary.
 - New account (owner, 10 Dec): the next chat may be on another Claude account; it needs GitHub connected to the same GitHub user (priyanahubadhana).
 
+## Tenth chat (13 Dec, evening): what happened, read first
+
+- **Night-test learnings done.** All 8 retro lessons and all 15 findings that only the full log (`SKILL-TEST-LOG.md`) had are settled; answers in the README "Owner's answers" (newest entries at its end), the status list under "Night-test findings missed by the retro" below. New answers: findings 1 to 4 and lessons 1 and 5 (after a fact check); everything else was already covered by approved answers.
+- **verify-app fix done** on `claude/handoff-split-s05-s12-fquvve` (commit 21ac4c2, owner's yes).
+- **New owner rules:** check first before any workflow change (README "Owner's way of working from now on"); "learn everything" means learn and find the best solution, not a yes to every rule.
+- **Unanswered, ask first in the next chat:** open a pull request so this branch and `claude/night-test-decisions` reach main? Main does not have today's work yet; a pull request only offers the changes, nothing merges without the owner's click, notes only.
+- **On hold, not skipped:** `NIGHT-TEST-DECISIONS.md` "On hold" (branch `claude/night-test-decisions`): items that wait for the owner's PC or iPad, the one rule book, or the D11 design. Nothing there can be answered now.
+- **Next:** the owner's order of work below: the video editor, then the Skill Lab, branch clean-up, and last the one rule book. The D11 design is later.
+
 ## Ninth chat (13 Dec): what happened, read first
 
 - **All ten points answered** (README "Point 1" to "Point 10"), plus the last two questions (Q1: every wrong wording fixed, pstack's way; Q2: pull requests opened) and **Part 3 complete** (our own `/explain` skill, merged as #103; the checker is `verify-app`, run after Claude Code's untouched /verify, automatically on every ticket).
@@ -91,7 +100,7 @@ What it means for the work: no recorded answer is reversed, but the sheet is not
 
 ## Pending (rewritten 13 Dec, ninth chat; D23 closed by Point 8, all ten points answered)
 
-1. **Part 3** (the only open decision): the name `verify`; add /explain. Ask it on a questionnaire page (Point 10).
+1. **Part 3**: done (ninth chat: `verify-app`, /explain merged as #103; tenth chat: the verify-app copy fixed).
 2. **The D11 follow-up**: an in-depth design of the merged build skill, shown to the owner before any edit; ask the yes on size first (about 70,000 to 90,000 tokens). pstack's sources: github.com/michael-denyer/pstack-claude, poteto-mode playbooks/feature.md and multi-phase-plan.md, and the separate swarm skill (`skills/swarm/SKILL.md`; there is no playbooks/swarm.md); swarm is kept for coverage and races, not feature builds (README D11).
 3. Small yeses (4): the hook so the builder cannot change the reviewer's tests (Point 3 replaced D4's "Opus's tests"); the extra push-guard blocks (D22: four new ones per research-a line 116: git checkout -- ., git checkout ., git stash drop, git stash clear; research prefers deny rules in .claude/settings.json to a new hook); the Bash matcher so the test guard also sees shell deletes (R2 rule 1); the mechanism for R3 (skillOverrides or disable-model-invocation).
 4. Raise once, never re-argue (1): D14 lessons wiki vs one home. (D17 is settled by Point 6.)

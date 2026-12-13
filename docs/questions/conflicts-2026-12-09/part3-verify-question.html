@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Part 3: the name verify</title>
+    <meta
+      name="claude:search"
+      content="A one-question worksheet for the Learning Notes conflicts audit: what to name the project's verification skill. It retells the goal, gives the exact question, a first-grader story with an app example, a large picture of who writes the skill and which name wins, five options (our current way, Matt, pstack, Anthropic, Claude's pick) and a voice answer box."
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap"
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: light-dark(#f7f3ea, #14161c);
+        --card: light-dark(#fffdf8, #1d2028);
+        --ink: light-dark(#1f1d1a, #ece8df);
+        --soft: light-dark(#5d584f, #b5b0a6);
+        --line: light-dark(#d9d2c3, #353944);
+        --acc: light-dark(#2f6fe4, #7fa8ff);
+        --accs: light-dark(#e3ecfc, #22304d);
+        --ok: light-dark(#2f7d4f, #7fd1a0);
+      }
+      :root[data-theme='light'] {
+        color-scheme: light;
+      }
+      :root[data-theme='dark'] {
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+        min-width: 0;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          17px/1.6 'Atkinson Hyperlegible',
+          system-ui,
+          sans-serif;
+        overflow-x: clip;
+      }
+      main {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 28px 16px 90px;
+      }
+      h1 {
+        font-size: clamp(30px, 5vw, 44px);
+        line-height: 1.08;
+        margin: 0 0 10px;
+      }
+      h2 {
+        font-size: clamp(24px, 4vw, 30px);
+        line-height: 1.2;
+        margin: 4px 0 14px;
+      }
+      h3 {
+        font-size: 16px;
+        margin: 22px 0 8px;
+        color: var(--acc);
+        font-weight: 700;
+      }
+      p {
+        margin: 0 0 10px;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <style>
+        .lead {
+          color: var(--soft);
+          max-width: 64ch;
+        }
+      </style>
+      <h1>Part 3: what do we call the app checker?</h1>
+      <p class="lead">
+        The last small question of the audit. My pick is already ticked. Change
+        it if you like, talk in the box (Wispr Flow works there), then press
+        Copy answer and paste into the chat.
+      </p>
+
+      <style>
+        .q {
+          background: var(--card);
+          border: 1px solid var(--line);
+          border-radius: 18px;
+          padding: 22px;
+          margin: 0 0 26px;
+        }
+        .num {
+          display: inline-block;
+          background: var(--acc);
+          color: #fff;
+          border-radius: 999px;
+          padding: 2px 12px;
+          font-size: 14px;
+          font-weight: 700;
+        }
+        .own {
+          border-left: 4px solid var(--acc);
+          padding: 4px 0 4px 14px;
+        }
+        .ste {
+          font-size: 15px;
+          background: var(--bg);
+          border: 1px solid var(--line);
+          border-radius: 12px;
+          padding: 12px 14px;
+        }
+        .kid {
+          background: var(--accs);
+          border-radius: 14px;
+          padding: 14px 16px;
+          font-size: 18px;
+        }
+        .pic {
+          border: 1px solid var(--line);
+          border-radius: 14px;
+          padding: 12px;
+          background: var(--bg);
+          overflow-x: auto;
+        }
+        .pic svg {
+          width: 100%;
+          min-width: 660px;
+          height: auto;
+          display: block;
+        }
+        .opts {
+          display: grid;
+          gap: 12px;
+        }
+        .opt {
+          display: block;
+          border: 2px solid var(--line);
+          border-radius: 14px;
+          padding: 14px 16px;
+          cursor: pointer;
+          background: var(--card);
+        }
+        .opt:has(input:checked) {
+          border-color: var(--acc);
+          background: var(--accs);
+        }
+        .opt input {
+          margin-right: 8px;
+          width: 20px;
+          height: 20px;
+          vertical-align: -4px;
+          accent-color: var(--acc);
+        }
+        .who {
+          display: inline-block;
+          font-size: 13px;
+          font-weight: 700;
+          border: 1px solid var(--line);
+          border-radius: 999px;
+          padding: 1px 9px;
+          margin-left: 6px;
+          color: var(--soft);
+        }
+        .pick {
+          background: var(--ok);
+          color: #fff;
+          border-color: var(--ok);
+        }
+        .opt b {
+          font-size: 18px;
+        }
+        .row {
+          display: grid;
+          grid-template-columns: 7em 1fr;
+          gap: 4px 10px;
+          margin-top: 8px;
+          font-size: 15px;
+        }
+        .row dt {
+          color: var(--soft);
+          font-weight: 700;
+        }
+        .row dd {
+          margin: 0;
+        }
+        textarea {
+          width: 100%;
+          min-height: 120px;
+          font:
+            16px/1.5 'Atkinson Hyperlegible',
+            sans-serif;
+          color: var(--ink);
+          background: var(--bg);
+          border: 1.5px solid var(--line);
+          border-radius: 12px;
+          padding: 12px;
+        }
+        textarea:focus,
+        .opt:focus-within,
+        button:focus {
+          outline: 3px solid var(--acc);
+          outline-offset: 2px;
+        }
+        @media (max-width: 560px) {
+          .row {
+            grid-template-columns: 1fr;
+          }
+        }
+      </style>
+
+      <section class="q" id="q1">
+        <span class="num">Question 1 of 1</span>
+        <h2>
+          The skill that opens our app and checks it: "verify" or "verify-app"?
+        </h2>
+
+        <h3>1 · What you want, in my own words</h3>
+        <p class="own">
+          You want one checker that really opens the app and proves a change
+          works, with one clear name everybody uses, so that typing it always
+          runs our checker and never a different one by surprise.
+        </p>
+
+        <h3>2 · The exact question (STE)</h3>
+        <p class="ste">
+          Decide the name of the project verification skill (plan 1M-05: dev
+          server, seed, drive the spec's scenario ids, result JSON). Today no
+          such skill exists yet. Plan 1M-05 and V3 name it `verify`
+          (`.claude/skills/verify/SKILL.md`). pstack's create-verification-skill
+          writes `.claude/skills/verify/` with `name: verify`; our copy adds a
+          local line "name the generated skill `verify-app`, not `verify`, so it
+          does not replace Claude Code's built-in /verify", while its body still
+          writes `verify/` on three lines. Claude Code has a bundled /verify;
+          Anthropic's skills page (read 13 Dec) says /verify writes what worked
+          to `.claude/skills/verify/SKILL.md` at the repo root, and "At the repo
+          root, the recorded skill replaces the bundled `/verify`." The audit
+          README's line "the rename's reason was not right" is wrong: the
+          built-in /verify is real; the question is whether replacing it is
+          good.
+        </p>
+
+        <h3>3 · The simple story</h3>
+        <p class="kid">
+          When the tags feature is built, Claude types <b>/verify</b>. A helper
+          opens the app, makes a page in the Test notebook, adds a tag, and
+          checks the tag shows up in search. Then it writes "pass" with
+          proof.<br /><br />Claude Code already comes with its own helper called
+          /verify. It is a stranger to our app, so it has to <i>guess</i> how to
+          start it. Ours knows our app by heart. If both have the same name,
+          ours wins and the stranger steps aside. If ours is called
+          "verify-app", both stay, and someone has to remember which one to
+          type.
+        </p>
+
+        <h3>4 · The picture</h3>
+        <div class="pic">
+          <svg
+            viewBox="0 0 900 520"
+            role="img"
+            aria-label="Who writes a skill named verify, and which helper runs when Claude types /verify under each name"
+          >
+            <defs>
+              <marker
+                id="a"
+                viewBox="0 0 10 10"
+                refX="9"
+                refY="5"
+                markerWidth="8"
+                markerHeight="8"
+                orient="auto"
+              >
+                <path d="M0 0L10 5L0 10z" fill="currentColor" />
+              </marker>
+            </defs>
+            <g
+              font-family="Atkinson Hyperlegible,sans-serif"
+              fill="currentColor"
+            >
+              <text x="20" y="30" font-size="20" font-weight="700">
+                Who says what name
+              </text>
+              <g font-size="16">
+                <rect
+                  x="20"
+                  y="44"
+                  width="200"
+                  height="74"
+                  rx="12"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <text x="34" y="70" font-weight="700">Your plan 1M-05, V3</text>
+                <text x="34" y="96">"verify"</text>
+                <rect
+                  x="236"
+                  y="44"
+                  width="200"
+                  height="74"
+                  rx="12"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <text x="250" y="70" font-weight="700">pstack (original)</text>
+                <text x="250" y="96">"verify"</text>
+                <rect
+                  x="452"
+                  y="44"
+                  width="200"
+                  height="74"
+                  rx="12"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <text x="466" y="70" font-weight="700">
+                  Anthropic's /verify
+                </text>
+                <text x="466" y="96">saves to "verify"</text>
+                <rect
+                  x="668"
+                  y="44"
+                  width="212"
+                  height="74"
+                  rx="12"
+                  fill="none"
+                  stroke="#b8322a"
+                  stroke-width="2.5"
+                />
+                <text x="682" y="70" font-weight="700">
+                  Our pstack copy note
+                </text>
+                <text x="682" y="96" fill="#b8322a">
+                  "verify-app" (odd one)
+                </text>
+              </g>
+              <text x="20" y="168" font-size="20" font-weight="700">
+                What happens when Claude types /verify
+              </text>
+              <rect
+                x="20"
+                y="186"
+                width="420"
+                height="300"
+                rx="14"
+                fill="none"
+                stroke="#2f6fe4"
+                stroke-width="3"
+              />
+              <text
+                x="40"
+                y="218"
+                font-size="19"
+                font-weight="700"
+                fill="#2f6fe4"
+              >
+                Named "verify"
+              </text>
+              <rect
+                x="40"
+                y="236"
+                width="170"
+                height="58"
+                rx="10"
+                fill="none"
+                stroke="currentColor"
+              />
+              <text x="54" y="262" font-size="16" font-weight="700">
+                /verify
+              </text>
+              <text x="54" y="282" font-size="14">typed by Claude</text>
+              <path
+                d="M212 265h40"
+                stroke="currentColor"
+                stroke-width="2.5"
+                marker-end="url(#a)"
+              />
+              <rect
+                x="256"
+                y="230"
+                width="166"
+                height="70"
+                rx="10"
+                fill="none"
+                stroke="#2f6fe4"
+                stroke-width="2"
+              />
+              <text x="268" y="256" font-size="16" font-weight="700">
+                Our checker
+              </text>
+              <text x="268" y="278" font-size="14">knows our app</text>
+              <text x="40" y="336" font-size="16">
+                Built-in /verify steps aside
+              </text>
+              <text x="40" y="360" font-size="16">
+                (Anthropic designed it this way)
+              </text>
+              <text x="40" y="400" font-size="16" fill="#2f7d4f">
+                ✓ one name, one checker
+              </text>
+              <text x="40" y="426" font-size="16" fill="#2f7d4f">
+                ✓ matches plan, pstack, Anthropic
+              </text>
+              <text x="40" y="452" font-size="16" fill="#b8322a">
+                ✗ built-in /verify not reachable here
+              </text>
+              <rect
+                x="460"
+                y="186"
+                width="420"
+                height="300"
+                rx="14"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              />
+              <text x="480" y="218" font-size="19" font-weight="700">
+                Named "verify-app"
+              </text>
+              <rect
+                x="480"
+                y="236"
+                width="150"
+                height="58"
+                rx="10"
+                fill="none"
+                stroke="currentColor"
+              />
+              <text x="494" y="262" font-size="16" font-weight="700">
+                /verify
+              </text>
+              <text x="494" y="282" font-size="14">typed by Claude</text>
+              <path
+                d="M632 265h40"
+                stroke="currentColor"
+                stroke-width="2.5"
+                marker-end="url(#a)"
+              />
+              <rect
+                x="676"
+                y="230"
+                width="190"
+                height="70"
+                rx="10"
+                fill="none"
+                stroke="#b8322a"
+                stroke-width="2"
+              />
+              <text x="688" y="256" font-size="16" font-weight="700">
+                Built-in stranger
+              </text>
+              <text x="688" y="278" font-size="14">guesses how to start</text>
+              <text x="480" y="336" font-size="16">
+                Our checker only runs if
+              </text>
+              <text x="480" y="360" font-size="16">
+                someone types /verify-app
+              </text>
+              <text x="480" y="400" font-size="16" fill="#2f7d4f">
+                ✓ built-in /verify still there
+              </text>
+              <text x="480" y="426" font-size="16" fill="#b8322a">
+                ✗ two names, easy to mix up
+              </text>
+              <text x="480" y="452" font-size="16" fill="#b8322a">
+                ✗ plan 1M-05 and V3 must change
+              </text>
+            </g>
+          </svg>
+        </div>
+
+        <h3>5 · Your choice (my pick is ticked)</h3>
+        <div class="opts">
+          <label class="opt"
+            ><input type="radio" name="q1" value="Our current way" /><b
+              >Our current way: mixed, nothing built yet</b
+            ><span class="who">today</span>
+            <dl class="row">
+              <dt>What it is</dt>
+              <dd>
+                The plan (1M-05) and V3 say "verify"; our copy of pstack's skill
+                says "verify-app" in one note but still writes "verify" in three
+                lines. No checker skill exists in main yet.
+              </dd>
+              <dt>Example</dt>
+              <dd>
+                if we build it today, the name depends on which line Claude
+                reads first.
+              </dd>
+              <dt>Cost</dt>
+              <dd>0 tokens now</dd>
+              <dt>Worry</dt>
+              <dd>the clash stays and bites at build time.</dd>
+            </dl></label
+          >
+          <label class="opt"
+            ><input type="radio" name="q1" value="Matt's way" /><b
+              >Matt's way: no rule</b
+            ><span class="who">Matt</span>
+            <dl class="row">
+              <dt>What it is</dt>
+              <dd>
+                Matt's skills have no app-checker skill and no rule on this
+                name. His builds prove work with tests (/tdd) and a code review.
+              </dd>
+              <dt>Example</dt>
+              <dd>
+                tags would be proven by its tests, not by a skill that opens the
+                app.
+              </dd>
+              <dt>Cost</dt>
+              <dd>0 tokens</dd>
+              <dt>Worry</dt>
+              <dd>
+                does not answer the question; your Point 6 wants a real-app
+                check too.
+              </dd>
+            </dl></label
+          >
+          <label class="opt"
+            ><input type="radio" name="q1" value="pstack's way" /><b
+              >pstack's way: "verify"</b
+            ><span class="who">pstack</span>
+            <dl class="row">
+              <dt>What it is</dt>
+              <dd>
+                pstack's original create-verification-skill writes
+                `.claude/skills/verify/` with `name: verify`. The "verify-app"
+                note is ours, not pstack's.
+              </dd>
+              <dt>Example</dt>
+              <dd>Claude types /verify after tags; our checker runs.</dd>
+              <dt>Cost</dt>
+              <dd>about 1,000 tokens (remove our note)</dd>
+              <dt>Worry</dt>
+              <dd>the built-in /verify is no longer reachable here.</dd>
+            </dl></label
+          >
+          <label class="opt"
+            ><input type="radio" name="q1" value="Anthropic's way" /><b
+              >Anthropic's way: "verify", replacing the built-in on purpose</b
+            ><span class="who">Anthropic</span>
+            <dl class="row">
+              <dt>What it is</dt>
+              <dd>
+                Anthropic's own /verify saves what worked into
+                `.claude/skills/verify/SKILL.md`, and that file then replaces
+                the built-in /verify. Its /run-skill-generator saves a launch
+                recipe as `run-&lt;name&gt;` for /run and /verify to follow.
+              </dd>
+              <dt>Example</dt>
+              <dd>
+                the first /verify run on tags saves our app's start steps; later
+                runs follow them.
+              </dd>
+              <dt>Cost</dt>
+              <dd>about 1,000 tokens</dd>
+              <dt>Worry</dt>
+              <dd>
+                Anthropic's recorded file and pstack's generated skill could
+                both want the same folder; one must own it.
+              </dd>
+            </dl></label
+          >
+          <label class="opt"
+            ><input type="radio" name="q1" value="Claude's pick" checked /><b
+              >My pick: "verify", built by pstack's skill, our note removed</b
+            ><span class="who pick">my pick</span>
+            <dl class="row">
+              <dt>What it is</dt>
+              <dd>
+                Name it "verify": your plan, pstack and Anthropic all agree.
+                pstack's create-verification-skill builds it (plan 1M-05's
+                recipe: dev server, Test notebook seed, scenario ids, result
+                JSON). Remove our "verify-app" note from the copy. Fix the wrong
+                README line. Built-in /verify steps aside at our repo root, as
+                Anthropic designed.
+              </dd>
+              <dt>Example</dt>
+              <dd>
+                after tags, /verify opens the app, adds a tag in the Test
+                notebook, checks search, writes pass with proof.
+              </dd>
+              <dt>Cost</dt>
+              <dd>
+                about 2,000 tokens now (note, README, plan line); building the
+                checker is phase 1M's job
+              </dd>
+              <dt>Worry</dt>
+              <dd>
+                if our recipe is wrong, /verify follows it wrong; pstack's
+                maintain-verification-skill keeps it fixed.
+              </dd>
+            </dl></label
+          >
+        </div>
+
+        <h3>6 · Say it in your words</h3>
+        <textarea
+          id="t1"
+          placeholder="Talk here with Wispr Flow, or leave empty"
+        ></textarea>
+      </section>
+
+      <style>
+        .bar {
+          position: sticky;
+          bottom: 0;
+          background: var(--bg);
+          padding: 12px 0;
+          display: flex;
+          gap: 12px;
+          align-items: center;
+          flex-wrap: wrap;
+          border-top: 1px solid var(--line);
+        }
+        button {
+          font:
+            700 17px 'Atkinson Hyperlegible',
+            sans-serif;
+          min-height: 44px;
+          padding: 0 22px;
+          border-radius: 999px;
+          border: 0;
+          background: var(--acc);
+          color: #fff;
+          cursor: pointer;
+        }
+        #msg {
+          color: var(--soft);
+          font-size: 15px;
+        }
+        pre {
+          white-space: pre-wrap;
+          background: var(--card);
+          border: 1px solid var(--line);
+          border-radius: 12px;
+          padding: 12px;
+          font-size: 14px;
+        }
+      </style>
+      <div class="bar">
+        <button id="copy" type="button">Copy answer</button
+        ><span id="msg"
+          >Then paste into the chat. A doubt? Ask in the chat anytime.</span
+        >
+      </div>
+      <pre id="out" hidden></pre>
+    </main>
+    <script>
+      {
+        const K = 'audit-part3-v1'
+        const load = () => {
+          try {
+            return JSON.parse(localStorage.getItem(K) || '{}')
+          } catch (e) {
+            return {}
+          }
+        }
+        const save = () => {
+          const r = document.querySelector('input[name=q1]:checked')
+          try {
+            localStorage.setItem(
+              K,
+              JSON.stringify({
+                q1: r ? r.value : '',
+                t1: document.getElementById('t1').value,
+              }),
+            )
+          } catch (e) {}
+        }
+        const s = load()
+        if (s.q1)
+          for (const r of document.querySelectorAll('input[name=q1]'))
+            if (r.value === s.q1) r.checked = true
+        if (s.t1) document.getElementById('t1').value = s.t1
+        document.addEventListener('input', save)
+        document.addEventListener('change', save)
+        document.getElementById('copy').addEventListener('click', async () => {
+          const r = document.querySelector('input[name=q1]:checked')
+          const n = document.getElementById('t1').value.trim()
+          const t = `Part 3 verify: ${r ? r.value : '(no pick)'}${n ? '\nMy words: ' + n : ''}`
+          const o = document.getElementById('out'),
+            m = document.getElementById('msg')
+          o.textContent = t
+          o.hidden = false
+          try {
+            await navigator.clipboard.writeText(t)
+            m.textContent = 'Copied. Paste it into the chat.'
+          } catch (e) {
+            m.textContent =
+              'Copy blocked here: select the text below and copy it.'
+          }
+        })
+      }
+    </script>
+  </body>
+</html>

@@ -33,7 +33,7 @@ These steps go in this order, because each one feeds the next.
    - **First-grader layer:** simple words, a little story or comparison, and an example from the project itself (a tag, a notebook, the side rail, a ticket). Local: pstack says "no metaphors"; the owner learns from them, so this layer keeps them, and the STE line stays concrete.
 5. **Smallest complete answer first.** A sentence or two per layer, then stop and let the owner lead. Offer to go deeper. No quizzes here, no "the key insight", no "this is the tricky part".
 6. **Show it** (see [Pictures](#pictures)). Open the code or the app when that lands it fastest.
-7. **For a choice**, give Matt's way, pstack's way, Anthropic's way and Claude's pick, each with an app example, the token cost and the worry; say when a source has no rule. Several choices go on one questionnaire page (Point 10), Claude's pick ticked.
+7. **For a choice**, give our current way (what our rules or the app do today, when there is one), Matt's way, pstack's way, Anthropic's way and Claude's pick, each with an app example, the token cost and the worry; say when a source has no rule. Several choices go on one questionnaire page (Point 10), Claude's pick ticked.
 8. **End with the case against** if you recommend something, in one line.
 
 ## Pictures

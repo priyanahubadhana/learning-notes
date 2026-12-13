@@ -1,5 +1,9 @@
 # Part card: Keys and shortcuts
 
+> **Does:** The one key map for the bar parts: which key runs which action, how focus moves, and what Esc closes.
+> **Code:** `src/design/parts/KeysAndShortcuts.ts` (planned)
+> **Used by:** action-bar.md, keyboard-shortcuts.md
+
 | Status | Stage | Code                                                  | Used by                                                                              | Replaces                                        | Last change     |
 | ------ | ----- | ----------------------------------------------------- | ------------------------------------------------------------------------------------ | ----------------------------------------------- | --------------- |
 | Draft  | `1`   | `src/design/parts/KeysAndShortcuts.ts` (the one file) | [action-bar.md](../action-bar.md), [keyboard-shortcuts.md](../keyboard-shortcuts.md) | none named yet (see "Private copies to retire") | 23 Nov 2026, M9 |

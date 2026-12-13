@@ -111,7 +111,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Severity: medium
 - Status: ALREADY-LISTED for "full suite once at the end" (S11, 01-0056); NEW for push and for the three-way test-set conflict
 - Skill says: `implement/SKILL.md:13` "Run typechecking regularly, single test files regularly, and the full test suite once at the end."; `:15` "Once done, commit your work to the current branch."
-- Our rule / other skill says: `CLAUDE.md:50` "small commits pushed after each step"; `rules/testing.md:11-12` fast set on every merge, full set (33-43 min, iPad WebKit) nightly and before release; V3 per S11: "full checks on every save".
+- Our rule / other skill says: `CLAUDE.md:50` "small commits pushed after each step"; `rules/testing.md:11-12` fast set on every merge, full set (iPad WebKit) nightly and before release (the 33 to 43 minutes figure is in docs/HOW-WE-BUILD.md line 62); V3 per S11: "full checks on every save".
 - Why it matters: a builder following /implement loses work if the session dies (no push), and running the full e2e set per task blocks the single iPad-WebKit lane for 40 minutes. S11 frames it as V3 vs Matt; our testing.md is a third, different answer.
 - Options: A follow rules/testing.md (related tests before push, fast set on merge) / B follow V3 / C Claude adds the full unit tests when shared code, data or security changed (testing.md:9 already says this).
 - Pick: A + C. Case against: a cross-feature break can wait until the nightly run.
@@ -405,7 +405,7 @@ Paths: skills are under `.claude/skills/`; "ours" paths are repo-relative in the
 - Skill says: `git-guardrails-claude-code/scripts/block-dangerous-git.sh:7` `"git push"`; `SKILL.md:3` "Use when user wants to prevent destructive git operations ..." (no `disable-model-invocation`); `block-dangerous-git.sh:4` uses `jq`.
 - Our rule / other skill says: `CLAUDE.md:50` "small commits pushed after each step"; `.claude/settings.json` already denies `git push --force*`, `git reset --hard*`, `git clean *`, `rm -rf *` and runs `push-guard-noverify.mjs`; our hooks are node, not bash (the owner's PC is Windows, `C:\Users\pc\...`).
 - Why it matters: installed as is, every builder stops at its first push; it adds a second, bash-based guard set on top of the node one; on Windows without bash/jq the hook errors and does not block (exit code is not 2), giving false safety. It also edits `.claude/settings.json` (a config change that needs the owner).
-- Options: A set `disable-model-invocation: true` and never install; our deny list covers it / B install without "git push", port to node / C Claude may add `git branch -D` and `git checkout .` to our existing deny list (the only two it adds) on the owner's yes.
+- Options: A set `disable-model-invocation: true` and never install; our deny list covers it / B install without "git push", port to node / C Claude may add `git branch -D` and `git checkout .` to our existing deny list (with `git restore .`, the three it adds beyond ours) on the owner's yes.
 - Pick: A + C. Case against: our deny list is prefix-matching and misses `git -C path reset --hard`, which the skill's grep catches.
 
 ### /migrate-to-shoehorn auto-loads and installs a package

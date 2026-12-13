@@ -44,7 +44,7 @@ Read only. Checked branch `origin/claude/handoff-split-s05-s12-fquvve` at 952031
 ### 3. pstack: complete except documented changes
 
 - 42 skills from SKILLS.txt: every upstream file is present. The diffs are exactly the documented ones: thermos (prefix, model, Models/effort sections replaced), plus 8 files where a line was only added, none removed.
-- 2 agents: only the `model: opus` line and the prefix removed. LICENSE, LICENSE-cursor-team-kit, LICENSE-thermos and NOTICE-skills.md are byte-identical.
+- 2 agents: our copy adds a `model: opus` line and drops the `pstack:` prefix; nothing else differs. LICENSE, LICENSE-cursor-team-kit, LICENSE-thermos and NOTICE-skills.md are byte-identical.
 - Upstream has 69 skill folders. All 27 left out are named with a reason in LOCAL-CHANGES. Not named: agent `poteto-agent.md`, the grok-only `pstack-routing`, root `NOTICE.md`.
 - The known dead links `../poteto-mode/references/*.md` (7 skills) are documented as harmless.
 - Small inconsistency: the thermos local line says "no effort field" while also saying "Opus at medium effort". The reviewers therefore inherit the session's effort.

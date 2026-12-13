@@ -323,7 +323,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Severity: medium
 - Status: NEW
 - Skill says: `S/retro/SKILL.md:41` "CLAUDE.md/AGENTS.md ... should be used incredibly sparingly, usually only for navigation pointers"; `S/writing-for-agents/SKILL.md:74` "Prompt the positive ... A prohibition earns its place only as a hard guardrail"; its description fires on "modifying AGENTS.md or CLAUDE.md"
-- Our rule / other skill says: `CLAUDE.md` (about 90 dense lines, many "never" rules); `rules/phase-end.md:11` "Rules do not change in the middle of a phase."
+- Our rule / other skill says: `CLAUDE.md` (69 dense lines, many "never" rules); `rules/phase-end.md:11` "Rules do not change in the middle of a phase."
 - Why it matters: the skills' advice is genuinely better for tokens and reliability (CLAUDE.md loads on every turn of every helper), but acting on it mid-phase is a rule change.
 - Options: A ignore the skills for CLAUDE.md / B apply now / C at the next phase-end tidy-up, run writing-for-agents over CLAUDE.md and propose cuts to the owner (pointers to rules/, positive phrasing), as rules/phase-end.md already asks
 - Pick: C, because the phase-end tidy-up is the existing slot for this. Case against: some "never" lines are hard guardrails and must stay as prohibitions.
@@ -415,7 +415,7 @@ Skill families by job (from the front matter, then read in full where they overl
 - Severity: low
 - Status: NEW
 - Skill says: `docs/tools/pstack/LOCAL-CHANGES.md` "reflect: runs scripts over chat transcripts and edits skills by itself"; "what-did-i-get-done ... overlap our method ... or need poteto-mode"
-- Our rule / other skill says: `up/.../reflect/SKILL.md:44` "wait for approval before editing any skill" and "Never open a PR or push"; what-did-i-get-done has no poteto-mode link and only reads `git log`
+- Our rule / other skill says: `up/.../reflect/SKILL.md:44` "wait for approval before editing any skill" (line 44) and "Never open a PR or push" (line 49); what-did-i-get-done has no poteto-mode link and only reads `git log`
 - Why it matters: two reasons in LOCAL-CHANGES are wrong. The decisions themselves hold: recall fans out on "a fast, cheap model" (Haiku) and overlaps /next; figure-it-out and automate-me need poteto-mode; no-prose deletes CLAUDE.md prose and runs 3-replicate ablations judged by another vendor (rule change, tokens); show-me-your-work duplicates DECISIONS.md and wants a cross-family reviewer. Worth blending: recall's "find the owner's original words before stating a ruling" into the honesty rule; figure-it-out's VERIFIED / NOT VERIFIED / INCONCLUSIVE verdicts into reports.
 - Options: A fix the two reasons, keep all seven out / B add reflect for the phase-end tidy-up and what-did-i-get-done for the weekly card / C A, plus the two blended lines
 - Pick: C. Case against: reflect is the better tool for skill edits than /retro; revisit at the next phase end.

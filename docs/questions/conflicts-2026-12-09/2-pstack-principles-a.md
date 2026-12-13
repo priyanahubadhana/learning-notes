@@ -92,7 +92,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Options: A local line: "build the check as a proposal on our branch, off or warn-only; it becomes blocking, and the text is removed, only at a phase end with the owner's OK" / B leave it out / C let Claude add checks freely.
 - Pick: A, because it keeps the skill's good idea and the owner's control. Case against: lessons wait up to two weeks before they block anything.
 
-### Four principle bodies are cut short in the port; one is visibly broken
+### Four principle bodies are short in the port (corrected: they are the same as upstream, which shortened them itself, upstream CHANGES.md line 407); one is visibly broken
 - Kind: local-edit
 - Severity: low
 - Status: NEW (noted in `docs/tools/pstack/LOCAL-CHANGES.md:35` as a watch-out, not as a clash)
@@ -100,7 +100,7 @@ Paths are relative to the repo copy `wt`. All 14 skills are one `SKILL.md` each 
 - Our rule / other skill says: `docs/tools/pstack/LOCAL-CHANGES.md:35` "the port keeps the rule in the one-line description and trims the body".
 - Why it matters: the main rule lives only in the description, and the bodies read as fragments, so Claude gets half the guidance. The source repo could not be reached from this session to see what was cut.
 - Options: A fetch the full upstream bodies and restore them (then re-check them for clashes) / B accept the trimmed versions / C drop the four.
-- Pick: A, because a skill that reads as a fragment invites guessing. Case against: the full text may carry more poteto-mode references and clashes.
+- Corrected after the check: upstream has the same short bodies (upstream CHANGES.md line 407), so there is nothing to restore; the rule lives in the one-line description by pstack's own choice. Original pick, kept for the record: A, because a skill that reads as a fragment invites guessing. Case against: the full text may carry more poteto-mode references and clashes.
 
 ### guard-the-context-window "route bulk to subagents": Haiku, M-N7 and fan-out cost
 - Kind: rule-clash

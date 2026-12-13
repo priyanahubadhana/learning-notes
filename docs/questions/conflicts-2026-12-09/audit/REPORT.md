@@ -53,7 +53,7 @@ In short, neither run found a core clash that was false. Most problems are wrong
 | F4-39 | The same "only two it adds" error inside the finding's option C. | D22 | S as WRONG; D as OK with a note |
 | README:92 (RM-44) | "verify/ in four places": the skill folder has 3 lines with verify/ (5 mentions). Minor. | Part 3 | D (S said "close enough") |
 | README:140 (RM-59) | Commit c86f76e is labelled docs(state); it is "docs: owner rule for live...". Minor. | R2 rule 5 | D |
-| README:150 (RM-71) | "27 non-test files import mapping.ts": D counted 41 (27 outside src/editor, 14 inside). D opened src/, which was outside the allowed sources; S marked it NOT CHECKABLE. | D9 | D |
+| README:150 (RM-71) | "27 non-test files import mapping.ts": D counted 41 (26 outside src/editor, 15 inside; corrected by the 10 Dec check). D opened src/, which was outside the allowed sources; S marked it NOT CHECKABLE. | D9 | D |
 | research-b:43 (RB-13) | "HOW-WE-BUILD says 5 for Opus" names the wrong file. The words are in CLAUDE.md:48. | D2 | D |
 | research-b:62 (RB-19) | "never marks its own exam" is called the owner's 26 Nov word. It is V3 01:89 (8 Dec). | D4 | D |
 | README:62 (RM-29) | NOT FOUND: the handoff "may be out of date" stamp. S found the meaning at handoff:10 ("may have moved on"), so it is a paraphrase, not missing. | D13 | D (S is right: OK) |
@@ -112,7 +112,7 @@ Other small errors D noted inside slice 7, with no verdict change: F7-05 cites 2
 
 1. Making mp-code-review user-only breaks /implement, which calls it with the Skill tool (implement:17; implement-spec:38). Touches R3, D8. Found by D.
 2. CLAUDE.md:48 still says "five for Opus", against CLAUDE.md:24. The D2 change list misses it. Touches D2. Found by S.
-3. The 26 Nov ladder still ends "→ Fable → owner" (rule-changes:74; research-b:42), but the 9 Dec answer drops Fable. Touches D2, D3. Found by D.
+3. The 26 Nov ladder still ends "→ Fable → owner" (rule-changes:74; research-b:40), but the 9 Dec answer drops Fable. Touches D2, D3. Found by D.
 4. V3 contradicts itself on Fable: 04:39 makes it an automatic step, but 04:31 and 04:41 say "only when I say so". METHOD:59 is a third version. Touches D3. Found by both.
 5. V3 contradicts itself on who reviews: 04:29 says "Sonnet", but 04:28 and :33 say the Opus manager. Touches D8. Found by both.
 6. Upstream thermos:40 has a working effort mechanism, and our local line removed it. Touches D23. Found by D.
@@ -122,21 +122,21 @@ Other small errors D noted inside slice 7, with no verdict change: F7-05 cites 2
 10. ipad-webkit: CLAUDE.md:26 says nightly, but HOW-WE-BUILD:60 and builder.md:19 say per task. HOW:62 runs the full set on every push to main. Touches D17. Found by both.
 11. The 9 Dec D17 case against relies on "20 of 20 before a merge", which was dropped on 26 Nov. Touches D17. Found by D.
 12. builder.md:19's 20-minute limit, against the pending 26 Nov "60 minutes at most". Touches D17, R1. Found by D.
-13. STATE.md:19 "26 Nov rules NOT in force", against STATE.md:29 "in force: Opus writes tests". Touches R1, D4. Found by S.
+13. STATE.md "Step 2b (rule files), part done, NOT in force" (line 20 today), against STATE.md "Rules in force from 26 Nov: tests are written by Opus" (line 30 today). Touches R1, D4. Found by S.
 14. V3/07:14 makes V3 "the one source" for design, demoting the design files CLAUDE.md names. Touches R1, D16. Found by D.
 15. V3/12:70: a later written rule beats an approved mock-up, against CLAUDE.md:39. Touches R2 rule 6, D16. Found by D.
 16. reviewer.md:20 still checks "including sepia". Touches D16. Found by D.
 17. ask-matt:40's ~150K working window, against our 100K plan and 120K compaction. Touches D18. Found by both.
 18. V3 04:71 keeps a Notion copy of decisions, against METHOD:35 (M-N6). Touches D14. Found by S.
-19. chief-of-staff starts subagents with no model named, against CLAUDE.md:21. Touches D21. Found by D.
+19. chief-of-staff starts subagents with no model named, against CLAUDE.md:21. Touches the Owner settings (which model each helper uses), not D21 (D21 is about lessons). Found by D.
 20. tdd:38 sends refactoring to a second review, and tdd can load by itself. Touches D8. Found by S.
 21. The constitution's list of rule files lacks planning, sessions and phase-end. Touches D6. Found by S.
 22. The local line "never main", against HOW-WE-BUILD:52-53, which merges into main. Touches R2 rule 5. Found by S.
 23. ketchup:14 also needs gh pr, which is refused here. Part 3. Found by both.
 24. create-verification-skill:32 may add scaffolding files, against "No extras". Part 3. Found by D.
 25. model-the-domain:13 also argues against one-implementation seams. Touches D9. Found by S.
-26. The thermo agent reads every changed file in full, against M-N7. It also forbids nested subagents, but the skill fans out "swarm". Touches D8, Part 3. Found by D.
-27. prove-it-works:17 "commit proof only when needed", against "small commits after each step". Part 3. Found by D.
+26. Dropped after the 10 Dec check, not a clash: the caller, not the thermo agent, reads the changed files, and the swarm line runs in the parent.
+27. Dropped after the 10 Dec check, not a clash: prove-it-works:17 is about committing a check script, "small commits after each step" is about work commits.
 28. S25:20 links anchor b16-0011, but the words are b16-0012. Touches D24. Found by both.
 29. /why:16 links a missing poteto-mode file. Part 3. Found by S.
 30. Who writes STATE.md: sessions.md:7 does not say; METHOD:124 says Opus. Part 3. Found by D.
@@ -145,8 +145,8 @@ Other small errors D noted inside slice 7, with no verdict change: F7-05 cites 2
 33. V3 review report: "15 lines" (01:213) against "under 25" (04:47). Part 3. Found by D.
 34. METHOD:60 "two lanes at most", but phase-manager.md has no cap. Touches D11. Found by D.
 35. "The owner only types continue" (CLAUDE.md:50) against "restart" (HOW-WE-BUILD:101). Part 3. Found by D.
-36. HOW-WE-BUILD:55 "Never delete folders" against :91 "delete the empty folder". Touches R2 rule 1. Found by D.
-37. README:119 says the rule 7 quote was found, but README:172 says it could not be read. Touches R2 rule 7. Found by S.
+36. HOW-WE-BUILD:55 "Never delete folders" against :91 "delete the empty folder". Touches R2 rule 3 (never lose data), not rule 1 (tests). Found by D.
+37. README's R2 rule 7 entry says the quote was found, but the fact-check note near the end of the README says it could not be read word for word. Touches R2 rule 7. Found by S.
 38. writing-fragments:75 "re-read before every write", against CLAUDE.md:49 "no re-reading". Low. Part 3. Found by both.
 39. LOCAL-CHANGES.md:35 blames our port for upstream's trimming. Part 3. Found by S (D put it inside F2-10).
 

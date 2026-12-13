@@ -16,7 +16,7 @@ Paths are relative to the repo copy `wt/`. Skill paths are `.claude/skills/<name
 - Options: A keep to-spec user-invoked but add a local line: write to `docs/features/<name>.md` from `_TEMPLATE.md`, status Draft, then the confirm sheet; never the tracker / B drop to-spec, use speckit-specify only / C keep to-spec's "synthesise, don't re-interview" idea as a step Claude may use when the talk already covered everything, output always a Draft in docs/features
 - Pick: A (with C's judgment), because the "no re-interview" synthesis is useful after "what I heard" and the questionnaire. Case against: a local edit to a forked skill drifts from upstream.
 
-### Two spec shapes: Matt's to-spec template vs template v2 (and Spec Kit's)
+### Two spec shapes: Matt's to-spec template vs template v2 (Spec Kit has no shape of its own here: SPEC-KIT.md line 6, it reads a copy of _TEMPLATE.md)
 - Kind: duplicate
 - Severity: medium
 - Status: NEW

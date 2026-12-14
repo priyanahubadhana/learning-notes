@@ -21,8 +21,10 @@ One best rule book and one best skill set, merged from the owner's method (CLAUD
 ## Eleventh chat (14 Dec): what happened, read first
 
 - **Universal home decided:** a separate repo, a Claude Code plugin that every project installs (working name `my-workflow`); details and case against in the README "Home of the universal system". The video editor's trial copy becomes plugin version 0.x (draft); the rule book becomes 1.0.
-- **Pull request for the 13 Dec notes: held** until the move to the new repo is planned. Note: `claude/night-test-decisions` sits on the whole night-test sandbox (538 files, app code); only its two decision notes may ever go to a main.
-- **Next:** the owner creates the empty repo; then the plugin scaffold and the 0.x trial copy (size first).
+- **Paused here:** read `PAUSED-HERE.md` first. All rule-book work moves to `priyanahubadhana/my-workflow` (created empty 14 Dec). Learning Notes, the video editor, the Skill Lab and Obsidian take the finished rule book later.
+- **Notes filed into main** by one pull request (notes only: the audit, the two night-test decision notes, PAUSED-HERE). `claude/night-test-decisions` keeps its 538 sandbox files off main.
+- **Video editor lessons sorted** (video-editor repo, branch `claude/sort-workflow-lessons`, `docs/WORKFLOW-LESSONS-SORTED.md`): 17 covered, A covered with its root cause (an old copy), B and E covered, F dropped, C and D answered by the read-only footage folder.
+- **Next, in a new chat:** fill `my-workflow` with the plugin's first draft (skills, agents, hooks; give the size first, about 40,000 to 60,000 tokens); `my-workflow` needs a first commit on main, then the owner's "Lock main" ruleset.
 
 ## Tenth chat (13 Dec, evening): what happened, read first
 

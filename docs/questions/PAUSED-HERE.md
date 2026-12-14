@@ -4,7 +4,7 @@
 
 ## Why
 
-On 14 Dec the owner decided that the universal system (the one rule book, the skills, the helper agents and the hooks) gets its own home: a separate GitHub repo, `priyanahubadhana/my-workflow`, as a Claude Code plugin that every project installs (README "Home of the universal system"). All rule-book work now happens there. Learning Notes, the video editor, the Skill Lab and the Obsidian project take the finished rule book later, in one step, so no change is made four times.
+On 14 Dec the owner decided that the universal system (the one rule book, the skills, the helper agents and the hooks) gets its own home: a separate GitHub repo, `priyanahubadhana/my-workflow`, as a Claude Code plugin that every project installs (README "Home of the universal system"). All rule-book work now happens there. State of `my-workflow` (14 Dec): plugin draft 0.1 merged (#1), built from the newest Learning Notes skill set; its main is locked ("Lock main" ruleset). Learning Notes, the video editor, the Skill Lab and the Obsidian project take the finished rule book later, in one step, so no change is made four times.
 
 ## What is finished and filed here
 

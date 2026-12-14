@@ -20,12 +20,12 @@ One best rule book and one best skill set, merged from the owner's method (CLAUD
 
 ## Eleventh chat (14 Dec): what happened, read first
 
-- **Universal home decided:** a separate repo, a Claude Code plugin that every project installs (working name `my-workflow`); details and case against in the README "Home of the universal system". The video editor's trial copy becomes plugin version 0.x (draft); the rule book becomes 1.0.
+- **Universal home decided:** a separate repo, a Claude Code plugin that every project installs (working name `my-workflow`); details and case against in the README "Home of the universal system". Plugin 0.x (draft) is built from the newest Learning Notes skill set, not the video editor's old copy (corrected 14 Dec); the rule book becomes 1.0.
 - **Paused here:** read `PAUSED-HERE.md` first. All rule-book work moves to `priyanahubadhana/my-workflow` (created empty 14 Dec). Learning Notes, the video editor, the Skill Lab and Obsidian take the finished rule book later.
 - **Notes filed into main** by one pull request (notes only: the audit, the two night-test decision notes, PAUSED-HERE). `claude/night-test-decisions` keeps its 538 sandbox files off main.
 - **Video editor lessons sorted** (video-editor repo, branch `claude/sort-workflow-lessons`, `docs/WORKFLOW-LESSONS-SORTED.md`): 17 covered, A covered with its root cause (an old copy), B and E covered, F dropped, C and D answered by the read-only footage folder.
 - **Other-session tenth chat (merged from main, #105):** the workflow is guidelines with a few hard walls, and the other projects' results are compared before the rule book. Today's sort of the video editor's lessons is that comparison for the video editor; the Skill Lab had no results to compare (one skill, nothing pending).
-- **Next, in a new chat:** fill `my-workflow` with the plugin's first draft (skills, agents, hooks; give the size first, about 40,000 to 60,000 tokens); `my-workflow` needs a first commit on main, then the owner's "Lock main" ruleset.
+- **Done later on 14 Dec:** the plugin's first draft (0.1) merged into `my-workflow` (#1, 5eb36fa) from the newest skill set; `my-workflow` main locked ("Lock main" ruleset). Work continues in the Universal Management Rulebook project chat.
 
 ## Tenth chat (13 Dec, evening): what happened, read first
 

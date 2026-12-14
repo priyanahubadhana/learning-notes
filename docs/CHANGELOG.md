@@ -2,6 +2,12 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 14 Dec 2026: "Already decided?" before any question
+
+- **What:** CLAUDE.md gets the "Already decided?" rule, the "Decision home" line (D14) and a temporary search list for Learning Notes; DECISIONS.md gets the entry with the plain-words version.
+- **Why:** the owner was asked already-decided questions again; the owner's yes (14 Dec).
+- **Files:** CLAUDE.md, docs/DECISIONS.md, docs/CHANGELOG.md.
+
 ### 14 Dec 2026: automatic checks, Claude tests and the owner judges
 
 - **What:** reworded the automatic-checks rule (conflicts audit README, Part 3 follow-up) to its purpose only, naming no tool; Learning Notes' tool choice went into docs/HOW-WE-BUILD.md section 5; CLAUDE.md "Owner tests, Claude coaches" became "Claude tests, the owner judges" (the "we will prove" list and the 5-minute iPad check leave, as Point 5 decided); the on-hold items were re-sorted: Claude runs what a tool can do, and the owner's real iPad keeps its speed, status bar, real touch and the Pencil feel, each with its reason.

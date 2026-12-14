@@ -97,3 +97,4 @@ Open (app testing and app bug fixes), parked until the universal workflow is in 
 6. The toast check was framed as "does it cover the top status bar", not against the owner's Q5 toast spec; the spec fail showed only when the spec was read.
 7. The timer badge showed 0 for "not measured"; a measurement must show "not reported", never a number.
 8. The owner's main folder had a broken origin/main ref (fetch failed), found only when the work started; a start-of-work check should catch it.
+9. The security warnings (npm audit: 8, 1 critical, in the night-test branch's old libraries) showed up only at merge time, after the owner's yes, which forced a second question; the checks a merge needs should run and be reported before asking for the yes.

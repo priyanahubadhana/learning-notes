@@ -1,17 +1,17 @@
 # The real app (main @ 1436411, read only), checked 10 Dec 2026 night
 
-| Check                                                          | Result                                                        | Time    |
-| -------------------------------------------------------------- | ------------------------------------------------------------- | ------- |
-| Unit tests (`npm test`)                                        | **4,765 passed**, 1 expected fail, 0 failed (537 files)       | 6.5 min |
-| Lint                                                           | clean (3 old warnings)                                        | 1 min   |
-| Format check                                                   | clean                                                         | 1 min   |
-| Build                                                          | OK; warning: some chunks over 500 KB                          | 46 s    |
-| First-load size (`check:size`)                                 | **314,143 B of 320,000 B (98.2%)**, ~5.9 KB left              | —       |
-| Key-flows browser set (`fast-chromium`, the "every merge" set) | **240 passed, 1 flaky**, 0 failed (241)                       | 45 min* |
-| Full chromium browser set (4,129 tests)                        | not run: ~10+ hours on this 2-core machine                    | —       |
-| iPad / WebKit set                                              | not possible here: WebKit can't be downloaded in this sandbox | —       |
+| Check                                                          | Result                                                        | Time     |
+| -------------------------------------------------------------- | ------------------------------------------------------------- | -------- |
+| Unit tests (`npm test`)                                        | **4,765 passed**, 1 expected fail, 0 failed (537 files)       | 6.5 min  |
+| Lint                                                           | clean (3 old warnings)                                        | 1 min    |
+| Format check                                                   | clean                                                         | 1 min    |
+| Build                                                          | OK; warning: some chunks over 500 KB                          | 46 s     |
+| First-load size (`check:size`)                                 | **314,143 B of 320,000 B (98.2%)**, ~5.9 KB left              | —        |
+| Key-flows browser set (`fast-chromium`, the "every merge" set) | **240 passed, 1 flaky**, 0 failed (241)                       | 45 min\* |
+| Full chromium browser set (4,129 tests)                        | not run: ~10+ hours on this 2-core machine                    | —        |
+| iPad / WebKit set                                              | not possible here: WebKit can't be downloaded in this sandbox | —        |
 
-*Other jobs were running; on its own it would be faster.
+\*Other jobs were running; on its own it would be faster.
 
 The one flaky test: `e2e/saveFailure.spec.ts:41` "a failed save shows a lasting notice and is retried". First try: the browser tab crashed ("Target crashed") while typing; the retry passed. That points at memory pressure on this machine, not at the app; worth one re-run on a quiet machine.
 
@@ -26,17 +26,17 @@ How: `npm run build`, then `vite preview` on https://localhost:4173 on the owner
 
 ## Timing
 
-| Device                                         | Switches | Visit                               | First paint  | Main content  | Ready      | Load       |
-| ---------------------------------------------- | -------- | ----------------------------------- | ------------ | ------------- | ---------- | ---------- |
-| Owner's iPad (Safari)                          | all OFF  | first                               | 194 ms       | 534 ms        | 143 ms     | 146 ms     |
-| Owner's iPad (Safari)                          | all OFF  | reload                              | 517 ms       | not reported* | 454 ms     | 455 ms     |
-| **Owner's iPad (Safari)**                      | **live** | **first (Safari closed, no touch)** | **911 ms**   | **969 ms**    | **504 ms** | **511 ms** |
-| PC, Playwright Chromium (3 runs)               | all OFF  | first                               | 236–244 ms   | 320–336 ms    | 131–134 ms | 131–135 ms |
-| PC, Playwright Chromium (3 runs)               | live     | first                               | 300–304 ms   | 300–304 ms    | 130–131 ms | 135–136 ms |
-| PC, Playwright WebKit, iPad emulation (3 runs) | all OFF  | first                               | 1250–1328 ms | 1834–1911 ms  | 627–655 ms | 656–682 ms |
-| PC, Playwright WebKit, iPad emulation (3 runs) | live     | first                               | 2195–2207 ms | 2924–2955 ms  | 618–631 ms | 654–668 ms |
+| Device                                         | Switches | Visit                               | First paint  | Main content   | Ready      | Load       |
+| ---------------------------------------------- | -------- | ----------------------------------- | ------------ | -------------- | ---------- | ---------- |
+| Owner's iPad (Safari)                          | all OFF  | first                               | 194 ms       | 534 ms         | 143 ms     | 146 ms     |
+| Owner's iPad (Safari)                          | all OFF  | reload                              | 517 ms       | not reported\* | 454 ms     | 455 ms     |
+| **Owner's iPad (Safari)**                      | **live** | **first (Safari closed, no touch)** | **911 ms**   | **969 ms**     | **504 ms** | **511 ms** |
+| PC, Playwright Chromium (3 runs)               | all OFF  | first                               | 236–244 ms   | 320–336 ms     | 131–134 ms | 131–135 ms |
+| PC, Playwright Chromium (3 runs)               | live     | first                               | 300–304 ms   | 300–304 ms     | 130–131 ms | 135–136 ms |
+| PC, Playwright WebKit, iPad emulation (3 runs) | all OFF  | first                               | 1250–1328 ms | 1834–1911 ms   | 627–655 ms | 656–682 ms |
+| PC, Playwright WebKit, iPad emulation (3 runs) | live     | first                               | 2195–2207 ms | 2924–2955 ms   | 618–631 ms | 654–668 ms |
 
-*Safari sent no main-content entry; the old badge printed 0. Badge v2 prints "not reported".
+\*Safari sent no main-content entry; the old badge printed 0. Badge v2 prints "not reported".
 
 Notes:
 

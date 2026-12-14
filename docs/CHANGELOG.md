@@ -2,6 +2,12 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 14 Dec 2026: paused here, rule-book work moves to my-workflow
+
+- **What:** finished audit and night-test notes filed (notes only); `docs/questions/PAUSED-HERE.md` lists what is pending and why; the 14 Dec decisions (a separate plugin repo for the universal system, rule changes only there until the rule book is done, the video editor's raw-footage folder read-only) in the audit README; the handoff points the next chat at `my-workflow`.
+- **Why:** the owner's voice decisions on 14 Dec, so anyone opening this project later knows where it stands.
+- **Files:** docs/questions/PAUSED-HERE.md, NIGHT-TEST-DECISIONS.md, HANDOFF-night-test-decisions.md, HANDOFF-conflicts-audit.md, conflicts-2026-12-09/README.md, docs/CHANGELOG.md.
+
 ### 13 Dec 2026: handoff updated, D11 design paused
 
 - **What:** the conflicts-audit handoff gets a "Tenth chat (13 Dec)" section and a new start prompt: D11 paused; the workflow is guidelines with a few hard walls, not strict rules; the owner first compares the results of auto-allowed test runs from other projects, then the final rule book and D11 design.

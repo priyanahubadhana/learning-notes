@@ -18,6 +18,12 @@ One best rule book and one best skill set, merged from the owner's method (CLAUD
 - Before asking about a workflow change (owner, 13 Dec; our rules, skills, checks, hooks, templates, the way we build; not everyday app work): check pstack, Matt, Anthropic and our own goals, guidelines and approved answers deeply first; bring only a change that is still needed; most questions turned out unnecessary.
 - New account (owner, 10 Dec): the next chat may be on another Claude account; it needs GitHub connected to the same GitHub user (priyanahubadhana).
 
+## Eleventh chat (14 Dec): what happened, read first
+
+- **Universal home decided:** a separate repo, a Claude Code plugin that every project installs (working name `my-workflow`); details and case against in the README "Home of the universal system". The video editor's trial copy becomes plugin version 0.x (draft); the rule book becomes 1.0.
+- **Pull request for the 13 Dec notes: held** until the move to the new repo is planned. Note: `claude/night-test-decisions` sits on the whole night-test sandbox (538 files, app code); only its two decision notes may ever go to a main.
+- **Next:** the owner creates the empty repo; then the plugin scaffold and the 0.x trial copy (size first).
+
 ## Tenth chat (13 Dec, evening): what happened, read first
 
 - **Night-test learnings done.** All 8 retro lessons and all 15 findings that only the full log (`SKILL-TEST-LOG.md`) had are settled; answers in the README "Owner's answers" (newest entries at its end), the status list under "Night-test findings missed by the retro" below. New answers: findings 1 to 4 and lessons 1 and 5 (after a fact check); everything else was already covered by approved answers.

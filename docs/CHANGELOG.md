@@ -2,6 +2,12 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 13 Dec 2026: handoff updated, D11 design paused
+
+- **What:** the conflicts-audit handoff gets a "Tenth chat (13 Dec)" section and a new start prompt: D11 paused; the workflow is guidelines with a few hard walls, not strict rules; the owner first compares the results of auto-allowed test runs from other projects, then the final rule book and D11 design.
+- **Why:** the owner's voice decisions on 13 Dec, so a restarted chat picks up the right next step.
+- **Files:** docs/questions/HANDOFF-conflicts-audit.md, docs/CHANGELOG.md.
+
 ### 13 Dec 2026: our own /explain skill
 
 - **What:** `.claude/skills/explain/` (SKILL.md plus Matt's three /teach format files): explain one thing now, teach a topic over several sessions, or re-pitch a message that did not land, in the owner's style (STE line, first-grader layer with a project example, big labelled pictures, Archify for shaped ideas).

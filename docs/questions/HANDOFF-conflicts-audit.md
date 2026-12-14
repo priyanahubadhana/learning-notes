@@ -1,6 +1,6 @@
-# Handoff: conflicts audit of the skills merge (updated 13 Dec 2026, end of the ninth chat; check git log on main before acting)
+# Handoff: conflicts audit of the skills merge (updated 14 Dec 2026, end of the eleventh chat; check git log on main before acting)
 
-**To start the next chat, the owner types:** "Read docs/questions/HANDOFF-conflicts-audit.md on main in github.com/priyanahubadhana/learning-notes and continue with the next step of my order of work (now the video editor). Read its section \"Ninth chat (13 Dec)\" first. Everything in the audit is answered; do not ask it again. Work on a new branch from main, never push to main. Give the size first and wait for my yes on any job over about 30,000 tokens. Ask questions on a questionnaire page in my format (README Point 10)."
+**To start the next chat, the owner types:** "Read docs/questions/PAUSED-HERE.md and docs/questions/HANDOFF-conflicts-audit.md (section \"Eleventh chat (14 Dec)\") on main in github.com/priyanahubadhana/learning-notes. All rule-book work now happens in github.com/priyanahubadhana/my-workflow (empty). Next: fill it with the plugin's first draft. Give the size first and wait for my yes on any job over about 30,000 tokens. Never push to main. Ask questions on a questionnaire page in my format (README Point 10)."
 
 ## Goal
 
@@ -24,6 +24,7 @@ One best rule book and one best skill set, merged from the owner's method (CLAUD
 - **Paused here:** read `PAUSED-HERE.md` first. All rule-book work moves to `priyanahubadhana/my-workflow` (created empty 14 Dec). Learning Notes, the video editor, the Skill Lab and Obsidian take the finished rule book later.
 - **Notes filed into main** by one pull request (notes only: the audit, the two night-test decision notes, PAUSED-HERE). `claude/night-test-decisions` keeps its 538 sandbox files off main.
 - **Video editor lessons sorted** (video-editor repo, branch `claude/sort-workflow-lessons`, `docs/WORKFLOW-LESSONS-SORTED.md`): 17 covered, A covered with its root cause (an old copy), B and E covered, F dropped, C and D answered by the read-only footage folder.
+- **Other-session tenth chat (merged from main, #105):** the workflow is guidelines with a few hard walls, and the other projects' results are compared before the rule book. Today's sort of the video editor's lessons is that comparison for the video editor; the Skill Lab had no results to compare (one skill, nothing pending).
 - **Next, in a new chat:** fill `my-workflow` with the plugin's first draft (skills, agents, hooks; give the size first, about 40,000 to 60,000 tokens); `my-workflow` needs a first commit on main, then the owner's "Lock main" ruleset.
 
 ## Tenth chat (13 Dec, evening): what happened, read first
@@ -34,6 +35,14 @@ One best rule book and one best skill set, merged from the owner's method (CLAUD
 - **Unanswered, ask first in the next chat:** open a pull request so this branch and `claude/night-test-decisions` reach main? Main does not have today's work yet; a pull request only offers the changes, nothing merges without the owner's click, notes only.
 - **On hold, not skipped:** `NIGHT-TEST-DECISIONS.md` "On hold" (branch `claude/night-test-decisions`): items that wait for the owner's PC or iPad, the one rule book, or the D11 design. Nothing there can be answered now.
 - **Next:** the owner's order of work below: the video editor, then the Skill Lab, branch clean-up, and last the one rule book. The D11 design is later.
+
+## Tenth chat, other session (13 Dec): what happened, read first
+
+- **D11 design paused, not started** (owner, by voice). Size given first: about 70,000 to 90,000 tokens, or Part A (read the sources and talk the plan over, about 30,000) then Part B (questionnaire page, design file, pull request, about 45,000 to 55,000). No yes was given; nothing was built.
+- **Guidelines, not strict rules (owner, by voice):** the workflow gives Claude as much freedom as possible. Most of D11 and the rule book is a map (the usual way to build, what a good result looks like); Claude decides what to do on its own. Only a few hard walls never move (for example: never touch main without the owner's yes; always run the checks). Write D11 and the rule book that way.
+- **New step before the rule book:** in other projects the owner let Claude follow its own recommended workflow with auto-allow, and test runs went on in the background; the results are in. The owner will first compare them in those other chats, then bring the results here.
+- **Next, in this order:** (1) compare all those results with the owner; (2) fold what worked and what went wrong into the plan; (3) write the final rule book and the D11 design (ask the yes on size first). Claude's pick was to audit the results before the rule book, so it need not be torn up later; the owner agreed and will bring them.
+- What D11 is, in one line: the merged build skill (README D11, "B, widened"): Matt's ticket map and next ready ticket, pstack's four questions before a split, our check and review on every ticket, builders start at three and grow by measurement.
 
 ## Ninth chat (13 Dec): what happened, read first
 

@@ -22,7 +22,7 @@ _In simple words:_ First we finish the lessons from the night test. Then the vid
 ## Decisions (all answered 13 Dec; details in NIGHT-TEST-DECISIONS.md)
 
 - **1. Bring the copy's fixes in:** with the one rule book at a phase end (already in D). Builder/reviewer gaps go into the D11 design.
-- **2. Start-up size (318,488 of 320,000 B):** C, measure first on the owner's PC and iPad, then lighten or raise.
+- **2. Start-up size (318,488 of 320,000 B):** C, measure first (Claude times it at PC and iPad size), then lighten or raise.
 - **3. Default theme:** Day for everyone (already decided 22 Nov, Q14). **Graphite becomes the new Night** (Mac-style charcoals and the Obsidian file tree); Graphite leaves the theme list.
 - **4. R3 list:** R3 = C in D; how to switch skills off stays in D's "small yeses".
 - **5. Require a pull request:** done ("Lock main").
@@ -35,11 +35,12 @@ _In simple words:_ First we finish the lessons from the night test. Then the vid
 - Case against the trial copy: until the rule book is done, every rule change must be made in both projects.
 - Give the size first and wait for the owner's yes if the job is over about 30,000 tokens.
 
-## Waits for the owner's PC and iPad
+## Claude runs these itself (re-sorted 14 Dec; details in NIGHT-TEST-DECISIONS.md "On hold")
 
-- **Item 2:** time the first screen (the notes page) on the PC and the iPad; record which files load at start.
-- **Item 6, open UI items, need the owner's eyes:** side panel covers the page at iPad width; a toast covers the status bar; Settings shows "Plugins 0"; the "Saved" chip blocks a button at 1200 px; graph layout too slow for thousands of pages; only 2 of 9 Excalidraw fonts self-hosted.
-- **Item 7, not testable in the cloud:** iPad/WebKit tests; the full 4,129-test browser set.
+- **Item 2:** time the first screen (the notes page) at PC size and iPad size; record which files load at start.
+- **Item 6, open UI items:** side panel covers the page at iPad width; a toast covers the status bar; Settings shows "Plugins 0"; the "Saved" chip blocks a button at 1200 px; graph layout too slow for thousands of pages; only 2 of 9 Excalidraw fonts self-hosted.
+- **Item 7:** iPad/WebKit tests and the full 4,129-test browser set, in GitHub Actions.
+- **Only the owner:** the real Apple Pencil feel on the iPad.
 
 ## Waits for the one rule book
 

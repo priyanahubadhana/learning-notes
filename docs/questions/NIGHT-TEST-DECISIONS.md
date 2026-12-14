@@ -33,7 +33,7 @@ Rule for this file: an item already answered in D is not asked again. It is save
 ### Item 2 · First-load size limit nearly full (318,488 of 320,000 B)
 
 - **Answer (owner, 13 Dec, typed): C, measure first.** Before lightening start-up or raising the limit, run one real test: time the first screen (the notes page) on the owner's PC and iPad, and record which files load at start. Then pick A (lighten start-up: load graph, Excalidraw and similar only when opened) or B (raise the limit).
-- **Case against:** It adds a step before the next feature. The test needs the owner's PC or iPad (the cloud cannot time an iPad), and until it is done any new feature in the copy fails the size check.
+- **Case against:** It adds a step before the next feature. Timing at iPad size is a browser engine, not the real iPad (re-sorted 14 Dec: Claude runs it), and until it is done any new feature in the copy fails the size check.
 - _In simple words:_ The app's bag is almost full. We weigh what is inside before we buy a bigger bag or take books out.
 
 ### Item 3 · Graphite as default theme
@@ -67,10 +67,11 @@ Rule for this file: an item already answered in D is not asked again. It is save
 
 Not skipped, only waiting. Each item waits for what it names; take it up again when that is ready.
 
-- **Needs the owner's PC or iPad:**
-  - Item 6 · Open UI items: the owner's eyes in the app (side panel at iPad width, toast over the status bar, "Plugins 0", "Saved" chip at 1200 px, slow graph, 2 of 9 Excalidraw fonts).
-  - Item 7 · The real iPad check (Point 6 moves the full browser set to GitHub Actions; a real iPad still needs the owner).
-  - Item 2 · First-load size: measure first (owner's answer C): time the first screen on the PC and the iPad, then choose.
+- **Claude runs these itself and fixes what fails (re-sorted 14 Dec by the automatic-checks rule, conflicts audit README Part 3 follow-up; tools per `docs/HOW-WE-BUILD.md` section 5):**
+  - Item 6 · Open UI items: side panel at iPad width, toast over the status bar, "Plugins 0", "Saved" chip at 1200 px (screenshots plus checks); the slow graph (a timed test with thousands of pages); 2 of 9 Excalidraw fonts (a file check, then self-host the rest).
+  - Item 2 · First-load size: measure first (owner's answer C): time the first screen at PC size and at iPad size (ipad-webkit) and record which files load at start, then choose.
+  - Item 7 · The full browser set, iPad WebKit included, in GitHub Actions (Point 6).
+- **Needs the owner (no tool can do it):** the feel of the real Apple Pencil on the real iPad (ink, palm rejection), and the owner's look at the result pictures at the end (Point 5).
 - **Needs the one rule book first:** build the new Night (Graphite becomes Night), only after the one rule book is applied, so it is built with the final flow; about 35,000 to 45,000 tokens, own branch; the Mac-style Night line goes into `docs/design/system.md` as part of the rule book.
 - **Needs the D11 design (later, owner, 13 Dec):** the three agent-file gaps (builder.md push step and check:dod, reviewer.md picture line, the empty approved-pictures lock), lessons 3 and 4, and the reviewer's scope-creep question (night-test finding 1).
 - **Answerable now:** none left; the lessons above were settled on 13 Dec.

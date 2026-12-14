@@ -53,3 +53,19 @@ Notes:
 3. "Saved" chip at 1200 px: **pass**. It covers no button; the page path beside it becomes very short.
 4. Drawing (Excalidraw) fonts: **fail**. All 9 families are asked from esm.sh and blocked by the app's `font-src 'self'` rule (230 blocked requests, 209 of them Xiaolai). The app's folder holds 2 families (Assistant, Excalifont), but they are never asked for. Setting the font path before start-up did not change it; the cause is not found.
 5. Graph with 3,000 pages and 6,000 links (test browser only): **fail**. 7.4 s to open on the PC, with one 2.1 s freeze. Likely cause: the layout compares every dot with every other dot, 200 times, in one go (`src/graph/graphLayout.ts:56`, started at `src/graph/GraphScreen.tsx:86`).
+
+## Toast check on the owner's real iPad (14 Dec 2026, Safari tab, not the Home Screen app)
+
+Set up with `https://192.168.29.133:4173/?lnsetup=1` (live switches ON, the tests' sign-in-off switch, a seeded "Test" notebook). Page: Lungs. Toast: "Removed from favourites" (Page options › Page › Add to favourites, tapped twice).
+
+| Question                                                                                                                        | Seen on the iPad                                                                                                                    | Result   |
+| ------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| Does the toast cover the iPad's top status bar?                                                                                 | No. It shows at the bottom.                                                                                                         | **pass** |
+| Does it cover the Home bar corner?                                                                                              | No.                                                                                                                                 | **pass** |
+| Place: `docs/design/shell-spec.md` §7 (owner, 22 Nov, Q5) says "bottom-right on every device", 24 px up, above any floating bar | Bottom centre, as a white pill                                                                                                      | **fail** |
+| Does it cover anything?                                                                                                         | It partly covers the faded word-count line ("403 words · 2,273 characters") of the app's own status bar, just above the timer badge | **fail** |
+| Close ✕ at the pill's top-left (shell-spec §7; owner-decisions "Close ✕ on notices", 16 Nov)                                    | No ✕ was seen (also none in the Playwright iPad copy)                                                                               | **fail** |
+
+Badge on that screen: First paint 561 ms · Main content 1684 ms · Ready 154 ms · Load 162 ms · JS 233 files 3 KB · SW on · navigate · v2. This was not a cold start (pages had been opened before), so it is not a first-screen timing reading.
+
+Also seen: the "Keep your notes safe: add this app to your Home Screen" banner at the top.

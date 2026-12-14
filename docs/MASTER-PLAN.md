@@ -32,7 +32,7 @@ Stages are the owner's order of 22 Nov. Inside a stage, phases of at most two we
 
 ## 3. How we build: the method
 
-docs/METHOD-v2.md is the method written as a spec, confirmed 22 Nov. In one line: your words, "what I heard", plan, main questionnaire with options, the spec page in two layers, the confirm sheet, plan and tasks, build with tests first, analyze, review once, your test by scenario, issues, fix loop, switch ON. Pictures: docs/plans/method-v2/ (1 the loop, 2 your touchpoints and the ladder, 3 one source two faces, 4 the calendar).
+docs/METHOD-v2.md is the method written as a spec, confirmed 22 Nov. In one line: your words, "what I heard", plan, main questionnaire with options, the spec page in two layers, the confirm sheet, plan and tasks, build with tests first, analyze, review once, your judgment by scenario, issues, fix loop, switch ON. Pictures: docs/plans/method-v2/ (1 the loop, 2 your touchpoints and the ladder, 3 one source two faces, 4 the calendar).
 
 - **Non-negotiables:** the spec is the only contract; nothing is done without proof.
 - **Roles:** the owner says why and tests; Fable plans stages and phases and writes what everything copies; Opus runs the build, drafts ordinary specs, reviews once; Sonnet builds one part at a time; programs set the statuses. The ladder: Sonnet three fails → Opus medium → Opus high → Fable → the owner last.
@@ -83,7 +83,7 @@ Per part: hours against the estimate, review rounds, bugs found after Built and 
 
 ## 10. The owner's part
 
-Free talk; correct "what I heard"; choose in the plan; answer questionnaires in one go; sign sheets the same day; test by scenario when a phase is complete; file bugs from any device; say yes to go live; read the weekly card. Give references and test data whenever asked, and expect to be asked often. New wishes go to the ideas list with must, nice or later.
+Free talk; correct "what I heard"; choose in the plan; answer questionnaires in one go; sign sheets the same day; judge by scenario when a phase is complete; file bugs from any device; say yes to go live; read the weekly card. Give references and test data whenever asked, and expect to be asked often. New wishes go to the ideas list with must, nice or later.
 
 ## Confirm sheet (the owner answers by row: Yes, Explain again, or Change to …)
 

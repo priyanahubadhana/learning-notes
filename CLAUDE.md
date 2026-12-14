@@ -10,7 +10,7 @@ Learning Notes App: a premium, minimal second brain (Notion + OneNote + Anki). E
 
 ## How we work (owner, 22 Nov 2026; method v2)
 
-The method is a spec: **docs/METHOD-v2.md** (confirmed 22 Nov). In one line: your words → "what I heard" → plan → main questionnaire with options → spec page in two layers → confirm sheet → plan and tasks → build, tests first → analyze → review once → the owner's test by scenario → issues → fix loop → switch ON. Pictures: docs/plans/method-v2/.
+The method is a spec: **docs/METHOD-v2.md** (confirmed 22 Nov). In one line: your words → "what I heard" → plan → main questionnaire with options → spec page in two layers → confirm sheet → plan and tasks → build, tests first → analyze → review once → the owner's judgment by scenario → issues → fix loop → switch ON. Pictures: docs/plans/method-v2/.
 
 **Three stages (owner, 22 Nov):** 1 the working app for the owner (PC first, mouse and keyboard; Claude Code writes notebooks the app imports; the iPad reads); 2 the premium app for the owner (the Pencil first, then the polishing, then the richer features); 3 for everyone. Every feature has one row and one id in **docs/FEATURES.md** (the register) with its stage, state and phase; the id is used in specs, issues, briefs and plans. Stage 1 plan: docs/plans/stage-1-plan.md. A stage holds phases of at most two weeks, each ending with a train release (preview every Friday, live every second Friday on the owner's yes); a phase holds 10 to 20 parts; a part is under a day for one builder.
 

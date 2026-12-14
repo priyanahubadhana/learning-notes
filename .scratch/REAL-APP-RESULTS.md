@@ -1,20 +1,55 @@
 # The real app (main @ 1436411, read only), checked 10 Dec 2026 night
 
-| Check | Result | Time |
-|---|---|---|
-| Unit tests (`npm test`) | **4,765 passed**, 1 expected fail, 0 failed (537 files) | 6.5 min |
-| Lint | clean (3 old warnings) | 1 min |
-| Format check | clean | 1 min |
-| Build | OK; warning: some chunks over 500 KB | 46 s |
-| First-load size (`check:size`) | **314,143 B of 320,000 B (98.2%)**, ~5.9 KB left | — |
-| Key-flows browser set (`fast-chromium`, the "every merge" set) | **240 passed, 1 flaky**, 0 failed (241) | 45 min* |
-| Full chromium browser set (4,129 tests) | not run: ~10+ hours on this 2-core machine | — |
-| iPad / WebKit set | not possible here: WebKit can't be downloaded in this sandbox | — |
+| Check                                                          | Result                                                        | Time    |
+| -------------------------------------------------------------- | ------------------------------------------------------------- | ------- |
+| Unit tests (`npm test`)                                        | **4,765 passed**, 1 expected fail, 0 failed (537 files)       | 6.5 min |
+| Lint                                                           | clean (3 old warnings)                                        | 1 min   |
+| Format check                                                   | clean                                                         | 1 min   |
+| Build                                                          | OK; warning: some chunks over 500 KB                          | 46 s    |
+| First-load size (`check:size`)                                 | **314,143 B of 320,000 B (98.2%)**, ~5.9 KB left              | —       |
+| Key-flows browser set (`fast-chromium`, the "every merge" set) | **240 passed, 1 flaky**, 0 failed (241)                       | 45 min* |
+| Full chromium browser set (4,129 tests)                        | not run: ~10+ hours on this 2-core machine                    | —       |
+| iPad / WebKit set                                              | not possible here: WebKit can't be downloaded in this sandbox | —       |
 
 *Other jobs were running; on its own it would be faster.
 
 The one flaky test: `e2e/saveFailure.spec.ts:41` "a failed save shows a lasting notice and is retried". First try: the browser tab crashed ("Target crashed") while typing; the retry passed. That points at memory pressure on this machine, not at the app; worth one re-run on a quiet machine.
 
 Setup problems found while testing (real repo):
+
 - The project's Playwright (1.64.1) wants browser build 1248; this cloud image has 1243. Fixed here by pointing one at the other; a fresh cloud session will hit the same wall: every browser test fails at once with "Executable doesn't exist". Pinning the Playwright version to the image, or a note in the README, would save a confused session.
 - The test preview server is HTTPS on `vite preview`, but the e2e config builds with `E2E=1` for HTTP; a hand-started preview and the test one are not the same thing (cost me one failed screenshot).
+
+# First-screen timing and screen checks, 14 Dec 2026 (night-test build @ 2d49b63)
+
+How: `npm run build`, then `vite preview` on https://localhost:4173 on the owner's PC. A small timer badge was added to the built `dist/` only (not to the source). "Main content" is the browser's largest-contentful-paint time. "Live switches" means the switches the live site turns on (on localhost every switch starts OFF, so the first readings were of the old app).
+
+## Timing
+
+| Device                                         | Switches | Visit                               | First paint  | Main content  | Ready      | Load       |
+| ---------------------------------------------- | -------- | ----------------------------------- | ------------ | ------------- | ---------- | ---------- |
+| Owner's iPad (Safari)                          | all OFF  | first                               | 194 ms       | 534 ms        | 143 ms     | 146 ms     |
+| Owner's iPad (Safari)                          | all OFF  | reload                              | 517 ms       | not reported* | 454 ms     | 455 ms     |
+| **Owner's iPad (Safari)**                      | **live** | **first (Safari closed, no touch)** | **911 ms**   | **969 ms**    | **504 ms** | **511 ms** |
+| PC, Playwright Chromium (3 runs)               | all OFF  | first                               | 236–244 ms   | 320–336 ms    | 131–134 ms | 131–135 ms |
+| PC, Playwright Chromium (3 runs)               | live     | first                               | 300–304 ms   | 300–304 ms    | 130–131 ms | 135–136 ms |
+| PC, Playwright WebKit, iPad emulation (3 runs) | all OFF  | first                               | 1250–1328 ms | 1834–1911 ms  | 627–655 ms | 656–682 ms |
+| PC, Playwright WebKit, iPad emulation (3 runs) | live     | first                               | 2195–2207 ms | 2924–2955 ms  | 618–631 ms | 654–668 ms |
+
+*Safari sent no main-content entry; the old badge printed 0. Badge v2 prints "not reported".
+
+Notes:
+
+- The real iPad with the live switches: main content 969 ms, under 1 s. The live switches add about 0.4 s on the real iPad (534 → 969 ms).
+- The WebKit emulation on this PC is about 3× slower than the real iPad, so it cannot stand in for the iPad's number. It is steady (±40 ms), so it can catch a slowdown between builds.
+- Safari reports a size for only a few files, so "JS … KB" on the iPad (14 KB) is not usable. The file count is (234 to 245).
+- The live-switch iPad visit showed "SW on": the offline helper from the earlier visits was already active.
+- `check:size`: first load 318,468 B of 320,000 B (1,532 B left).
+
+## Screen checks (Playwright, live switches, sign-in gate off by the tests' own switch)
+
+1. Right side panel at 1024×768 and 820×1180: **fail**. It lies over the page and covers the end of every text line and part of the tool bar. The left notebooks panel does not cover text.
+2. Settings "Plugins 0": the number counts the settings in a group, not plugins (`src/settings/SettingsScreen.tsx:154`). The Plugins group has no settings of its own (`src/plugins/pluginSettings.ts:4`), only its page with 7 plugin switches. It shows only in the old Settings (settings.v3 OFF).
+3. "Saved" chip at 1200 px: **pass**. It covers no button; the page path beside it becomes very short.
+4. Drawing (Excalidraw) fonts: **fail**. All 9 families are asked from esm.sh and blocked by the app's `font-src 'self'` rule (230 blocked requests, 209 of them Xiaolai). The app's folder holds 2 families (Assistant, Excalifont), but they are never asked for. Setting the font path before start-up did not change it; the cause is not found.
+5. Graph with 3,000 pages and 6,000 links (test browser only): **fail**. 7.4 s to open on the PC, with one 2.1 s freeze. Likely cause: the layout compares every dot with every other dot, 200 times, in one go (`src/graph/graphLayout.ts:56`, started at `src/graph/GraphScreen.tsx:86`).

@@ -2,6 +2,12 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 14 Dec 2026: synced with my-workflow's first draft
+
+- **What:** corrected the saved line that said the plugin draft comes from the video editor's copy (it comes from the newest skill set); recorded that `my-workflow` pull request #1 (draft 0.1) is merged and its main is locked.
+- **Why:** a later finding (video editor lesson A) contradicted the saved line, and the first draft followed the old line; the owner asked to keep this project in sync.
+- **Files:** docs/questions/conflicts-2026-12-09/README.md, HANDOFF-conflicts-audit.md, PAUSED-HERE.md, docs/CHANGELOG.md.
+
 ### 14 Dec 2026: paused here, rule-book work moves to my-workflow
 
 - **What:** finished audit and night-test notes filed (notes only); `docs/questions/PAUSED-HERE.md` lists what is pending and why; the 14 Dec decisions (a separate plugin repo for the universal system, rule changes only there until the rule book is done, the video editor's raw-footage folder read-only) in the audit README; the handoff points the next chat at `my-workflow`.

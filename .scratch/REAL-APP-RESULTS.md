@@ -72,7 +72,7 @@ Also seen: the "Keep your notes safe: add this app to your Home Screen" banner a
 
 ## Parked (owner, 14 Dec 2026)
 
-The owner paused all Learning Notes night-test work: the universal workflow (rule book) comes first. Nothing here is merged.
+App testing and app bug fixes are parked (owner, 14 Dec): the universal workflow (rule book) comes first. Learning Notes stays a practice project: the workflow lessons it shows are not parked (next section). Nothing here is merged.
 
 Done:
 
@@ -80,9 +80,20 @@ Done:
 - Five screen checks: side panel at iPad sizes fail; "Plugins 0" explained (it counts settings, not plugins); Saved chip at 1200 px pass; drawing (Excalidraw) fonts fail; graph with 3,000 pages fail (2.1 s freeze).
 - Toast check on the real iPad: the top status bar is not covered (pass); it fails the owner's Q5 rule (bottom-right) and covers the word-count line; the ✕ is not confirmed.
 
-Open, parked until the universal workflow is in place:
+Open (app testing and app bug fixes), parked until the universal workflow is in place:
 
 - The real iPad touch test.
 - The toast in Home Screen mode, and the ✕ on the toast.
 - The fixes for the four bugs (side panel, drawing fonts, graph freeze, toast place).
 - "Lighten the start" (the first load is 1,532 B under the 320,000 B limit).
+
+## Workflow lessons for the universal rule book (14 Dec 2026)
+
+1. Scriptable checks (PC timing, layout screen checks) were handed to the owner; Playwright can run them.
+2. The 30,000-token size gate was skipped by reading D18 as in force; approved answers do not say "in force now" or "later".
+3. The 320 KB card was asked without searching first; decisions live in about six places.
+4. The first timings ran with every feature switch OFF (the localhost default); a check must name and set the live configuration (a verify-app doctor should check the switches).
+5. The emulated iPad (WebKit on the PC) was about 3 times slower than the real iPad; use it for trends only, never for the iPad's own number.
+6. The toast check was framed as "does it cover the top status bar", not against the owner's Q5 toast spec; the spec fail showed only when the spec was read.
+7. The timer badge showed 0 for "not measured"; a measurement must show "not reported", never a number.
+8. The owner's main folder had a broken origin/main ref (fetch failed), found only when the work started; a start-of-work check should catch it.

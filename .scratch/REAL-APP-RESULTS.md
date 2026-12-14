@@ -69,3 +69,20 @@ Set up with `https://192.168.29.133:4173/?lnsetup=1` (live switches ON, the test
 Badge on that screen: First paint 561 ms · Main content 1684 ms · Ready 154 ms · Load 162 ms · JS 233 files 3 KB · SW on · navigate · v2. This was not a cold start (pages had been opened before), so it is not a first-screen timing reading.
 
 Also seen: the "Keep your notes safe: add this app to your Home Screen" banner at the top.
+
+## Parked (owner, 14 Dec 2026)
+
+The owner paused all Learning Notes night-test work: the universal workflow (rule book) comes first. Nothing here is merged.
+
+Done:
+
+- First-screen timing on the PC and the owner's iPad. Real iPad with the live switches: main content 969 ms.
+- Five screen checks: side panel at iPad sizes fail; "Plugins 0" explained (it counts settings, not plugins); Saved chip at 1200 px pass; drawing (Excalidraw) fonts fail; graph with 3,000 pages fail (2.1 s freeze).
+- Toast check on the real iPad: the top status bar is not covered (pass); it fails the owner's Q5 rule (bottom-right) and covers the word-count line; the ✕ is not confirmed.
+
+Open, parked until the universal workflow is in place:
+
+- The real iPad touch test.
+- The toast in Home Screen mode, and the ✕ on the toast.
+- The fixes for the four bugs (side panel, drawing fonts, graph freeze, toast place).
+- "Lighten the start" (the first load is 1,532 B under the 320,000 B limit).

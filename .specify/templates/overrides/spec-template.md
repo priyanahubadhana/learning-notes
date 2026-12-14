@@ -111,7 +111,7 @@ Filled before the confirm sheet; the reviewer checks it (owner, 22 Nov). Each li
 
 | #   | Check                                                                                        | Yes/no | Pointer |
 | --- | -------------------------------------------------------------------------------------------- | ------ | ------- |
-| 1   | Looks like the approved picture (side by side before the owner's test).                      |        |         |
+| 1   | Looks like the approved picture (side by side before the owner's judgment).                  |        |         |
 | 2   | Meets docs/design/quality-standard.md (the premium look).                                    |        |         |
 | 3   | Follows docs/design/owner-ui-patterns.md.                                                    |        |         |
 | 4   | Accessible: keyboard path, labels, contrast, reduced motion.                                 |        |         |

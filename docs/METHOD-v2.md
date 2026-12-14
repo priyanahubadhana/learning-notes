@@ -8,16 +8,16 @@ This page is written in the same shape every feature spec will use from now on, 
 
 ## Goal
 
-A usable product reaches the owner at a measured pace with few surprises: every part is built from a spec the owner signed, proved by tests before anyone says "done", tested by the owner by scenario, and fixed through the spec, never around it.
+A usable product reaches the owner at a measured pace with few surprises: every part is built from a spec the owner signed, proved by tests before anyone says "done", judged by the owner by scenario, and fixed through the spec, never around it.
 
 ## The two non-negotiables
 
 1. **The spec is the only contract.** Nothing is built that a confirmed spec does not say. A finding changes the spec first, then the test, then the code.
-2. **Nothing is done without proof.** Green tests, a clean analyze check, the picture side by side, the owner's yes by scenario. A status is set by a program, never typed.
+2. **Nothing is done without proof.** Green tests, a clean analyze check, the picture side by side, the owner's judgment by scenario. A status is set by a program, never typed.
 
 ## Story
 
-As the owner, who is a beginner and is often away from the PC, I want to say what I need in my own words, see it written back in a page I can read with pictures, confirm it row by row, and then test the finished thing by scenario on a preview, so that what gets built is what I meant, bugs are caught where they start, and I never have to read code or chase a list to know where things stand.
+As the owner, who is a beginner and is often away from the PC, I want to say what I need in my own words, see it written back in a page I can read with pictures, confirm it row by row, and then judge the finished thing by scenario on a preview, so that what gets built is what I meant, bugs are caught where they start, and I never have to read code or chase a list to know where things stand.
 
 ## Rules
 

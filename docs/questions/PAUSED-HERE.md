@@ -19,7 +19,8 @@ On 14 Dec the owner decided that the universal system (the one rule book, the sk
 | Every "later, on the owner's yes" item (handoff Pending item 7)                                                                      | The one rule book, written in `my-workflow`                     |
 | The small yeses (handoff Pending item 3), including the D4 test lock                                                                 | The rule book (in `my-workflow`)                                |
 | The D11 design of the merged build skill (with the three agent-file gaps, night-test lessons 3 and 4, the reviewer's scope question) | Later, the owner's word (13 Dec); about 70,000 to 90,000 tokens |
-| Six screen checks, the real iPad test, timing the first screen (`NIGHT-TEST-DECISIONS.md` "On hold")                                 | The owner's PC or iPad                                          |
+| Screen checks, the browser set, PC timing (`NIGHT-TEST-DECISIONS.md` "On hold"; Claude runs them)                                    | Nothing                                                         |
+| iPad speed, the toast over the status bar, real touch, the real Pencil feel (same file, with the reasons)                            | The owner's real iPad                                           |
 | The new Night theme (Graphite becomes Night)                                                                                         | The rule book applied here first                                |
 | The table-register ticket (night-test finding 4), lesson 1's lint counts, lesson 6's one-line fix                                    | The rule book applied here first                                |
 | Merge gaps (handoff Pending item 6), Fable check (item 5), D14 raise-once (item 4)                                                   | The rule book                                                   |

@@ -2,6 +2,12 @@
 
 Current phase only. Older entries are in [ARCHIVE.md](ARCHIVE.md).
 
+### 14 Dec 2026: automatic checks, Claude tests and the owner judges
+
+- **What:** reworded the automatic-checks rule (conflicts audit README, Part 3 follow-up) to its purpose only, naming no tool; Learning Notes' tool choice went into docs/HOW-WE-BUILD.md section 5; CLAUDE.md "Owner tests, Claude coaches" became "Claude tests, the owner judges" (the "we will prove" list and the 5-minute iPad check leave, as Point 5 decided); the on-hold items were re-sorted: Claude runs what a tool can do, and the owner's real iPad keeps its speed, status bar, real touch and the Pencil feel, each with its reason.
+- **Why:** the owner's rule (14 Dec): any check a tool can run must never come to the owner; checks had been handed to the owner by mistake.
+- **Files:** CLAUDE.md, docs/HOW-WE-BUILD.md, docs/DECISIONS.md, docs/CHANGELOG.md, docs/questions/conflicts-2026-12-09/README.md, NIGHT-TEST-DECISIONS.md, HANDOFF-night-test-decisions.md, PAUSED-HERE.md.
+
 ### 14 Dec 2026: synced with my-workflow's first draft
 
 - **What:** corrected the saved line that said the plugin draft comes from the video editor's copy (it comes from the newest skill set); recorded that `my-workflow` pull request #1 (draft 0.1) is merged and its main is locked.

@@ -4,6 +4,8 @@ Decisions from 21 Nov 2026 on, and every "Decisions to review" item and every de
 
 ## Decisions to review
 
+- **14 Dec 2026 · Rule changed on the owner's word:** CLAUDE.md "Owner tests, Claude coaches" became "Claude tests, the owner judges", and the automatic-checks rule (conflicts audit README, Part 3 follow-up) now says: every check Claude can run itself, it runs and proves; only what no tool can do goes to the owner, with the reason. The "we will prove" list moves into the read-back (Point 5, item 4); the 5-minute iPad check is dropped (Point 5, item 3). The reason against was: a check that always passes builds false trust, so the proof stays in every report.
+
 - **12 Dec 2026 · Owner (kind: `how`): part card labels have no word limit.** Owner chose no word limit on the "Does" line, with the guidance to add nothing a ticket does not need (analyze check 7 now only checks that each of the three label lines is there and not empty). The reason against was: with no limit the check cannot catch a label that grows too long, so keeping labels short rests on the writer and the reviewer.
 
 - **10 Dec 2026 · Owner (conflicts audit, D20 /triage half): owner chose B (Matt's /triage as it is: sort, brief, fix; no scenario change before the code); the reason against was** that METHOD-v2 line 34 and M-N3 require the scenario to change first, so the scenario the owner tests by can go stale. Matt's builders still write a test for the fix (/tdd, /diagnosing-bugs Phase 5). Not applied yet: a rule change for a phase end. Details: docs/questions/conflicts-2026-12-09/README.md.
